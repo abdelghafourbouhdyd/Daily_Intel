@@ -1,0 +1,15 @@
+# Campaign: Trusted by Default: Qubole Cross-Account Access Abused in the Wild
+# Source: Wiz
+# Published: 2026-11-09
+
+# Reference
+https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild
+
+# Role not stated: IPs (4)
+185[.]209[.]199[.]73
+45[.]83[.]220[.]211
+57[.]129[.]54[.]120
+89[.]37[.]63[.]175
+
+# File hashes (1)
+65f061281c9a712e9502793dc4c5035cae490b84da05f7d4223cefa65ad396e4

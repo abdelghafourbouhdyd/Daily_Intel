@@ -1,0 +1,18 @@
+# Campaign: On the hunt for ARTEX: understanding agentic attacks in AWS environments
+# Source: Datadog Security Labs
+# Published: 2026-11-09
+
+# Reference
+https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/
+
+# Role not stated: IPs (10)
+102[.]216[.]154[.]102
+103[.]54[.]154[.]32
+103[.]54[.]154[.]40
+154[.]36[.]136[.]197
+154[.]36[.]136[.]23
+154[.]64[.]252[.]77
+169[.]128[.]55[.]214
+45[.]145[.]228[.]25
+82[.]158[.]88[.]233
+88[.]229[.]22[.]232

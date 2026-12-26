@@ -1,0 +1,26 @@
+# Campaign: Stolen HashiCorp release keys put Terraform and Vault users at risk
+# Source: Aikido
+# Published: 2026-12-07
+
+# Reference
+https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+
+# Exfiltration: Domains (2)
+196135808be492[.]app[.]lhr[.]life
+7feffc3d6d4b50[.]app[.]lhr[.]life
+
+# Exfiltration: IPs (1)
+32[.]197[.]127[.]15
+
+# Exfiltration: URLs (1)
+hxxp://32[.]197[.]127[.]15:8443/
+
+# Role not stated: IPs (1)
+82[.]47[.]0[.]124
+
+# File hashes (5)
+03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5
+3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb
+9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3
+b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6
+c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3

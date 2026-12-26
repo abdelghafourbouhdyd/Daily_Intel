@@ -1,0 +1,111 @@
+# Campaign: Binance heist: a fake interview, a trojanized pyenv, and what RL sees
+# Source: ReversingLabs
+# Published: 2026-11-04
+# Malware / actor: TraderTraitor, FLATROOF, ROOFDECK, MacSync
+
+# Reference
+https://www.reversinglabs.com/blog/binance-heist-what-we-know-and-what-rl-sees-in-tradertraitors-toolkit
+
+# C2: Domains (2)
+delay[.]servehttp[.]com
+glowmedaesthetics[.]com
+
+# C2: URLs (1)
+hxxps://pastebin[.]com/raw/3yptBDhL
+
+# Payload delivery: Domains (10)
+arusupport-region1-webhook[.]online
+diagnose[.]hashicorp-terraform[.]io
+hashicorp-aws[.]com
+hashicorp-terraform[.]io
+registry[.]hashicorp-aws[.]com
+registry[.]hashicorp-aws[.]io
+registry[.]hashicorp-terraform[.]io
+stage-fashion365[.]vercel[.]app
+supportaru[.]serveftp[.]com
+technicais[.]sytes[.]net
+
+# Payload delivery: IPs (1)
+176[.]97[.]114[.]232
+
+# Payload delivery: URLs (8)
+hxxp://glowmedaesthetics[.]com/curl/63810ee8b478575f3b2c6c46160c1fd338b213c6fc11bb0069dac9bbb7db237d
+hxxps://arusupport-region1-webhook[.]online
+hxxps://arusupport-region1-webhook[.]online/statics/cache/v11/abicfjej
+hxxps://diagnose[.]hashicorp-terraform[.]io/plugins/grpc/v6/schema/metrics/333afe63-c5a2-43f0-b046-7cbaa7797e8a
+hxxps://raw[.]githubusercontent[.]com/bluearuhost/hospitalrun-frontend/refs/heads/main/public/fonts/version1/
+hxxps://stage-fashion365[.]vercel[.]app/static/tinymce4.7.5/plugins/fonts/v1104
+hxxps://supportaru[.]serveftp[.]com/statics/cache/v11/
+hxxps://technicais[.]sytes[.]net/statics/v11/11013
+
+# Role not stated: Domains (4)
+grenight[.]com
+longbeachmartialarts[.]com
+nycaihong[.]com
+storage[.]hubpage[.]cloud
+
+# File hashes (64)
+05683f6207251be0c085de35fcb7c5d2ac1d0b68
+0864185c7ed85627cd755f41ffa91656
+0ab92c1d95eb8d696c96c319c939bc3a7126e1ce
+0b7ca6630ea1e66b7d96f3adf2a3e25b08fc1e92
+0d58616c750fc8530a7e90eee18398ddedd08cc0f4908c863ab650673b9819dd
+116f7189ed7b41f1b339a749d56e63be
+119bcd39e28dee20ad6762c4d640a8c586cfe23e
+13888e384b2747758aca2e42dee7dc63393b9f57
+1673401324d634aeb6dbeba4c8c59cb80e9b1ebb
+1798c89acb758ed69e03a08d05d3790dfece00d3
+188bd4fc222c9615540884920caf37ea88bcbea7488e1fb98709e357dd096666
+1948f50831621e1a016a3bf3b068e3897ec70866
+1f96fc738fecc8e137244b5c3d0890ba2e618c57975478716bf20848eecda1e0
+20e541a41fc8b0e201c7d26a66bbfd1d078f61b3
+2621753691be9521288664bb551dfba6
+2b81aceab0142472d94eb42e500b27b1
+2d0ab2e7342f8face5b1558fddea1712
+34a52e6a4d803e94fe497bab682abfd3
+3826dc7a9ba8bd5b1c143560c1530d89
+3c254614de8c1a2f213c526b0e5072d43ffeb7cc340d9a4a6ebaa16592b3bbe0
+3da00848071e2f17c84b357fd34b5814
+41adffbceec976d0b485d72f81427d20a8781c383744e659b68cdd7acaaf9f05
+4402e44c0bc959ac22340041413de2482e8b5d53
+451b586ec9d3c997b319986a1177829653e8ae641c953c05ede6a38616f2da97
+47e5d544dffbd92f771377f4ee8f8428
+4b8509cde757b5428e5f99c8dffe73ca
+4ba58fba8e1293e1d980726323bda0fcd3cc1e5781a99e86638a4a7641b6ffd6
+5728b11d30586bbfc1d8bd12df1c722a06e767a2
+58fa0d651898446d5f5d2ed8a27a3330
+61a110681a70af3dc21634558e12b1c00964f0cf48e90c89896eb0fda1e60b2d
+62e988e9affcd000657bef4db47eb2e85c9a4cc42f4832780a02e19624e36e38
+6328567511d88fdc2ae0939c5ef17b7a63d2a833881900de018a4f12f4982525
+643e0c68cb56e0b794204a07112149ed
+6fc64b5c620f9784bdd4e06c527f6aca
+73adaea97f003735335505858c1c6def
+76ec916464baf025c9573f78fc413f5eab0d03f4ada6cd247671f0f4ab4fbcae
+77b4fd46994992f0e57302cfe76ed23c0d90101381d2b89fc2ddf5c4536e77ca
+7bf5bd537e56d1622a2062c8230dae4a2b0c9a6d
+82cf467cf31f152e1a2e03b1774dd863edc02772b4f41960425e836c4d441354
+8473f85bda00dfa3ecd2385dd38f69600d1d64a6
+86d0c50cab4f394c58976c44d6d7b67a7dfbbb813fbcf622236e183d94fd944f
+8d4caaa508cdb6f04fa670a339026f6c
+93c655963d7dd6cac017d9a59f54f7cee196fc89
+959ad1ba59212c69526eae10e12d8dc58ecaf2dd
+9d78ece09457907b730d139e4e0c64dd
+9d88b4494c7bc27b10358b68a899ad54
+a4fcfecc5ac8fa57614b23928a0e9b7aa4f4a3b2b3a8c1772487b46277125571
+ad0b1b6d2c8b9d09d6473a4a299470ab
+ad9531866c82780b32c7b2cbdd28a7e39422d2101e83791be86e4fc011379a43
+be60c52ca8a01fef7dc15c2f0ebb77d8
+c22a69c45ec74af11a9f87f195ebd392
+c43f594fac7544e5485cbbe441e470bf
+c491d477dbe0ae04e9aed9dbe237144c03f73ec4
+c586e6be49105a23af8f306b560e35e6
+d663f1f22d03ca5d6706b7b13706f4b1
+d81081691c3631f3adc1a6db0ee22ab19682ef30
+d95dede4387ff516f4c23351c450427d
+de43b28a9a3c85a429f81aed07c0e13c4112800b
+dfa191ca6817ec56e6986e728b323f92
+e1c71374814e5d907afb913108090b8abf21ae2131c0880f013a3b9108a9d0fc
+eaa9d3de8e96830522701ae6164b78ba79be3126
+f302bbd20c9b6f805f139b76f7514ac9817c62903722eb926b8d8d33dd724077
+f3404ef308098202246f2f3c38c8c3166e9a8e7843ec69c1b11ac0ce9cb4038e
+f461ceeba63cd62dcaa741d5dc5c17e9

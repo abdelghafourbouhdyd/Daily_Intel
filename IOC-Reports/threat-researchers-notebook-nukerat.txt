@@ -1,0 +1,35 @@
+# Campaign: Threat Researcher's Notebook: NukeRAT
+# Source: ReversingLabs
+# Published: 2026-12-23
+# CVEs mentioned: CVE-2026-142748
+# Malware / actor: NukeRAT
+
+# Reference
+https://www.reversinglabs.com/blog/threat-researchers-notebook-nukerat
+
+# C2: Domains (1)
+c2[.]wesszaoopepekudo[.]tech
+
+# C2: IPs (12)
+144[.]225[.]137[.]26
+151[.]247[.]210[.]210
+154[.]217[.]234[.]2
+156[.]247[.]40[.]47
+159[.]198[.]40[.]209
+172[.]81[.]132[.]29
+178[.]128[.]14[.]67
+179[.]43[.]183[.]154
+192[.]252[.]180[.]113
+202[.]39[.]11[.]213
+45[.]86[.]231[.]59
+68[.]183[.]248[.]32
+
+# Role not stated: IPs (5)
+186[.]240[.]200[.]72
+186[.]240[.]200[.]90
+187[.]53[.]109[.]38
+31[.]57[.]51[.]146
+85[.]239[.]144[.]84
+
+# File hashes (1)
+201763442edb715590900a471ee232d0caf7e7704be352ff6800870205110414

@@ -1,0 +1,14 @@
+# Campaign: Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin
+# Source: Aqua Security
+# Published: 2026-11-17
+# Malware / actor: GhostMap, IronWorm, Atomic Arch
+
+# Reference
+https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/
+
+# File hashes (5)
+0c16ee8a8c1f5b51b01bce924e173030f032912d5b66f1a564fd636a67ddbf5f
+3607de2597f8955f9a88f36ee43b64d3891b8ef536e99fa098e80169350f7b01
+36abd242ddaa27f0160c539377a0e92cf781c1695137850acc87e3892b436d36
+6144d433f8a0316869877b5f834c801251bbb936e5f1577c5680878c7443c98b
+8795b5215dd06c5366a038a65b18b4dfefa5fd90244a567c3e0b58323103377c

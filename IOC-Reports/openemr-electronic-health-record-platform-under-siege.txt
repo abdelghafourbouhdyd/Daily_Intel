@@ -1,0 +1,36 @@
+# Campaign: OpenEMR Electronic Health Record Platform Under Siege
+# Source: VulnCheck
+# Published: 2026-12-04
+# CVEs mentioned: CVE-2026-124469, CVE-2026-124450, CVE-2026-124490, CVE-2026-124446, CVE-2026-24849, CVE-2026-126443, CVE-2026-32238, CVE-2026-124488
+
+# Reference
+https://www.vulncheck.com/blog/openemr-under-siege
+
+# C2: Domains (4)
+clarity-ms-analytics[.]com
+wpengine-gastro[.]org
+wpengine-myloenergy[.]com
+wpengine-parlaclinic[.]com
+
+# Payload delivery: IPs (2)
+144[.]31[.]231[.]56
+179[.]43[.]189[.]122
+
+# Payload delivery: URLs (1)
+hxxp://179[.]43[.]189[.]122/dl/pb_182930.sh
+
+# Role not stated: IPs (11)
+103[.]160[.]213[.]217
+103[.]76[.]149[.]104
+114[.]12[.]19[.]232
+123[.]52[.]228[.]48
+130[.]12[.]182[.]154
+23[.]132[.]164[.]35
+36[.]69[.]158[.]169
+5[.]188[.]206[.]226
+74[.]208[.]19[.]100
+78[.]128[.]113[.]10
+79[.]76[.]51[.]56
+
+# File hashes (1)
+a1ce8b2d203e2b7add4ccc19f2eb835107df5acfbca87cf1a63569d4e0de3f0d

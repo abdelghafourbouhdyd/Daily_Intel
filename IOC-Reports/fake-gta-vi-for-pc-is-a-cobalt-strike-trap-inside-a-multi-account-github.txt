@@ -1,0 +1,44 @@
+# Campaign: Fake GTA VI for PC Is a Cobalt Strike Trap: Inside a Multi-Account GitHub Campaign Targeting Gamers
+# Source: Flare
+# Published: 2026-12-04
+# Malware / actor: Cobalt Strike
+
+# Reference
+https://flare.io/learn/resources/blog/fake-gta-vi-cobalt-strike-github
+
+# C2: Domains (4)
+google[.]luccycatch[.]tech
+scorecardresearch[.]xyz
+vpn[.]weteck[.]site
+zylbzxcv[.]online
+
+# C2: IPs (1)
+39[.]106[.]219[.]216
+
+# Payload delivery: Domains (5)
+dyhuiying[.]com
+huangqing[.]net
+sh-mylike[.]com
+veneracloud[.]com
+vergen[.]click
+
+# Payload delivery: IPs (1)
+2[.]26[.]172[.]85
+
+# File hashes (16)
+0f761fb0ca4c145c39508e0882d9792f4d4f1fa489da89f1d2766b337ea8f6c4
+2958c1658a54710f89a0c48f74e31457d9ebd52c013b62e855cba901d0349164
+32481ad9e507fcc4c4238b8502177f8bcf3d731dc94ce63a974589d590d67765
+40a1cd7219d193759601c9327e9f7c548e712180469f9be639fc3bfb855180c8
+454fdc284a6c140df2c05382ab0fcfcb37841262a6714a899b9b035386694f89
+4fc3a5727871fef2929f420052e3bd06ba0e300e8c44c65fae03544596d803ee
+56e4bc01cd05ef05a69d9d1485122f2ed2197783cf304ea196c20b33fa57582b
+5e7bb0f7ee97fb5765201eb9ee5f41ebf8f0b2e5a01ce124124683cc9198ff47
+7559c583a38c62cad5632b2e3d049821077ccd2ec27949c5860b8b2881fe2cb8
+75d6e3160187ef071104d5f7d9e0f154d82ce02032bf78c279735a75a9609f53
+92717951aae89e960b142cef3d273f104051896a3d527a78ca4a88c22b5216a5
+a33ff087b0512736a57fd5252fd999f9e7494e26b3f448e01e32870fc3782ae8
+b0de7d986705d551bfc20ee2a0b691b2
+d9f44d7777122921679a2a881b7436e3fe89fe6990df6a90c14164860b63d09f
+eaac64c113ebaba1fae924ad1b6239a44c8806bf2b85d8dc11a27ad65a981cc1
+ffa789f58fe4575308126b098af2bb42

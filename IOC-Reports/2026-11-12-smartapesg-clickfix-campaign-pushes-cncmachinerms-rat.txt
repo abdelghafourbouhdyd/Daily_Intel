@@ -1,0 +1,25 @@
+# Campaign: 2026-11-12: SmartApeSG ClickFix campaign pushes CNCmachineRMS RAT
+# Source: Malware-Traffic-Analysis.net
+# Published: 2026-11-12
+# Malware / actor: SmartApeSG, CNCmachineRMS RAT
+
+# Reference
+https://www.malware-traffic-analysis.net/2026/11/12/index.html
+
+# C2: IPs (1)
+87[.]199[.]205[.]61
+
+# Payload delivery: Domains (2)
+cashewminaret[.]org
+orchardandbarite[.]com
+
+# Payload delivery: URLs (5)
+hxxps://cashewminaret[.]org/identity/gateway-dom.js?18e76625db12fb1d
+hxxps://cashewminaret[.]org/identity/middleware-build?oSGDPy5P
+hxxps://cashewminaret[.]org/identity/reset-layout.js
+hxxps://orchardandbarite[.]com/gross
+hxxps://orchardandbarite[.]com/spa
+
+# File hashes (2)
+101e9ac653ccd341e36fae84a5c6920dff47a41822e87db4c72e36da4830d707
+2eb387df728fc6f5dd2dcffaf1883cbf8c5e0c489f6cb38021d67f856ee669d0

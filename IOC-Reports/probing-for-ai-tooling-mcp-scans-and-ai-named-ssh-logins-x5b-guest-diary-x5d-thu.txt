@@ -1,0 +1,23 @@
+# Campaign: Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)
+# Source: SANS ISC
+# Published: 2026-12-17
+
+# Reference
+https://isc.sans.edu/diary/rss/33596
+
+# Payload delivery: IPs (1)
+192[.]227[.]210[.]190
+
+# Payload delivery: URLs (1)
+hxxp://192[.]227[.]210[.]190/dred
+
+# Role not stated: IPs (1)
+109[.]122[.]254[.]169
+
+# File hashes (6)
+03a80b21afa810682a776a7d42e5e6fb
+16443846184eafde36765c9bab2f4397
+713bd9cc935561939c02dad25af2d3de
+a37649842a47b8456a763c1b4878d08ea7ecee0ea861db2d7588f99f7e180cda
+a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
+af8223ac9914f509afdadfaf5f7ee94e

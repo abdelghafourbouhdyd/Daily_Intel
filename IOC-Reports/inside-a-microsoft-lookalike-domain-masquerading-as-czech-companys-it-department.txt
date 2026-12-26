@@ -1,0 +1,40 @@
+# Campaign: Inside a Microsoft Lookalike Domain Masquerading as Czech Company’s IT Department Infrastructure
+# Source: Flare
+# Published: 2026-11-03
+
+# Reference
+https://flare.io/learn/resources/blog/microsoft-lookalike-domain-clickfix-campaign
+
+# C2: URLs (1)
+hxxps://login[.]microsoftofice[.]cz/lokopoko.php?name=
+
+# Phishing: Domains (2)
+login[.]microsoftofice[.]cz
+microsoftofice[.]cz
+
+# Phishing: IPs (1)
+209[.]38[.]249[.]166
+
+# Phishing: URLs (2)
+hxxps://login[.]microsoftofice[.]cz/pass.html
+hxxps://login[.]microsoftofice[.]cz/runner.html
+
+# Payload delivery: Domains (1)
+kupujto[.]unas[.]cz
+
+# Payload delivery: URLs (2)
+hxxps://kupujto[.]unas[.]cz/hereissomeinterest/7za.png
+hxxps://kupujto[.]unas[.]cz/hereissomeinterest/Windows_Repair.zip
+
+# Role not stated: URLs (1)
+hxxps://kupujto[.]unas[.]cz/hereissomeinterest/octopuspush/
+
+# File hashes (8)
+1b48af28a72548e086956f353e357d6097088c6509938cfcf9121bbdf27ab8b4
+26817725650583d99ca3e617a618dd75c0f71bd316b5761780b7361f5f824cad
+4fae98bcdc8d867b6ac399679fe801fe481284f760a3b23eda1488f75bf755ec
+620a05b6220708d79b14b593cbce7eae9e6b4f2466c5da689f45a9841743bc75
+89faee1d3450c2e373f5f8ccd4736650fa23495c2fdaff0ec94654516fb04fcd
+bcd389ba3926c573a8002c2cc8cc8d07a38c346928d7322f5e080b5c2c447bee
+cd571866ddd5400c028e11b6a1ec4704afd5afee31ea5476cc0d32e05a894378
+ebb9192b3bcf2a921b3be719f82fb669157ea1929f74334208d4c0b5294941f9

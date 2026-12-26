@@ -1,0 +1,19 @@
+# Campaign: 2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign
+# Source: Malware-Traffic-Analysis.net
+# Published: 2026-12-11
+# Malware / actor: DownTheDRAIN, Macfinger
+
+# Reference
+https://www.malware-traffic-analysis.net/2026/12/10/index.html
+
+# Payload delivery: URLs (4)
+hxxps://fern-moss-fiofkayn[.]pro/ext-b.4e92bb7ac9e4.js
+hxxps://fern-moss-fiofkayn[.]pro/ext.4953c277037f.js
+hxxps://fern-moss-fiofkayn[.]pro/t.4b1009ff6c3f.js
+hxxps://fern-moss-fiofkayn[.]pro/t.js?site=066b1692f9c6076282e527af26dbbbb6
+
+# Role not stated: Domains (1)
+fern-moss-fiofkayn[.]pro
+
+# Role not stated: URLs (1)
+hxxps://fern-moss-fiofkayn[.]pro/collect

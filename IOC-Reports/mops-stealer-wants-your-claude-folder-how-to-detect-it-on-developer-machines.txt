@@ -1,0 +1,41 @@
+# Campaign: Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines
+# Source: StepSecurity
+# Published: 2026-12-08
+# Malware / actor: Mops Stealer
+
+# Reference
+https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines
+
+# C2: Domains (5)
+lavlavlavlavlavlav[.]duckdns[.]org
+moooooooooooops[.]cv
+mops[.]to
+mopsikimilie[.]cc
+mopsteam[.]cc
+
+# C2: IPs (5)
+145[.]63[.]134[.]94
+192[.]162[.]199[.]167
+196[.]251[.]122[.]57
+45[.]91[.]202[.]47
+89[.]105[.]213[.]118
+
+# Payload delivery: Domains (5)
+gitrm[.]sbs
+gitsl[.]xyz
+gitview[.]sbs
+promptreel[.]xo[.]je
+viewgit[.]sbs
+
+# File hashes (11)
+086db5a20f134eeda44f00241dec9c27d71b3b744ba4a9bbd573d3cf32053955
+1642a0625e7ad6aee69cf63925d0cbe6cd83db70135f4e7ea88f41d93642b624
+548bf4f4baf538e7edab61afa5d56aa0e7fd1b55c23dae3b0670b1a9a66d6a53
+83923ae73da008cd76e3691a1c69e8214651c9cf43e2eee556f6226ca7df751b
+8b1ff2436596ada8b8102e1073a9cfab8b529618019bcc9cae899e5e0cee45ef
+9cfbc29f6d8e2487da7a477186963b8c1074b506e1251902c00b87f027af6b3a
+c6e25ad06f8a958a57e96662ebd9940512b0def50435a2c62dca33e3d7e0c514
+d7415fedc5dc8953f7010a56e334d51eda27857470f76decd447509de204e6c6
+eaac64c113ebaba1fae924ad1b6239a44c8806bf2b85d8dc11a27ad65a981cc1
+ed5534e1f7b1a5e3e96ba4ab19688a4bca0d9ab545ca5cb5eb2b183023eda32c
+ff565ac4db4e9f02a7a8a3d584d8c2400ad668805f4cc0859a005ba7ea8277db

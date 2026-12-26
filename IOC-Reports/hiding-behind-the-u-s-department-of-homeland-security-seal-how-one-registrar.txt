@@ -1,0 +1,49 @@
+# Campaign: Hiding Behind the U.S. Department of Homeland Security Seal: How One Registrar Account Exposed a Silver Fox Operation
+# Source: VMRay
+# Published: 2026-11-10
+# Malware / actor: Silver Fox, ValleyRAT
+
+# Reference
+https://www.vmray.com/beyond-valleyrat-inside-a-china-nexus-silver-fox-operation/
+
+# C2: Domains (8)
+aeya388[.]club
+auk218[.]club
+fddlbh2[.]club
+fuoe333[.]club
+moik77a[.]club
+oswin[.]club
+taku788[.]club
+usdt888[.]club
+
+# C2: IPs (1)
+192[.]252[.]183[.]157
+
+# Phishing: Domains (4)
+isyraw[.]quidoaehse[.]icu
+kcsueaw[.]xin
+kjfuwyce[.]love
+quidoaehse[.]icu
+
+# Payload delivery: Domains (1)
+kaiwyrey[.]eu[.]cc
+
+# Payload delivery: URLs (1)
+hxxps://kaiwyrey[.]eu[.]cc/d/
+
+# Role not stated: IPs (12)
+103[.]23[.]172[.]117
+103[.]23[.]172[.]118
+103[.]23[.]172[.]15
+103[.]23[.]172[.]230
+103[.]23[.]172[.]25
+137[.]220[.]152[.]244
+154[.]36[.]188[.]18
+186[.]240[.]201[.]63
+43[.]224[.]224[.]66
+43[.]224[.]224[.]72
+43[.]224[.]224[.]81
+64[.]90[.]19[.]141
+
+# File hashes (1)
+389126097fffef316d35acd0610e5f31

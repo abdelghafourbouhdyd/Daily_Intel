@@ -1,0 +1,22 @@
+# Campaign: Aftermath of the September ShinyHunters Arrests: Battle Over the Brand Name
+# Source: Flare
+# Published: 2026-11-04
+# Malware / actor: ShinyHunters
+
+# Reference
+https://flare.io/learn/resources/blog/shinyhunters-arrests-brand-name-fight
+
+# Role not stated: Domains (3)
+breached[.]rs
+shinyhunte[.]rs
+shinywire[.]com
+
+# Role not stated: IPs (5)
+104[.]219[.]238[.]66
+176[.]120[.]22[.]24
+91[.]202[.]233[.]104
+91[.]215[.]85[.]103
+91[.]215[.]85[.]22
+
+# File hashes (1)
+e80c1308a09ec1adc418c3f02578988f69bca3fc

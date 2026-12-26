@@ -1,0 +1,47 @@
+# Campaign: MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment
+# Source: StepSecurity
+# Published: 2026-12-07
+# Malware / actor: MIOU
+
+# Reference
+https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure
+
+# C2: Domains (4)
+api[.]failproxy[.]space
+api[.]nailproxy[.]space
+failproxy[.]space
+nailproxy[.]space
+
+# Payload delivery: Domains (1)
+shaftgaft[.]click
+
+# Exfiltration: Domains (1)
+spellmarketplace[.]club
+
+# Exfiltration: IPs (1)
+62[.]60[.]226[.]113
+
+# File hashes (23)
+08c959d525e18ac7245a82cc8186ae4d
+0948a3b9bd381078b9564ce9b278a22b2df4b9b918940224d99b08e31164fe11
+1142fd358615adb1348e912566794ee60f98e00304d4390a9d188d65800fa608
+1efc29cbd68b9cceb158dbd1632f682766a706f40d47464afec395c9dad4eb35
+232936d9c26e1057571a4fa755bef7af1d0a143bd36126ee66b3f7e89ea4a6db
+397f3ca8e8b3f8498e319e645eb8331478ed495f47ebb41d3d1faa9a5c30eec5
+512487ba5b72d7e3ec02f84f19c2ae3516b9a62b5f6f5675587bd7d9dd94ae86
+5726b610b8df672e55f1368d32327b9c93fbe4734c3ded8307a4b4d3b927b9b1
+590da1b680437579a4b18c1b59bbb69f
+590da1b680437579a4b18c1b59bbb69fd4ea6818cc28a5427ca81e525d959c80
+5ce53eeac3aedcfaf5b593b53a53f59217f880331413f3da30b6966b25f1e4df
+6aa320a781cccdb2a7be19d67f929bacd9096ce2db958f72e6cc916ef403bd22
+6c5e49c3870fd20e34aafd9354e4234c84ceb99786296e5c3f685e4e2742ff91
+707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee
+809c955d521ea87c42a528cc1868ead4
+8844cc2e2b41c0058504aafaf3382b610d6fa43fab10491f92ba432bc4f30aba
+886554e14f13abfb254ad8f1778c2c463413e8e16f0f95f26d0dad0aadfbf494
+a403e84d0bd6e1d27608a81f42845aaa10191a813d689a7c96e83be50b5d695e
+b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c
+c278e576e253a59ab7f34005b7fb175d98c2b95dee345e643b33e8ecb8f20c90
+cebdcba0a42b2de9be38c48d648471c672c007c1
+df45c54acdbae4012635efd9a89395484640f2c1a55f86ac0c6b2e90c54a96ff
+eeff7b96019a65fa4518da67a4bc39e496d3c6f7a327081775140ac8a1ca5b97

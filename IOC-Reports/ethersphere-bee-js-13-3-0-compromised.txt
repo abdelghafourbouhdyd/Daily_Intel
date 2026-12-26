@@ -1,0 +1,16 @@
+# Campaign: @ethersphere/bee-js 13.3.0 Compromised
+# Source: StepSecurity
+# Published: 2026-11-15
+
+# Reference
+https://www.stepsecurity.io/blog/ethersphere-bee-js-13-3-0-compromise
+
+# Payload delivery: Domains (2)
+api[.]frameworkmetrics[.]xyz
+frameworkmetrics[.]xyz
+
+# File hashes (4)
+9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696
+a205c8a5fed81e9a787645b2801f00be3db3348d
+b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565
+de2f74e784b2eafa0d66fbb6d88b42ea11ee34cf

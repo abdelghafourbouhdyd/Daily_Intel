@@ -1,0 +1,37 @@
+# Campaign: OPTIMJACK: Optimizely-Hosted Scripts Loaded a Crypto Clipper and Card Skimmer on 178 Organizations
+# Source: StepSecurity
+# Published: 2026-11-21
+# Malware / actor: OPTIMJACK
+
+# Reference
+https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer
+
+# Payload delivery: Domains (1)
+1688360[.]cc
+
+# Payload delivery: URLs (1)
+hxxps://1688360[.]cc/track.js
+
+# Role not stated: Domains (10)
+1y69gy2mdzaltz1[.]icu
+5vobauua3ojpklx[.]icu
+eil786npto9u5bq[.]icu
+gm38duxoihbmy5o[.]icu
+ios-hack[.]icu
+je4ft3gn8vxudum[.]icu
+l7bcsnwc7nzr3uo[.]icu
+p55abnw2pnsz0bo[.]icu
+q1ls1ho9x7wsxlu[.]icu
+webshell[.]lol
+
+# Role not stated: IPs (3)
+136[.]113[.]106[.]136
+34[.]87[.]36[.]58
+34[.]96[.]213[.]201
+
+# File hashes (5)
+617df364120adc47fb4f55dcc0c69a9b6c9e108a92c60bc2b64a266254ab02f3
+c2a34c579e4c2e8802752c93b3a9cca0230610f3e4dd6688f4272459c7c7c162
+c4026b06d82b0f0b363eda0642d61cfbdc17884e
+eaf775e3f8fa03179b5761fa5cca1ecb
+f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40

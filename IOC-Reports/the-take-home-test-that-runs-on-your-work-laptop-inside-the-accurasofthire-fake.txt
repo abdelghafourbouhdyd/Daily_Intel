@@ -1,0 +1,32 @@
+# Campaign: The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign
+# Source: StepSecurity
+# Published: 2026-11-25
+
+# Reference
+https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines
+
+# C2: Domains (1)
+api[.]huntrole[.]com
+
+# C2: IPs (9)
+103[.]179[.]142[.]155
+103[.]179[.]143[.]219
+166[.]88[.]134[.]62
+166[.]88[.]134[.]75
+166[.]88[.]73[.]46
+193[.]247[.]144[.]38
+91[.]218[.]183[.]174
+95[.]135[.]181[.]151
+95[.]135[.]181[.]84
+
+# Phishing: Domains (4)
+accurasofthire[.]com
+huntrole[.]com
+huntrole[.]org
+jobs[.]huntrole[.]com
+
+# File hashes (4)
+1eef0849eda15d87f64e51c73c8442cf3c8bcef3
+a322e5f3d311d3080e6f0121063e9adc2490ef1a
+ee36cc64f82c0b891df975452b91fcbe1b194527
+f97062cb1b6ffa18b88e9faea373ed288a87ecd0

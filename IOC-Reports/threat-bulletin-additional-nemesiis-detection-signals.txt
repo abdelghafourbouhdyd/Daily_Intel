@@ -1,0 +1,21 @@
+# Campaign: Threat Bulletin: Additional NemesIIS Detection Signals
+# Source: ReversingLabs
+# Published: 2026-12-15
+# CVEs mentioned: CVE-2026-142748
+
+# Reference
+https://www.reversinglabs.com/blog/threat-bulletin-additional-nemesiis-detection-signals
+
+# C2: IPs (1)
+38[.]33[.]137[.]165
+
+# Payload delivery: URLs (1)
+hxxp://38[.]33[.]137[.]165:30858/Wmdrb
+
+# File hashes (6)
+4850c82a42cb7a0d54026d0a1b3bea7795a95b680aa7d5a3557603139dc1a75d
+49802358d111c1e28a9919f50cc3e42f146381ec27bf3135c32035866ff3f377
+51093b5d6c3a53387566a603dc082455e52e9f34995a28c7a3ff7a2fc81f24f5
+52cd6909d06b3fb07bb8bbde54ec317463051f2c937cc425d7fd12be9ae533c9
+82467fa1aa78855efa7a82b6592481c5e249bd8aa6fc5a11a85177f0ddbf4836
+d5bbaa5286eadccd7b45654706ebae6ecb65491fe9de1a8c78aca6716d7d3a61

@@ -1,0 +1,30 @@
+# Campaign: Field Intelligence #5: Scareware at scale. Investment scams built on AI platforms.
+# Source: Confiant
+# Published: 2026-11-11
+# Malware / actor: ZoidWays, PseudoCamo, D-Shortiez
+
+# Reference
+https://blog.confiant.com/p/field-intelligence-5-scareware-at-scale
+
+# C2: Domains (2)
+abc[.]claude-go[.]com
+abc[.]visapath-vp[.]com
+
+# Phishing: Domains (10)
+arveniop[.]lovable[.]app
+befidea[.]pro
+befideapro[.]lovable[.]app
+compile-code-online[.]pages[.]dev
+dzoobhojw4l6s[.]cloudfront[.]net
+guardpointtech[.]online
+istanbul-space[.]base44[.]app
+lofim[.]shop
+newsireland-2[.]base44[.]app
+safenetgroup[.]site
+
+# Payload delivery: Domains (2)
+static[.]sunwaymarketing[.]co
+teamsapk[.]cyou
+
+# Role not stated: Domains (1)
+track[.]topofferlinks[.]com

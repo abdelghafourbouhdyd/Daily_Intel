@@ -1,0 +1,26 @@
+# Campaign: Hidden in Plain Sight: StormStealer’s MP4 Steganography Infection Chain
+# Source: Point Wild
+# Published: 2026-12-08
+# Malware / actor: StormStealer
+
+# Reference
+https://www.pointwild.com/threat-intelligence/hidden-in-plain-sight-stormstealers-mp4-steganography-infection-chain/
+
+# C2: IPs (1)
+196[.]251[.]122[.]23
+
+# Phishing: Domains (1)
+cloudflare2protection[.]com
+
+# Phishing: URLs (1)
+hxxp://cloudflare2protection[.]com
+
+# Payload delivery: IPs (1)
+13[.]143[.]167[.]42
+
+# Payload delivery: URLs (1)
+hxxp://13[.]143[.]167[.]42/wp1.mp4
+
+# File hashes (2)
+031f6de77e27b282f11f74564acff3c64145315bfbac25820e822bdbeb97e03e
+a9d7a8a62c271f9c0de20dd056abc219952f0c31618877d60a47885e8650070a

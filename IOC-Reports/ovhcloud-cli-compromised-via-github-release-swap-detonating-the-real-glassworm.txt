@@ -1,0 +1,31 @@
+# Campaign: OVHcloud CLI Compromised via GitHub Release Swap: Detonating the Real GlassWorm Loader and What We Found
+# Source: StepSecurity
+# Published: 2026-11-15
+# Malware / actor: GlassWorm
+
+# Reference
+https://www.stepsecurity.io/blog/ovhcloud-cli-github-release-swap-glassworm
+
+# C2: IPs (1)
+162[.]33[.]177[.]177
+
+# Exfiltration: IPs (1)
+45[.]32[.]148[.]174
+
+# Exfiltration: URLs (1)
+hxxps://45[.]32[.]148[.]174/upload
+
+# File hashes (13)
+01f57206d37c28cf711677f612052913
+0f79989912572a24ba13baabb32b3fd084496271c51448d47b66fe1aedbf293c
+1109d157dcf677bf3a7616e4b27b4fe3b5cc984e1cc82987592016541a6c88ed
+26b78ca0045dd21db040b2991d8a301bafcb898454ea80b5285a04e184132142
+301bff0b51980b9e76c93633e7cfd3bd
+347e65eb7f2d78d1c6872690272a6cc3
+3833daffcaaaab27e4e0e0833240ffcb1df8df648f4ec0bc4a75c176e28933cb
+43df42fd79f6f81e530892b54634598770d6e496796a863c596e616bcb3fec70
+5aadbdc9f9eae915fdb13e189fa8e5b492b302418c8b9ef3b57d720128fbbee8
+5c2beb56e6d83a4b426565a1557791ef759316abcc4effb38dd627c90aeb80e0
+5ead8ef9b43d354dfb5caadff803b11afc8c5c58
+6f2f086239f3d88eb2750e871901927d
+a041fdaa0521fb5c3e26b217aaf24115

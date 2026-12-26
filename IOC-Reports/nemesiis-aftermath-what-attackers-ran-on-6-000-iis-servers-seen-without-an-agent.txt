@@ -1,0 +1,18 @@
+# Campaign: NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent
+# Source: Wiz
+# Published: 2026-12-15
+# CVEs mentioned: CVE-2026-142748
+
+# Reference
+https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation
+
+# Payload delivery: Domains (2)
+9756da0a6e59646d-188-253-121-25[.]serveousercontent[.]com
+debate-sides-convergence-pts[.]trycloudflare[.]com
+
+# Payload delivery: IPs (2)
+152[.]32[.]201[.]214
+188[.]253[.]121[.]25
+
+# Payload delivery: URLs (1)
+hxxp://spoo[.]me/nVDNNq

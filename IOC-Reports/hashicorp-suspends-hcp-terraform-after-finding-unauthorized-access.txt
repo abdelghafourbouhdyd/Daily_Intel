@@ -1,0 +1,14 @@
+# Campaign: HashiCorp suspends HCP Terraform after finding unauthorized access
+# Source: Aikido
+# Published: 2026-12-09
+
+# Reference
+https://www.aikido.dev/blog/hcp-terraform-unauthorized-access
+
+# Role not stated: Domains (1)
+euploading[.]com
+
+# Role not stated: IPs (3)
+154[.]192[.]25[.]245
+32[.]197[.]127[.]15
+84[.]75[.]40[.]249

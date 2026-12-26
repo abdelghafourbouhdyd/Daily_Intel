@@ -1,0 +1,19 @@
+# Campaign: Swing and miss, twice: the official Milvus SDK ships a broken stealer
+# Source: Aikido
+# Published: 2026-12-22
+
+# Reference
+https://www.aikido.dev/blog/pymilvus-compromised
+
+# Exfiltration: IPs (1)
+131[.]162[.]125[.]176
+
+# Exfiltration: URLs (1)
+hxxp://131[.]162[.]125[.]176:8080/collect
+
+# File hashes (5)
+89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be
+c85afda291f2f942f4d6972b7085cfd04837abcb6c377c01f8c2f8b5096d98ab
+cb09b05151f251c0daa552122b8e9a61922ff305102dc9ffdd46d9973daaed8d
+cb2b3a5202adb4697b5ec2b85310af81c3b7a9b9d92d815ec238005eefe99fc3
+cf5bc9b43dd522ab3daa7034a44003d08ca86b3e5ac217dbd1afbe562c30f607

@@ -1,0 +1,32 @@
+# Campaign: Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer
+# Source: StepSecurity
+# Published: 2026-12-22
+# Malware / actor: LeaderboardCoup
+
+# Reference
+https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer
+
+# C2: Domains (12)
+accommodate-titanium-managing-consistent[.]trycloudflare[.]com
+b55045b7ed96a8[.]app[.]lhr[.]life
+dfaf8516d2f8a5[.]app[.]lhr[.]life
+exclusive-ranked-seem-shapes[.]trycloudflare[.]com
+fl4vour[.]onl
+fruit9[.]wiki
+licrafta[.]com
+lloomify[.]com
+m1xed[.]onl
+relay-sync-oxc[.]surge[.]sh
+tefhvibe[.]com
+temporarily-handhelds-cornell-standards[.]trycloudflare[.]com
+
+# File hashes (9)
+098bf6ec58a5e4fa908a0b3fc54cf445f39b1694dd0b86b966f2d4b388979195
+1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603
+25b90c83f67265709b88517b7f1f31678f52c378296dc561fc3baea6dc425716
+6931cd91c4605e29bbad6139dc2889c5f86de365bedab4ff703e0e2adbe8b7bb
+999941b74f6bbc921d5174a5b29911562cd2d7cf
+9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14
+c39414f744a998238fdec5be4fbce05245298579eec350d7bea18b32ba5ac9b0
+ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e
+f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec

@@ -1,0 +1,46 @@
+# Campaign: Attacks on Turkey: breaking JanaWare ransomware and unmasking the SoupDealer developer
+# Source: VMRay
+# Published: 2026-12-04
+# Malware / actor: JanaWare, SoupDealer
+
+# Reference
+https://www.vmray.com/attacks-on-turkey-breaking-janaware-and-unmasking-the-soupdealer-developer/
+
+# C2: Domains (6)
+elementsplugin[.]duckdns[.]org
+gocebekuslar[.]store
+gocmenkusgiller[.]blog
+multimediaidentity[.]art
+playstr[.]duckdns[.]org
+privacyplg[.]store
+
+# C2: IPs (2)
+104[.]168[.]138[.]110
+143[.]246[.]199[.]150
+
+# Phishing: Domains (1)
+8zonetime[.]com
+
+# File hashes (22)
+04d3978c339e5601d4eb7411946b691c746a6438
+0e1518a99e4316983295fcfdfa39f24b4aa75271aad529018e208c5354154ce8
+148b436f128e8e07b830d402855df3b085bc9c725aa184e7e560c73cc0ad6457
+2dfd257700b7d9f6a13a14003f0188cca3022f09832af91ab33f8f378e15e20c
+4f0444e11633a331eddb0deeec17fd69
+510a990143addf1ac1e3ef46791512f744b0bec462f2483a75a090e5e386b929
+645fe9b711cceeb51ec356def13e8b2a396f40b8
+6a3408c9b4b7137fdaa9ca819fcc86deee2010e8169cf421672f3c48a6d99096
+6af1ca7c1e22f0c456f02c245a8929f75f279af7968b3562615e065f9f02662e
+74b42ba9d561e9d6a6aea02a121ad0d93f6d91bff27caf52777cd2e829cfec84
+85b2e38adf8c0dce84af6eb69795db48b4704f56
+97749319ab4d4ee49778aee932081dd8ed4509bade67834d9b50db11452bbc28
+9f4130b89655c5885d8b83d1d4bc5ec0224bc81c7053fd72aae6e6204aa38569
+ae24fb900d059809693e80b91478bfbf1971a7d26d4181649c2eb8f6c216686b
+b2497e250d071fa8c478e990b25dac3d1f7e47dbdcb73f308f1b6c5b13711899
+bf99c1337e82913ac524939a7bb8b445de56ab42
+ca16e38e25abd1887b62e72f2e7e8ea1ab0083228e0855f030115249db9d7f8a
+d286acf63f5846e775ba23599e2b5be88d0564d24f29e0646f6cff207249c130
+e212364fdd6804fc516bffc3d2996213129aa6fc223616ed70a6b6d1712e6a7e
+f9a9ba5898d6cbf62568a7f4324d9ffa5f1d007f235b2112e04f02b5cf2388a3
+faf5dbfd3a1e59a5140b7fb491aceea7bce38f268a96bdb61d72a91c190bd162
+fb5fe19c28f8f44026b0c46939068480f9f005b252961ea782e1ce59b8f5dc59

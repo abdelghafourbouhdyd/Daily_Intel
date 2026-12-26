@@ -1,0 +1,17 @@
+# Campaign: Meet LOLA: The AI Agent That Ran Storm-3358’s ARTEX-Driven Bank Intrusions
+# Source: Flare
+# Published: 2026-12-17
+# CVEs mentioned: CVE-2025-54236, CVE-2017-1000486, CVE-2023-7028
+# Malware / actor: Storm-3358
+
+# Reference
+https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions
+
+# C2: IPs (4)
+199[.]19[.]95[.]66
+199[.]19[.]95[.]67
+199[.]19[.]95[.]68
+85[.]11[.]167[.]52
+
+# Role not stated: IPs (1)
+85[.]239[.]144[.]120
