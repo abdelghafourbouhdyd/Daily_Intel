@@ -1,0 +1,19 @@
+# Campaign: Uncovering a SectopRAT Variant Embedded in Legitimate Software
+# Source: FortiGuard Labs
+# Published: 2026-09-24
+
+# Reference
+https://feeds.fortinet.com/~/969841961/0/fortinet/blog/threat-research~Uncovering-a-SectopRAT-Variant-Embedded-in-Legitimate-Software
+
+# IPs (1)
+98[.]142[.]252[.]140
+
+# URLs (1)
+hxxp://98[.]142[.]252[.]140:9000/wmglb
+
+# File hashes (5)
+37fcbcb21d16866784050682c58424c91d3a736f6fd599271fa6e53cf5ca8a92
+48d3ecbb9e0b6babe6e53e2082a076bad07ef61ccd98dcc8b9e4f390b937788b
+95f6abd3c43ef4b33cd61d054527233dd2ce705804d44a04be96cfb73bb52e3a
+a12ba3a3dcd70e02f89253c9ec78b11f
+efa07701570983909ef923ea79bb032f19fd9dac0b819fa0e4f6b1161a4cc221

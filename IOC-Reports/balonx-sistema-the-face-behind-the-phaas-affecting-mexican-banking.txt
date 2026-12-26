@@ -1,0 +1,17 @@
+# Campaign: Balonx Sistema: The Face Behind the PhaaS Affecting Mexican Banking
+# Source: Group-IB
+# Published: 2026-08-19
+
+# Reference
+https://www.group-ib.com/blog/balonx-sistema-mexico-phaas/
+
+# Domains (5)
+aclaraciones-digital[.]online
+balonx[.]online
+callbalonx[.]info
+panelbalonxfs[.]xyz
+soporte-aclaracion[.]xyz
+
+# IPs (2)
+196[.]251[.]84[.]11
+85[.]31[.]235[.]109

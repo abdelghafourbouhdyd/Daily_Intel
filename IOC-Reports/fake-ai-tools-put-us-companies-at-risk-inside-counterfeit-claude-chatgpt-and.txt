@@ -1,0 +1,52 @@
+# Campaign: Fake AI Tools Put US Companies at Risk: Inside Counterfeit Claude, ChatGPT, and Copilot
+# Source: ANY.RUN
+# Published: 2026-10-14
+
+# Reference
+https://any.run/cybersecurity-blog/fake-ai-tools-us-companies/
+
+# Domains (36)
+beta-manus[.]com
+budgetforge[.]ai
+cladesktop-apps[.]com
+claubecode[.]co[.]com
+claude-advertisement[.]com
+claude-ai[.]us
+claude-setup[.]com
+claudeadsback-production-67c1[.]up[.]railway[.]app
+claudecode[.]us[.]com
+claudedev[.]net
+claudgodic[.]com
+code-desktop[.]com
+code-setup[.]com
+codex-console[.]com
+copilotcli[.]co[.]com
+gemini-beta-invitations[.]com
+gemini-beta-invites[.]com
+help[.]xenngypt[.]com
+install-copilot[.]com
+kafeprog7[.]com
+last-version[.]install-2026[.]com
+mbackend-mdye[.]onrender[.]com
+meta-claude[.]com
+monday-brief-claude[.]com
+nucleflowers[.]xyz
+openai-backup[.]one
+openclaw-setup[.]net
+openclow[.]co[.]com
+paripassuventures[.]com
+perplexity-beta-ads[.]com
+refract3[.]com
+setup-code[.]com
+setup-ollama[.]com
+stat30ffooo[.]xyz
+sys-tools[.]cfd
+use-code[.]com
+
+# URLs (2)
+hxxps://chatgpt[.]com/s/t_6a80bc61c434819190c3eae5932307e8
+hxxps://last-version[.]install-2026[.]com/app
+
+# File hashes (2)
+882b1aa5432509df9b1ac29b6f987a5dd70c8f46009237de956275a58536f470
+e86f7ba0413a3a4b1d7e1a275b3d1ef62345c9d3fd761635ff188119b8122c85

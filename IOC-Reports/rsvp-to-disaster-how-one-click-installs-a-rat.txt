@@ -1,0 +1,17 @@
+# Campaign: RSVP to Disaster: How One Click Installs a RAT
+# Source: Cofense
+# Published: 2026-10-13
+
+# Reference
+https://cofense.com/blog/rsvp-to-disaster-how-one-click-installs-a-rat
+
+# Domains (1)
+theinvitationestateco[.]vu
+
+# URLs (2)
+hxxps://theinvitationestateco[.]vu/EdesktopInvite/
+hxxps://theinvitationestateco[.]vu/EdesktopInvite/RsvpNow/invitedetails.php
+
+# File hashes (2)
+739a54032b89432bb4c9c33969f6b383
+f3aab811ae8163e09db40db201facc7e189d1a1b161be265202ca54b39b5e6cc

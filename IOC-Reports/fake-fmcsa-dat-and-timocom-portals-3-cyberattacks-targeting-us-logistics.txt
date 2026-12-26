@@ -1,0 +1,24 @@
+# Campaign: Fake FMCSA, DAT, and TIMOCOM Portals: 3 Cyberattacks Targeting US Logistics
+# Source: ANY.RUN
+# Published: 2026-11-17
+
+# Reference
+https://any.run/cybersecurity-blog/us-logistics-cyber-threats-3-campaigns/
+
+# Domains (8)
+dot[.]fmcsa[.]saferprofilereview[.]info
+dotcompanyinfo[.]com
+highwayonboarding[.]net
+motus[.]iconnectdataconsolidation[.]online
+motus[.]relayconsolidation[.]online
+smart-url-worker[.]denisfsr-kemp[.]workers[.]dev
+termsconditionsrelease[.]pro
+update-dat[.]com
+
+# IPs (2)
+45[.]139[.]84[.]200
+87[.]120[.]104[.]213
+
+# File hashes (2)
+56970620ba88b24aa993099cebbe7d5e118447b52450e886f9f896abc88ceab0
+925a9d35a32e1a6a1ce1ae4b9ff09e289184d4d925d700752c99f15ab04296dd

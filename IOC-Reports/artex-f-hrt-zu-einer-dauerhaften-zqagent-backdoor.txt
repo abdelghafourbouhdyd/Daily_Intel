@@ -1,0 +1,23 @@
+# Campaign: ARTEX führt zu einer dauerhaften ZQAgent-Backdoor
+# Source: NVISO Labs
+# Published: 2026-11-23
+
+# Reference
+https://blog.nviso.eu/2026/11/23/https-blog-nviso-eu-2026-11-20-artex-fog0003-zqagent-backdoor-de/
+
+# Domains (1)
+bloonspace[.]com
+
+# IPs (1)
+37[.]122[.]150[.]15
+
+# File hashes (9)
+0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f
+2cbeaed3a591219c0eca708b4cb9f4e249231b89
+7e9fd6f02d35806af0b7447038322fdf0eed4318
+8211127a7bc385bc784822d22f69c426
+97669d76529bc5efd4fa6506de13fb71
+a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357
+c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296
+e9a03f331f3d737a2dcf479a54b94fd7
+f585e980a16e52b8da2d2328dc5688cb0a1dc5cd

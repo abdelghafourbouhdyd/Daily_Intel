@@ -1,0 +1,16 @@
+# Campaign: China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack
+# Source: Zscaler ThreatLabz
+# Published: 2026-12-09
+
+# Reference
+https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+
+# Domains (1)
+asdqwe[.]faoiai68[.]xyz
+
+# IPs (1)
+170[.]205[.]30[.]211
+
+# File hashes (2)
+5cbd8c7c0e461950b4c5570f190abb92b957ed57b88a6ac7bbf2a2280f5b1a87
+8d7ac70542daeb27de4dd74ab606ccae3365fe619fbec42924f6d7ba44f50363

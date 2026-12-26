@@ -1,0 +1,37 @@
+# Campaign: Fake “View & Sign” and Adobe Acrobat Lures Deliver Attacker-Configured ScreenConnect Clients
+# Source: CloudSEK
+# Published: 2026-10-29
+
+# Reference
+https://www.cloudsek.com/blog/fake-adobe-acrobat-lures-deliver-screenconnect-remote-access-clients
+
+# Domains (8)
+clickksy[.]icu
+greenandverified[.]site
+intentionallydurable[.]site
+intentionallyevaluated[.]site
+interestinghub[.]site
+motormotif[.]com
+prependinganalysis[.]site
+testedinception[.]site
+
+# IPs (12)
+103[.]153[.]182[.]197
+107[.]172[.]140[.]34
+107[.]172[.]249[.]7
+107[.]174[.]242[.]105
+142[.]93[.]157[.]161
+144[.]126[.]224[.]49
+157[.]230[.]48[.]85
+161[.]35[.]120[.]164
+167[.]99[.]232[.]192
+172[.]245[.]145[.]8
+192[.]255[.]139[.]9
+192[.]3[.]109[.]170
+
+# File hashes (5)
+1552fa772ad501e9b7024a0952bbc30637be23778896492e372a9aee463fa06a
+56a0c57d46e182827f1356e566337f9fd54404f9637c19369b188c39d3d127d3
+c7a4e83ae354d5c60acb878cc3a7c9fc06287e03a054fb7e8bc0b8fe6fa0a3f9
+dcd9db5cfaa4d1351d6d54e1be1ab87a21bcd9289e966e79d550ebffb2903660
+e98a5f363645ab41597d73dc9df7859b154fb0a2a08e23623050c217e4f77d5d

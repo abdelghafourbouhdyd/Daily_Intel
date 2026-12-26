@@ -1,0 +1,14 @@
+# Campaign: NightEagle targets Russian companies
+# Source: Kaspersky Securelist
+# Published: 2026-09-16
+# CVEs mentioned: CVE-2020-0688, CVE-2019-0708
+
+# Reference
+https://securelist.com/tr/nighteagle-apt-ghostcontainer-and-tunneling/121323/
+
+# File hashes (5)
+1dcafb7f8448683281106b06dd22409a
+1f3034b706c78b35d8e34044e68c693a
+3ecd1cd627d0340c92901a478a7caad8
+4aa9fb1bf9223dfcdac920759bc7a3c7
+631fb131a56caf4ca0f287ed73e876ab

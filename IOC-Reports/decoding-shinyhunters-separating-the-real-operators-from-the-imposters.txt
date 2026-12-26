@@ -1,0 +1,19 @@
+# Campaign: Decoding ShinyHunters: Separating the Real Operators from the Imposters
+# Source: Cyble
+# Published: 2026-12-03
+# CVEs mentioned: CVE-2025-31324, CVE-2025-42999, CVE-2025-61884, CVE-2026-35273, CVE-2026-42608, CVE-2026-21858
+
+# Reference
+https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/
+
+# Domains (3)
+bf[.]st
+breached[.]rs
+breachforums[.]ai
+
+# IPs (5)
+176[.]120[.]22[.]24
+91[.]202[.]233[.]104
+91[.]202[.]4[.]68
+91[.]215[.]85[.]103
+91[.]215[.]85[.]22

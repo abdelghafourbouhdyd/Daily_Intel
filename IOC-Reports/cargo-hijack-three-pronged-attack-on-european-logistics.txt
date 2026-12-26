@@ -1,0 +1,50 @@
+# Campaign: Cargo Hijack: Three-Pronged Attack on European Logistics
+# Source: Cyble
+# Published: 2026-12-23
+
+# Reference
+https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/
+
+# Domains (25)
+app[.]gps-trucking[.]com
+cargo-linke-urope[.]com
+cargo-portal-europe[.]com
+cargolink-europe[.]com
+carriers-access[.]com
+ceva-access[.]com
+cevalogistics-transport[.]help
+claude-protect[.]help
+eurotransportportal[.]com
+form[.]ceva-access[.]com
+google[.]registrations-logistic[.]com
+google[.]registrations-logistics[.]com
+gps-express[.]help
+gps-route[.]com
+gps-trucking[.]com
+logistics-carriers[.]com
+outlook[.]registrations-logistics[.]com
+playgoogle[.]cargolink-europe[.]com
+playgoogle[.]ceva-app[.]help
+playgoogle[.]logisticstkwcargo[.]com
+playgoogle[.]tkw-logistics[.]com
+registrations-logistic[.]com
+registrations-logistics[.]com
+striebiggcatrans[.]com
+web[.]ceva-access[.]com
+
+# IPs (1)
+13[.]63[.]66[.]26
+
+# URLs (3)
+hxxp://69[.]55[.]61[.]82:3456/api/v1/
+hxxps://cargo-portal-europe[.]com/cargo-portal.apk
+hxxps://gps-trucking[.]com/downloads/GPS-Trucking.zip
+
+# File hashes (7)
+1b9ca1627746a2530c25d02623c33e61892e9adb3639d1609a3b5dcea5da8a9f
+22d19be14c05688b4bb1bc695798ca0e0905390acb13f4c70c0b78b7a0aa744e
+61954bab16df91e7a1c940a2bdd5a5cf3c61b529a7c75a5ff21ac78f15c61a86
+9ecd2289aad1a8ee6cdd18e0b6b9ae84a9eac46984470d7be183c69abe933cb1
+da35c8ebc3ff6670b24aba1e04206a01a3ea17c6b045f8fc15f5c37cabfeef7c
+e1931b65c2701c6ef4169b80fd9657c3121db261eafcf9401fe64fb07aeec39c
+f86aaa903207427491c4c728049befce7f2dca88824032d42fb983eb286a5ec8

@@ -1,0 +1,31 @@
+# Campaign: From Streaming to Stealing: Mirax and the Rise of Server-side Android Device Takeover in META
+# Source: Group-IB
+# Published: 2026-11-05
+
+# Reference
+https://www.group-ib.com/blog/mirax-android-device-takeover-rat/
+
+# Domains (2)
+kenobuias[.]com
+oscofneuid[.]com
+
+# File hashes (19)
+0d83344fee8973165e5009768c1752095a57f3c1
+20068b91036145b3e1b1d7e294b7a2f5ba26bd7f
+2b5eeabbc52a25172123c2e7789c977e6bb557af
+3a1f9060dad56cd08e87fcafa2c87b99295b3db3
+413e1c8661ec11fc8e7f9a7caccfc9c54cb1ea3d
+562d8360854005e90ae316c1350b9660ffd3e6f9
+6a37c3d4beb80ae1689dbbedcb53a86f85c8e44a
+746dc75b1b887812db37b3801e104d887b2c8707
+8531fe2db41e9e08525080be6d3e8092c5ffa5f8
+9e6889b1445e30d9d28849cbffed5a3123408646
+ace41996dc5b7ecdb68c2222fc7af8e6f3b7d839
+b164a1bf2c7b478ce040e479377526c00885ab7f
+b9e84889c9760460f53c9b49cb43a636bb721d28
+c8f5abb80e9c936d6bd5da99c10e829cde69a8f5
+c9258f527fe447431ff983aa76866e340db98e60
+cca7187d5cbf31b3e785f21309bb60b9247a4fb4
+d7b4d33c38deb0978b71ef79ff4df9fb90118cc2
+da997eeb64a3879af819c5cdda3aa5a236c55a25
+fd4a2c02ab5a99b5420538c8b1bfef6fa4fbd7fe

@@ -1,0 +1,23 @@
+# Campaign: Determined Attacker Uploads Malicious Webshells to Parks and Rec Management Platform Servers
+# Source: Huntress
+# Published: 2026-09-30
+
+# Reference
+https://www.huntress.com/blog/parks-recreation-platform-webshell-attack
+
+# Domains (2)
+chat[.]ririmochii[.]workers[.]dev
+fk[.]bubuneeko[.]workers[.]dev
+
+# URLs (3)
+hxxps://chat[.]ririmochii[.]workers[.]dev/core.js
+hxxps://fk[.]bubuneeko[.]workers[.]dev/_cf/ice
+hxxps://fk[.]bubuneeko[.]workers[.]dev/_cf/rel
+
+# File hashes (6)
+0d8f7bf30aa1ac95d59fed24c433dd2b3d57767f38c088721699c841c6e861d3
+0d93c3a8ded46887f79ac4ca7f238c458de2231243176f6c05062e34f238d19a
+5f69ff7a2e024f94cc5f816fa16c90054b09d9ac430b1f8b0631dfdd4472905e
+7bb594a77f726bf21a49f717024f2915f82f47eb623d2ad305259301de1f1ab4
+b06b581d91f4108900d188c3ee1af18502a8cb65d4e101663b791bd670867485
+e9dee286069afb6b411febb96b91a963cd16baffbf8b6aa951e0ef1a7e0e3879

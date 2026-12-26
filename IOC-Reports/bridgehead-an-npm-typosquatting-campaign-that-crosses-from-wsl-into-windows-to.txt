@@ -1,0 +1,22 @@
+# Campaign: BRIDGEHEAD : An npm typosquatting campaign that crosses from WSL into Windows to plant a crypto-wallet stealer
+# Source: CloudSEK
+# Published: 2026-08-20
+
+# Reference
+https://www.cloudsek.com/blog/bridgehead-npm-typosquatting-wsl-windows-crypto-wallet-stealer
+
+# IPs (1)
+193[.]70[.]34[.]101
+
+# URLs (1)
+hxxp://193[.]70[.]34[.]101:20099/vote
+
+# File hashes (8)
+52c11f246309cce5556a00408bafb9868622114903dbd8128dc4ce3eca2df27a
+5b3f19d74777d91fed30e175df27fa44
+6888d4c54ef2b5bf23889f9637c2efe77e1d2af4724d315b73d646cf5547dc73
+6f088ade49456db2422c3edfbb9998f4a3e9cce7c4c00a7279fb45d672a82b7d
+8b604d8e2079d2375b2888e44ac492dd
+8bab26f4f68e0e26f0bb7960be334d5b520ea452
+b037c12805cbc47ea1247ec2c9e16494
+ed61c1982cbd45be3f01ddd9353f026c

@@ -1,0 +1,20 @@
+# Campaign: Fake Card-Service Apps: How a GitHub- and Firebase-Controlled Android Trojan Targets Indian Bank Customers
+# Source: CloudSEK
+# Published: 2026-12-03
+
+# Reference
+https://www.cloudsek.com/blog/fake-card-service-android-apps-target-indian-bank-customers
+
+# URLs (2)
+hxxps://raw[.]githubusercontent[.]com/shivanisharma35745/mdevonabhikolmic/refs/heads/main/bopmsderwkomdg.json
+hxxps://raw[.]githubusercontent[.]com/shivanisharma35745/ondevmdponhdvfg/refs/heads/main/vgfderobnhgfr.json
+
+# File hashes (8)
+420dcde32f056d72a6428ee28ee36cb7b44d7c19488c32a7550ce66331f3929e
+6215f00baa4bf18bab5792fc796bfc5555917240f14f7c7e672d956888d75c96
+64e44b35eb9f8ad8c3ec0778407b79af11d0776b12b75f9f6e500a38464cef13
+933a1c6aa7da937181643bb74526841c9b7a0b5021437667a112034676566bdd
+9c5ff7c232cb878fdefd963171f3cdb13cc8a1c6ecfa1fdae4cfba63e7642a5a
+a14032b9885e6f56f45b7a70980d5caa962464eece6906c8c272ffcd53e79a0f
+b01a333d081e7e80875fb308c618f2a42f8ef57ee0734479e61d1f23144cfb7e
+f2f810dc7ed753c5f577de333f88e2468537b845c757c28e9099def7016fa5ec

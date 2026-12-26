@@ -1,0 +1,70 @@
+# Campaign: The Crypto Wallet That Never Opened: Tampered Exodus Installer Hides a Modular RAT
+# Source: Huntress
+# Published: 2026-09-01
+
+# Reference
+https://www.huntress.com/blog/exodus-crypto-wallet-installer-rat
+
+# Domains (46)
+api[.]27inbarbadostours[.]com
+api[.]504guaratv[.]com
+api[.]b2compages[.]com
+api[.]elcaminodesermadre[.]com
+api[.]ideasnation[.]net
+api[.]jyfgarriga[.]com
+api[.]onemkscleaningsolutions[.]com
+api[.]rezperfect[.]com
+api[.]shopfoora[.]com
+api[.]shuyinla[.]com
+app[.]bcntextilrep[.]com
+app[.]conviertenoensi[.]com
+app[.]geutex[.]com
+app[.]micheladafestelpaso[.]com
+app[.]rtpsenior4djp[.]com
+app[.]sentiented[.]com
+app[.]shuchipharmacy[.]com
+app[.]springstore[.]net
+app[.]stateyatra[.]com
+auth[.]auravp3[.]com
+auth[.]clubvp3[.]com
+auth[.]esalesrep[.]net
+auth[.]h-dsf1034[.]com
+auth[.]nailedbynakole[.]com
+auth[.]secureswallow[.]com
+auth[.]shuchimed[.]com
+auth[.]speaktowinclients[.]com
+cdn[.]baraldes[.]com
+cdn[.]cobraporganardinero[.]com
+cdn[.]estudiod2[.]com
+cdn[.]jiyaoglass[.]com
+cdn[.]planningportfolioweek[.]org
+cdn[.]shinozen[.]com
+cdn[.]snsafirieik[.]com
+cdn[.]speaktogrowbiz[.]com
+cdn[.]yenoox[.]com
+static[.]ariesglobalsoft[.]com
+static[.]cistecca360[.]com
+static[.]emialvarez[.]com
+static[.]gompl-rggsrve[.]com
+static[.]metodorace[.]com
+static[.]premios-king[.]com
+static[.]suplenation[.]com
+static[.]trythecrowdmakers[.]com
+static[.]turboleadslab[.]com
+us05[.]org
+
+# IPs (1)
+35[.]212[.]159[.]20
+
+# URLs (1)
+hxxps://lgapistorage123[.]table[.]core[.]windows[.]net/Tables
+
+# File hashes (8)
+2f47cfbb13f7a8a2d30d287f4ddd974fabea6762ad9781d438eb53da41b4582d
+5274e93e35586a341d14b50cdf8413d59c51fd94f32bdc70bfdfb77198367603
+5fe753945da0eaac2c2ef3845cba603dea6c3e8529fa581d7e0192f8af60391a
+7e74f6e2eb7a17a8d25bb322a14c392c9d92c6ab29fc66b50221da134a1bdba8
+84437d4239d2a3d90c4faad0a3c0630b2f61a40f7bbd12109bef74d7613b8756
+8c3b41ea5a85778145a6e5772bfee2eb0f8b027d0af199fb71a76dfb8bb29e5a
+c513a7346484ee69a2931c4a89956ee50aa63e4366ef989315e669d8f10d7485
+fdd376562aac4be64fb635546a61e1912ff2c353360db73d2c553dcbb5a44f54

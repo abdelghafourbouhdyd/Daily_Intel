@@ -1,0 +1,82 @@
+# Campaign: Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution
+# Source: Kaspersky Securelist
+# Published: 2026-12-16
+
+# Reference
+https://securelist.com/python-pickle-exploitation/122317/
+
+# Domains (2)
+tog[.]re
+xj39k2update[.]pythonanywhere[.]com
+
+# IPs (16)
+114[.]116[.]227[.]194
+125[.]34[.]198[.]147
+128[.]204[.]218[.]63
+136[.]243[.]156[.]104
+136[.]243[.]156[.]120
+155[.]94[.]155[.]111
+192[.]248[.]1[.]167
+20[.]239[.]69[.]211
+217[.]76[.]63[.]67
+42[.]193[.]97[.]228
+43[.]156[.]213[.]200
+47[.]105[.]186[.]146
+47[.]112[.]242[.]70
+49[.]234[.]67[.]167
+5[.]78[.]73[.]122
+91[.]185[.]189[.]19
+
+# URLs (15)
+hxxp://114[.]116[.]227[.]194:10000/1.txt
+hxxp://125[.]34[.]198[.]147/XYFf
+hxxp://155[.]94[.]155[.]111:81/private/manager
+hxxp://20[.]239[.]69[.]211:8001/test.html
+hxxp://217[.]76[.]63[.]67:81/private/manager
+hxxp://42[.]193[.]97[.]228/shellcode.txt
+hxxp://43[.]156[.]213[.]200:8899/u6rs/mr3045/cb?m=MARK&calc=42×101
+hxxp://47[.]105[.]186[.]146:8080/shell.txt
+hxxp://47[.]112[.]242[.]70/code.txt
+hxxp://49[.]234[.]67[.]167/d41d8cd98f00b204e9800998ecf8427e.html
+hxxp://5[.]78[.]73[.]122:81/private/bins.sh
+hxxp://8[.]140[.]31[.]4/a.html
+hxxp://xj39k2update[.]pythonanywhere[.]com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai
+hxxps://eozlys11waso3oz[.]m[.]pipedream[.]net
+hxxps://tog[.]re/shuuush
+
+# File hashes (35)
+00d3e394a6772d1ce995cf144b253773
+024165b73797e5231a8802bb3cb96175
+0577dc67598587cb042f3f2e3f4b611d
+07b9e2b8be3bd690683ef0647c3b2034
+10c50c794103cacdf73e9197dcd21cb3
+129d8504b6c2dcacc2d58ad24183f28e
+1d5a933bd2e5c0ffbaa1bba5a8085f3a
+23304394a31721b54db7265c5c53e75f
+24299f5060a6236ff88ab2057f37ccae
+2b5748d1ee64a2ae2197e6e512eba7aa
+3f6a7475cce2dc7d19bc393f4eb86207
+44b8d4c1ec0c96876eb2c88a0e2b746f
+46d511a60a1877e1a26684338cf6a3d1
+49f1336d3e739947e825df8db0031376
+68f8bf43cf72cdb0ef78ec6b21607b9f
+78aed7b0705ee345f927d96f0e2c6f81
+7a430925ec0a659f10951ab1afd77267
+8f7f73004a1b6831ac40a18dd8394a7d
+991b5a9910dd0897672f677135a9ee6e
+a4be55834e30d708806f414431c8d2a6
+acb196b12da39568e5260b54aa98440e
+ae1b5a9a2ab8ee6cdd4c6f24f1f4105f
+afaa2a54406b645e140a72cc6ede8fd2
+c2b8a998030188c68cbd3da27d83bde4
+c498087e04e8d188f659e3afd4a3b94e
+cdc3d3710199eac37ec8711a0b22498d
+d0171ad9a0a2c3da0eaa361be90a53c4
+d227f21791eed8e6c65d206c61897f01
+d9d8f097970610f8c1cb654f2fa2cda4
+ea5927f1d03a5e9cf1f4d140e9987fa1
+ed16139dace781005041578ae0d760ef
+f11e538c403c773b86b774e06542f846
+f27b50de271e886b0ab2eb426144be4d
+f874aa1036dfe0cf6d9968e11943b012
+f984e24930ed6fb4f94be93c60c84a48

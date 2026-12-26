@@ -1,0 +1,32 @@
+# Campaign: BITTER Expands Its Arsenal with PapRAT
+# Source: FortiGuard Labs
+# Published: 2026-11-02
+
+# Reference
+https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT
+
+# Domains (9)
+felixfuturenext[.]com
+gomescareerplans[.]com
+goodnfortunes[.]com
+netmansrvdns[.]com
+rappellingaart[.]com
+rivingtonclarks[.]com
+techtalkhelp[.]com
+www[.]chestergreenfarming[.]com
+www[.]rivingtonclarks[.]com
+
+# URLs (6)
+hxxp://gomescareerplans[.]com/docs
+hxxp://gomescareerplans[.]com/docs/?vid=%computername%G^
+hxxp://www[.]rivingtonclarks[.]com/beautiQuewonders/banaNa.php
+hxxps://felixfuturenext[.]com/Epistemological/
+hxxps://goodnfortunes[.]com/ucl.php
+hxxps://techtalkhelp[.]com/talk.log
+
+# File hashes (5)
+411c0b9a2f98b927d806a685faf0c1ab1005647b4816157008892347fb88546b
+569a21b519aaac8c92f653d708ab6ef34e3f38ea967f47e041d1e2425f6a4b33
+a3081df333ca7f18bd90d10a45125ab5011dcf9d2806feae2935f09cab07da4c
+ccefbdec2718d864d9d33c743aabfcef88a8d7904d1c598bfcf15cf5f3591c88
+e3992f8c945b0761242377cba32d91b0a390c7cecd79478439843d93e6d2b76b

@@ -1,0 +1,35 @@
+# Campaign: Blinder Tunnel Campaign Targets Iraqi Infrastructure
+# Source: Unit 42
+# Published: 2026-10-06
+# CVEs mentioned: CVE-2026-88771, CVE-2026-88772
+
+# Reference
+https://unit42.paloaltonetworks.com/blinder-tunnel-targets-critical-infrastructure/
+
+# Domains (7)
+asdfafadafg[.]online
+cloud[.]g-drive[.]cam
+drivegoogel[.]cam
+googeldrive[.]cam
+googelmeet[.]online
+meetonline[.]cam
+portal[.]sharjahairport[.]cloud
+
+# IPs (4)
+38[.]180[.]136[.]127
+65[.]109[.]214[.]145
+87[.]248[.]129[.]239
+91[.]107[.]156[.]29
+
+# URLs (1)
+hxxps://cloud[.]g-drive[.]cam/signin/v2/identifier?from=landing
+
+# File hashes (8)
+3fd810a3aa0039993393741b32287c367a9a5037a41e826906440887cdd3ed13
+53f35e49eb9b271fd8cbcd3daacb525328dbf159a03dbd1c7adebe0363daa402
+6e7d9b33f1e72ea1ede71373a604ecdb060dab7d42055179c1eede9ecd1fd239
+76273382e4252c1f60a2251141e108942494409c759358320735891762c0682e
+7cc571aca6d8715d9aaad3d83e1bcd30467565d583db1dfe73697c5d00a1f875
+d3561bd4aad003dc3e08157b0891860bb496b80cd6e44901692e08ab1d4e8260
+f5b12772db6817f7a765a6fe7565fd3d4f87edc28e42fe3ec0244a372a410fc9
+f5ba1645694c62f527ed6ceda8c68a5c3dd92b4032439167e8e937e72803b4bd

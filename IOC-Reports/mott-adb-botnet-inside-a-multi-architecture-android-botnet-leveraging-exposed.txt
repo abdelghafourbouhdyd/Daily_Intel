@@ -1,0 +1,26 @@
+# Campaign: MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations
+# Source: CloudSEK
+# Published: 2026-12-22
+
+# Reference
+https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks
+
+# IPs (1)
+136[.]0[.]57[.]36
+
+# URLs (1)
+hxxp://136[.]0[.]57[.]36/android
+
+# File hashes (12)
+3fc5cc60f736671b4f146a493c0b79582a330bacfc01c94c057d44d507db2ea7
+4205345791f5f1172c948d87c56eaed8f4007bcbe7f40e62af39662438eba3dc
+6b5c0f2aa080c41a53fe2b2efba58abf2261f84296bd296342fc083c75df4a9d
+723f4211c870355a1feca4b013fdd3fe201ee40582ded9092901913d1296fc5d
+8779762d61eb74758c4017ec997f489a03e3a64c3c06d0ced1da355c2bed9f08
+9123f26b27bf2a5e70929c79a5f4804b88f1feb18a1d4f3a89b2af47171bc656
+b26b6e23108ce4c3e8d58cd3f5d2dfbe0c1df9926dde56da88abb52b2203fb48
+bf5f35e0b50f3db841071876b674ee6dd9e3fef5d3359afde45d35829e700e53
+c1b8cee0f3c370a574652ca95dfe90d85ec469b1ab6fc12a2849f1f086625b4e
+c38f50a85e9c2a8089175bdf343ec774b910b27afb95ff83362eaf325bb62b28
+c56ac151711fdf280da37b53f2b5973c205cab1ed07136083ad41e2a730d75f6
+e1c7e83cdfba21dab08b586a9c887bd46632c25d8b2936a71e73beca439fdac7

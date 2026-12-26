@@ -1,0 +1,30 @@
+# Campaign: Mind the (Patch) Gap, Part 2: Fake Websites Used to Deploy Chrome & Windows 0-Day Exploits
+# Source: Volexity
+# Published: 2026-09-21
+# CVEs mentioned: CVE-2026-85046, CVE-2026-87491, CVE-2026-85880
+
+# Reference
+https://www.volexity.com/blog/2026/09/21/mind-the-patch-gap-part-2-fake-websites-used-to-deploy-chrome-windows-0-day-exploits/
+
+# Domains (9)
+americanprgoress[.]top
+borneobulletins[.]top
+chinadigitaltimes[.]top
+halal-navi[.]net
+halaltak[.]net
+outsourcingwise[.]net
+personclouds[.]com
+thecovnresation[.]com
+thecovnresation[.]net
+
+# IPs (1)
+96[.]9[.]125[.]52
+
+# URLs (1)
+hxxps://americanprgoress[.]top/chrome_cleanup.exe
+
+# File hashes (4)
+177652713dad3c128bd9195abf2b7603
+668aa5551315ab26b67118fbb29f8e4560a1e1af
+8858ea412dc306b3558885af18006c5ca24689e8875733b5e13b3c2692e603cb
+cbeeb7dd5e89261cde032825fd10bb80bad2e3fbf5b91fdc9137ad463ffa8f21

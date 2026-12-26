@@ -1,0 +1,13 @@
+# Campaign: Inside IRAHook: Unpacking an Electron-Wrapped Java RAT
+# Source: G DATA
+# Published: 2026-12-02
+
+# Reference
+https://blog.gdatasoftware.com/2026/12/38519-irahook-electron-java-rat
+
+# File hashes (5)
+00000000000c2e074ec69a0dfb2997ba6c7d2e1e
+0e167b5df8098eb17ba0f013e195137d588d5195d4d4448c8ad61d7dbafa6102
+586f498af8a0c8706396613b8867f92dfb07f5c7cd1bbe372cc5c4aa2a2ccd92
+906574866dc74bef6a7e72180b9c535cc4ec1701bd45b987112cba9d015adfbe
+e0dd7aee39e9e3400ead179fdbce18efac9b54e414d0313fa8ec2e657b66107e

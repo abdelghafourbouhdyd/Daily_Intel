@@ -1,0 +1,12 @@
+# Campaign: Inside a Global AI-Assisted Hacking Campaign
+# Source: Zscaler ThreatLabz
+# Published: 2026-10-21
+
+# Reference
+https://www.zscaler.com/blogs/security-research/inside-global-ai-assisted-hacking-campaign
+
+# IPs (4)
+161[.]8[.]161[.]140
+205[.]214[.]59[.]31
+23[.]248[.]226[.]250
+38[.]244[.]50[.]120

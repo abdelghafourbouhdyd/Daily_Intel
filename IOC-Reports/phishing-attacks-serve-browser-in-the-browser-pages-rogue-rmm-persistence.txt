@@ -1,0 +1,31 @@
+# Campaign: Phishing Attacks Serve Browser-in-the-Browser Pages, Rogue RMM Persistence
+# Source: Huntress
+# Published: 2026-09-09
+
+# Reference
+https://www.huntress.com/blog/phishing-bitb-rmm-attacks
+
+# Domains (9)
+adoube[.]vu
+hosthiifran[.]screenconnect[.]com
+instance-uxh86b-relay[.]screenconnect[.]com
+relay[.]goldenmelon[.]us
+relay[.]illuminantgroup[.]net
+scx[.]illuminantgroup[.]net
+selectstructure[.]com[.]au
+victory[.]mkc1[.]digitaloceanspaces[.]com
+wir[.]consultingics[.]com
+
+# IPs (1)
+144[.]172[.]115[.]59
+
+# URLs (3)
+hxxps://adoube[.]vu/2a8ed9baefcd
+hxxps://adoube[.]vu/filedocacess/file.html
+hxxps://wir[.]consultingics[.]com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=GOODVIBE&c=&c=&c=&c=&c=&c=&c=
+
+# File hashes (4)
+41d2097e8ac636a478aa011e12128c03b3b9bb3c8efca43d3c4f214ac8b1f07b
+9f5910d69a4fbc56ff1854e7e0df3199fbfddd7fe6b374f7d816fa6ae70ef991
+f048400c23add8c75abe189393d33c873c02c74eeaf43d47b950c8d643763b35
+fc96a04c615847f0fb1391f04d9d1aac7f78ddfb7d459168df0a4172b98354e2

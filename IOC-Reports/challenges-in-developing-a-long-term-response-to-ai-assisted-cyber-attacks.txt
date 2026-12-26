@@ -1,0 +1,12 @@
+# Campaign: Challenges in Developing a Long-Term Response to AI-Assisted Cyber Attacks: Lessons from Tracking Attack Infrastructure
+# Source: JPCERT/CC
+# Published: 2026-12-14
+# CVEs mentioned: CVE-2026-72898
+
+# Reference
+https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html
+
+# IPs (3)
+104[.]223[.]55[.]96
+176[.]65[.]144[.]71
+207[.]241[.]172[.]54

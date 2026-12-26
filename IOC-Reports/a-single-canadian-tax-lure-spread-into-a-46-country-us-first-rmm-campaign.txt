@@ -1,0 +1,54 @@
+# Campaign: A Single Canadian Tax Lure Spread into a 46-Country, US-First RMM Campaign
+# Source: ANY.RUN
+# Published: 2026-08-25
+
+# Reference
+https://any.run/cybersecurity-blog/us-campaign-malware-analysis/
+
+# Domains (35)
+2026t4form17718[.]vercel[.]app
+54511[.]ddnsking[.]com
+67pon[.]swoop2[.]me
+cevora[.]vu
+commonerdays[.]vercel[.]app
+crataxsummary1007341[.]vercel[.]app
+dashboarduat[.]paynnow[.]com
+dcsi23[.]swoop2[.]me
+ddn3[.]net2me[.]me
+docshared[.]org
+dxy43[.]ddnsking[.]com
+dyb32[.]ddnsking[.]com
+electrical-sei[.]com
+fillingconfirmation[.]vercel[.]app
+getdl[.]jorix[.]cyou
+gonzalezjaramilloabogados[.]com
+herculescalgarymovers[.]ca
+hiltonheadislanddeals[.]com
+mayteslaadvisorhq[.]s3[.]us-east-2[.]amazonaws[.]com
+mornixa[.]cfd
+mybcdc[.]ca
+officialsummarybycra[.]vercel[.]app
+openfodervbs4view[.]ams3[.]cdn[.]digitaloceanspaces[.]com
+pdfmarchlitestatementsscannedforyou[.]gixar[.]sbs
+quantechitsolutions[.]com
+quavix[.]vu
+reportstastementformarchreviewyourssaast[.]harnivo[.]cfd
+sharedconfirmationslip[.]vercel[.]app
+ssi11[.]letsgo2[.]me
+statemendetailsfilessenderderf[.]netlify[.]app
+taurusburgerco[.]com[.]au
+voretix[.]icu
+wurel[.]sbs
+xorlira[.]vu
+ypatellawoffice[.]ca
+
+# IPs (1)
+46[.]62[.]197[.]232
+
+# URLs (1)
+hxxps://commonerdays[.]vercel[.]app/LogMeInResolve_Unattended.msi
+
+# File hashes (3)
+132d864bb199105d639edb115249302243eafdb0fc21efb86cc6b6c0d49866f0
+41b731279b1778a9f578e4ed2589f46c4bef32793b292862cf96279a3ead1c41
+51f0cc172ced2e90acbc01c2872c697644380e597076350a6b286c96ab7ccb42

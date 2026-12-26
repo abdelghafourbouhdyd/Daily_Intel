@@ -1,0 +1,34 @@
+# Campaign: Agentic offensive framework used in software supply chain attack affecting hundreds
+# Source: Microsoft Threat Intelligence
+# Published: 2026-12-14
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+
+# URLs (5)
+hxxps://deutz-diagnose[.]de/zz9911b/b.php
+hxxps://deutz-diagnose[.]de/zz9911b/c.php
+hxxps://deutz-diagnose[.]de/zz9911b/g.php
+hxxps://deutz-diagnose[.]de/zz9911b/p.ps1
+hxxps://deutz-diagnose[.]de/zz9977b/c.php
+
+# File hashes (19)
+030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51
+07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505
+0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470
+1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478
+228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47
+2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606
+32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3
+65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715
+682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea
+7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905
+83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436
+847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf
+9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38
+9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b
+ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b
+b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb
+b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd
+c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389
+fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf

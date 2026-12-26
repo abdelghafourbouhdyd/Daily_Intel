@@ -1,0 +1,98 @@
+# Campaign: QuickFox Supply Chain Attack Used to Deploy FDMTP Implant
+# Source: FortiGuard Labs
+# Published: 2026-08-04
+# CVEs mentioned: CVE-2023-29059
+
+# Reference
+https://feeds.fortinet.com/~/966214247/0/fortinet/blog/threat-research~QuickFox-Supply-Chain-Attack-Used-to-Deploy-FDMTP-Implant
+
+# Domains (9)
+51quickfox[.]cn
+cdns3[.]51quickfox[.]cn
+www[.]google-apis[.]net
+www[.]icloud-cdn[.]net
+www[.]techcheck1[.]com
+www[.]wangmeng66[.]top
+www[.]wangmeng[.]xyz
+www[.]wangmengsb[.]com
+www[.]yahoo-cdn[.]it[.]com
+
+# IPs (43)
+103[.]231[.]15[.]135
+103[.]231[.]15[.]219
+103[.]231[.]15[.]248
+103[.]246[.]244[.]13
+103[.]246[.]244[.]20
+123[.]254[.]105[.]38
+123[.]254[.]106[.]148
+154[.]223[.]24[.]158
+154[.]223[.]54[.]159
+154[.]223[.]58[.]142
+154[.]223[.]58[.]64
+154[.]223[.]75[.]206
+170[.]33[.]128[.]5
+202[.]181[.]25[.]71
+202[.]181[.]25[.]73
+38[.]60[.]142[.]56
+43[.]240[.]12[.]34
+43[.]240[.]12[.]35
+45[.]125[.]15[.]100
+45[.]125[.]15[.]104
+45[.]125[.]15[.]111
+45[.]125[.]15[.]114
+45[.]125[.]15[.]115
+45[.]125[.]35[.]225
+45[.]125[.]35[.]226
+45[.]125[.]35[.]227
+45[.]125[.]35[.]229
+45[.]125[.]35[.]230
+45[.]125[.]35[.]231
+45[.]125[.]35[.]232
+45[.]125[.]35[.]233
+45[.]125[.]35[.]234
+45[.]125[.]35[.]235
+45[.]125[.]35[.]236
+45[.]158[.]180[.]250
+47[.]238[.]240[.]219
+47[.]238[.]64[.]56
+47[.]239[.]4[.]179
+47[.]239[.]93[.]49
+47[.]76[.]92[.]73
+47[.]83[.]122[.]51
+47[.]86[.]14[.]22
+47[.]88[.]21[.]252
+
+# URLs (1)
+hxxp://cdns3[.]51quickfox[.]cn/2025090411/update.zip
+
+# File hashes (30)
+03fd832b81dd54d2bf5f610a8ff27856
+11a6df1e15663ae89f59a9e598ae8987f42a632b
+173dd4190740b96f6f733c801b6428ed4b52b607
+19e760ee849eb7c1f100f2b7010a763d
+1f3031167f94b166cc7b69376a01c124
+2b6cdafdfe427a3de1a94a8a2ca1f09fc4c8f90e4f59089fd9b35b73185ed01c
+2cc0425a90a39ac4eedadd59caaafad5b50f8420
+2dd8681dcd218c88d1c78dfe939ec92b
+30d59c3d4916aa5fb24050c6aae7f8e4
+3449a349b6c8045b16df4f88d58c65c2bdf891bb
+3b79d95f7f7b58c401a3bc79f94ebb52
+3bd3b300f3278520819a06d0cb1f0eadbf946dbbc11352538246ff075eb427f1
+5cbb64375636e83b5f17d6083633cecc02e2a5f4168cd7cca5cdee36ccca9b38
+5e4ed6abbf555e5a542e3d4308ccd7bf
+5f3daf7417dd666213168eb6c7453cc7
+6634339b813e6105b5138de6ab67b016b8dfbf49233c29de9bab3207e8b50d24
+6932a20ac61fd3f93d7cfee414f6f46834068ac7c9ca011b054a6a10dc56b3d1
+7462ce2595119c928cf516ec33148dc2a39dd9f71636a5c849c7ed93b7c5ca06
+795594ad5e6f2868cc4d8ed12dabf4f3999a1477c6b250527c5ede9a98528fb9
+7ab7ffe4c233a4f2440f0fdeb2e117c788792281
+a195810c41f401c4b48cb557cf8ce60c2d807025
+a53d756f28457b1c4a239c91cdec8ed7b7da67a93e332e6df9621cbef8417474
+b194a997c9a653134bdb1f2d0c3137dcdacb54d5
+b1d344c9a1525373be6a3980fa85a603
+b370b674ce877b9c0a7708c7834aeb7eda983564
+c41b4e11e6a9e3b53da1f92b213de9f65a825c92
+d9db5cbc193ddaf4c0a265804fdef70c32451daaf2974fa9adf52ce1defac5f7
+dc666e9c148bbca5e21d8c9a97143575c075f53360f135e0191aed9e8278d396
+e0a92209dd62dae8460d934dc6b7ddd7
+e90d2730f3354ff1adf334b03c95eac3207d47b9

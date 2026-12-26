@@ -1,0 +1,16 @@
+# Campaign: MATCHBOIL: New tricks, same old evil intentions
+# Source: ESET WeLiveSecurity
+# Published: 2026-10-08
+
+# Reference
+https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/
+
+# IPs (2)
+64[.]95[.]10[.]223
+64[.]95[.]13[.]210
+
+# File hashes (4)
+050926727cdd74f0b3a8a098e60b76d10fb06b14
+1e2c4aac30edff86cd9a30bd08b199bcd3d0ccce
+c85d28f7d272ce2bbbfb9dae71d21bf25b8d00fc
+f886b615cb9e23ead2718ff2a61155acfb04ce9e

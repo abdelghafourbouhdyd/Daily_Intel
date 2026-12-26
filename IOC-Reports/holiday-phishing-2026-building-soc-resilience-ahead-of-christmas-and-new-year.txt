@@ -1,0 +1,28 @@
+# Campaign: Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year
+# Source: ANY.RUN
+# Published: 2026-12-15
+
+# Reference
+https://any.run/cybersecurity-blog/holiday-phishing-2026/
+
+# Domains (12)
+arcorglowhamper[.]com
+christmasdinnerparty[.]brainworks[.]digital
+dinnerivparty[.]brainworks[.]digital
+endyeardinnerparty[.]brainworks[.]digital
+fundline[.]vu
+msfoodsantapack[.]com
+ptgbyas[.]com
+rzwec[.]com
+solidladder[.]fearandthefarbank[.]surf
+uqwtrcf[.]com
+urospinxmas[.]com
+walmart-noelpack[.]com
+
+# IPs (1)
+2[.]26[.]172[.]181
+
+# File hashes (3)
+b0a888112eb34edbbe8e9e462ae4ab9d
+b7217257bdbaf0e06cb13ead893ab020bac323d0ecee346263e420037a72f3b7
+f5f4d00a01c78f86eaca09dccef50e0708f00d08eb49c7854c087c8253f67279

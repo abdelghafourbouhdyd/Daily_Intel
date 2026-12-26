@@ -1,0 +1,27 @@
+# Campaign: Fake Xeno Roblox Cheats Deliver Powerful Java Stealer Through Discord and Forums
+# Source: Bitdefender Labs
+# Published: 2026-08-03
+
+# Reference
+https://www.bitdefender.com/en-us/blog/labs/fake-xeno-roblox-discord-executor
+
+# Domains (2)
+ce953a0eb08246617b7f849486c4b26a7af37e9d2e8f0e13b3ae1bf0da8a70a[.]xyz
+solthere[.]net
+
+# URLs (2)
+hxxps://solthere[.]net/api/v1/redeem
+hxxps://solthere[.]net/justacoolkat10
+
+# File hashes (11)
+0aadd62b535e683a5a2fe31fde546d07
+0d03faf1764297c908158da77c8ffcae
+163c8d117ef5a4e4e9c3e92a726af0eb
+1a462c76efc4e73725b9e95c4a00fddb
+26a94168fa25af0bcb46a18ede50af86
+2ead73ed62f1c2beb9043ce92e774e0b
+4bdaf7792e908f163ebef137854c571d
+7b96170259a376ea79411c5713beb396
+9699bd6a448d0662a1e9e353223263b6
+9930036e8f787674db39094e21413e77
+d123dbb5c5980bfeb22586197d2cc403

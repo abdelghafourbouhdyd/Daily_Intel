@@ -1,0 +1,22 @@
+# Campaign: Group Policy hijacked: PAYLOAD ransomware weaponizes Active Directory GPO
+# Source: Kaspersky Securelist
+# Published: 2026-09-21
+
+# Reference
+https://securelist.com/tr/payload-ransomware-via-group-policy/121335/
+
+# IPs (10)
+104[.]164[.]55[.]46
+146[.]70[.]117[.]239
+149[.]102[.]229[.]154
+192[.]42[.]116[.]12
+192[.]42[.]116[.]50
+192[.]42[.]116[.]52
+192[.]42[.]116[.]56
+192[.]42[.]116[.]97
+37[.]19[.]210[.]12
+64[.]190[.]76[.]14
+
+# File hashes (2)
+0108656a3e1ade6ca4f21b084f5e1208
+bea5e267f24d7da59f6821bffdbff293

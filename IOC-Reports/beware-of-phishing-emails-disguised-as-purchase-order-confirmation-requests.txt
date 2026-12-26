@@ -1,0 +1,18 @@
+# Campaign: Beware of phishing emails disguised as purchase order confirmation requests (Xloader)
+# Source: AhnLab ASEC
+# Published: 2026-11-11
+# CVEs mentioned: CVE-2017-11882
+
+# Reference
+https://asec.ahnlab.com/en/96513/
+
+# Domains (1)
+www[.]dumbsplash[.]com
+
+# URLs (1)
+hxxp://www[.]dumbsplash[.]com/ilto/
+
+# File hashes (3)
+5bd3c5f273ba5ae4c4ae745c6943a4f7
+8b3542531d98a47524c0f468d0158996
+e0d7a34bc9f4590bc073d08b50c854d1

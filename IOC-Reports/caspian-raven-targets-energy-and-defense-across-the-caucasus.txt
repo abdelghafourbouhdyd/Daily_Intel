@@ -1,0 +1,24 @@
+# Campaign: Caspian Raven Targets Energy and Defense Across the Caucasus
+# Source: Check Point Research
+# Published: 2026-12-09
+
+# Reference
+https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/
+
+# Domains (1)
+regiontoday[.]com
+
+# IPs (6)
+143[.]20[.]97[.]146
+185[.]120[.]78[.]88
+185[.]32[.]124[.]201
+45[.]11[.]181[.]125
+46[.]30[.]188[.]124
+5[.]180[.]20[.]229
+
+# File hashes (5)
+4cd50ab93b32ec271abf5d7248a31d8f
+5dfa47b84bb4738e7ec7b38c9bf853bb
+63680900b42bf3f41f71c3a4cff80e15
+aad3b435b51404eeaad3b435b51404ee
+bccf1142ac13d64ffcdc03524654dce6

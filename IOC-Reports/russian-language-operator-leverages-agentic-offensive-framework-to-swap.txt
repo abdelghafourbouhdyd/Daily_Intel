@@ -1,0 +1,38 @@
+# Campaign: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware
+# Source: Censys
+# Published: 2026-12-23
+# CVEs mentioned: CVE-2026-125812, CVE-2022-0434
+
+# Reference
+https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/
+
+# Domains (7)
+intelij[.]cv
+moooooooooooops[.]cv
+mops[.]to
+msicenterservice[.]com
+myrealgames[.]com
+pentest2[.]play2go[.]cloud
+www[.]myrealgames[.]com
+
+# IPs (6)
+188[.]137[.]246[.]156
+192[.]162[.]199[.]167
+196[.]251[.]122[.]57
+45[.]91[.]202[.]47
+48[.]102[.]161[.]144
+89[.]105[.]213[.]118
+
+# URLs (7)
+hxxp://48[.]102[.]161[.]144:8901/
+hxxp://48[.]102[.]161[.]144:8901/setup-instaler.exe
+hxxps://www[.]myrealgames[.]com/files/Installer-setup.exe
+hxxps://www[.]myrealgames[.]com/files/dl.php
+hxxps://www[.]myrealgames[.]com/files/setup-file.exe
+hxxps://www[.]myrealgames[.]com/files/setup-instaler.exe
+hxxps://www[.]myrealgames[.]com/files/setup-installer.exe
+
+# File hashes (3)
+00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed
+246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211
+989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520

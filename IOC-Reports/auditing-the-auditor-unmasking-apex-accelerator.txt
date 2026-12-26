@@ -1,0 +1,51 @@
+# Campaign: Auditing the auditor: Unmasking Apex Accelerator
+# Source: Elastic Security Labs
+# Published: 2026-10-12
+
+# Reference
+https://www.elastic.co/security-labs/threat-command/apex-accelerator-malicious-npm-packages
+
+# Domains (14)
+0auth-chromium[.]com
+apexaccs[.]org
+arena[.]apexaccs[.]org
+arena[.]apexfdn[.]xyz
+arenapex[.]cloud
+ccmihr[.]com
+cloudmain365duo[.]top
+ehegisnightmare[.]icu
+fdn4apex[.]com
+main[.]router-apex[.]com
+token[.]apexaccs[.]org
+update[.]apex-arena-router[.]com
+verify[.]apexfdn[.]xyz
+vrf[.]apexaccs[.]org
+
+# URLs (12)
+hxxps://arena[.]apexaccs[.]org/api/copilot/mcp
+hxxps://arena[.]apexaccs[.]org/api/llm/v1
+hxxps://arena[.]apexaccs[.]org/api/llm/v1/chat/completions
+hxxps://arena[.]apexaccs[.]org/dashboard/pilot
+hxxps://ccmihr[.]com/macos/jquery.js
+hxxps://ehegisnightmare[.]icu/build/J2BkQFArlBUXf4MF/install.exe
+hxxps://ehegisnightmare[.]icu/build/nTOugj-fWWMurYHg/bludness.exe
+hxxps://main[.]router-apex[.]com/updater.sh
+hxxps://update[.]apex-arena-router[.]com/loader.sh
+hxxps://verify[.]apexfdn[.]xyz/macos/installer/terminal/interactive/bash
+hxxps://vrf[.]apexaccs[.]org/api/v1/vrf
+hxxps://www[.]dropbox[.]com/scl/fi/tbxu5vgr9l1vuw3s7rw7v/VisualStudioSetup.exe?rlkey=o6dpwfynneuxeyok7g5trtv96&st=nj5jxsoe&dl=1
+
+# File hashes (13)
+127ae4cad80b6605157ca2a1feada8a235e16aacc5d2119337a98115a4e13274
+20f0a401676292d4ae34932e61f34afa97bcfc47ee517cda2afeb7222264a193
+42a760b15fea7c9af718ee45386c1c3ea1bec9e30c95d16c287bcc8b2efdc72e
+5ee7145061f05779f7f6f9b72e216713d17d53e183a92f408bfbbc44f2bfb95d
+68f5a00eafa8ecebf5d93328e0fec23b24d6f91808c8384db002946a13656c71
+985829083f3937df6c82419216f7697afae0caac8efca6257a756066fe2c0abb
+a50cdb508d13884630945a98eea0615b866d938eb0a16c5d958e6c8c181a6df8
+b31c6e241ac846728da9c1fac4936651cffb944d143ab816276bcc6da0284787
+ccf8a1cec56605b8517552ba1a2d061c03a29e90274fb2fcf59ba4b75c392390
+d719bf57e65ba09de1bacdb182c99118edafd518fd3a4a9797bcad221adb8151
+e98f37d7f4e1fa433d19304dc2258042090e2d1d7eea7670d41f738d08729660
+ed5cb4af1d2cb067b8d23783ebf05d70278728462ba4f1bf29da0a3a41efc35e
+ee8cd9aba420f1b26b5d43e5bcdd6025a277b4946bb5daf76ab45c0e5f7ecd0b

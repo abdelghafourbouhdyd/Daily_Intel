@@ -1,0 +1,16 @@
+# Campaign: North Korean IT Workers Scheme: Detection IOCs and Tactics for Government and Corporate SOCs
+# Source: ANY.RUN
+# Published: 2026-08-20
+
+# Reference
+https://any.run/cybersecurity-blog/how-to-protect-organization-against-north-korean-it-workers/
+
+# IPs (8)
+104[.]250[.]148[.]58
+107[.]150[.]38[.]250
+185[.]152[.]67[.]39
+192[.]200[.]115[.]226
+199[.]168[.]112[.]175
+206[.]217[.]134[.]34
+45[.]77[.]71[.]42
+89[.]187[.]185[.]11

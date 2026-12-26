@@ -1,0 +1,58 @@
+# Campaign: Stray Cat, Open Doors: How k0t Wanders Through the Network Edge
+# Source: Group-IB
+# Published: 2026-10-21
+# CVEs mentioned: CVE-2025-64446, CVE-2019-6693, CVE-2026-0257, CVE-2021-42278, CVE-2021-42287
+
+# Reference
+https://www.group-ib.com/blog/stray-cat-network-edge/
+
+# Domains (6)
+agent[.]afahimsa[.]top
+alknene[.]shop
+mesh[.]buttruyen[.]com
+meshcentral[.]girydsfsggvb[.]com
+radesashar[.]com
+sthyjk[.]com
+
+# IPs (9)
+162[.]33[.]178[.]213
+168[.]100[.]11[.]99
+193[.]149[.]176[.]50
+193[.]149[.]187[.]81
+193[.]169[.]194[.]21
+193[.]24[.]123[.]162
+62[.]60[.]131[.]43
+62[.]60[.]135[.]64
+64[.]94[.]85[.]14
+
+# URLs (7)
+hxxp://162[.]33[.]178[.]213:8888/
+hxxp://162[.]33[.]178[.]213:8888/clear-thinking_61.92.4_INSTALL.exe
+hxxp://193[.]149[.]187[.]81:1287/1.exe
+hxxps://64[.]94[.]85[.]14:4321/endpoint
+hxxps://agent[.]afahimsa[.]top/meshagents?id=4&meshid=DSZSDHzU1YSP83eNnHzSUfPPt5MFUC3UadztK7UJWbWttVfTo$auq8StiVu0p6ND&installflags=0
+hxxps://sthyjk[.]com:8443/
+hxxps://sthyjk[.]com:8443/clear-thinking_61.92.4_INSTALL.exe
+
+# File hashes (21)
+032473db4d66748eab524effe57a661d
+0dc1af7cfd336a7f075228defc730082
+13367fbba4344de87de418ab17de76f0
+158215c7371e868f3d0c7fd2e92f05026a8678a3635629d89bd6042ee543278a
+197f2621c80da7974c56d2ff1921e994
+1d1b76d30a69aa39b224053481483156f82dde026edd6f5d964f6e03f5f04a6d
+20dc8f1b8a313336c14e03bcb71ff6c8
+39c4decc4881ec02a47cd01c0fd8c3030527b466124ad03c6f99cfaa0ba0b72e
+4db6bea4c1e4bce5020039def4087a073f4753a6b297b2832c19c10423ac842d
+5318f29ef434341d989d543b14fd2a48
+552d0096f60c36a35c6096b3e4b38d743c29f8c56f3862fa3b7ef06c932e2a21
+6546801898d0b32f5050f49c5302f0366d630cc9
+6f5d18157425aa9697913ae1310f588f
+808145ec3351569083fda27a910ebdf9e054e8ca42e40c021af5d6712c2ab87c
+b39cf70a0194d32e00d7812c29ae1d6add77b823
+b686a811ad89671fbdb448d65f79488d2e562265
+bfd864ec0e6bd912f932e4f3ed80687736ee16e8
+e2c96e603323d8fc7c08678b793d56554faa6914
+e47a2b7ca6a8c009962871dbb667d128ad6b6162
+f05daaf66b200672d679a5ced8b67d4b48a4906e
+f9e95af4cda14dd5596c452a1a698f60412a7b2a9540321ee2a10b3bcbbd2a0e

@@ -1,0 +1,68 @@
+# Campaign: The invisible passenger in your car
+# Source: Kaspersky Securelist
+# Published: 2026-08-21
+
+# Reference
+https://securelist.com/android-head-unit-malware/121106/
+
+# Domains (15)
+a2[.]kshahnd[.]sbs
+a2[.]mdsjhd[.]sbs
+a2[.]nmnsny[.]sbs
+admin[.]uipoxy[.]com
+kshahnd[.]sbs
+mdsjhd[.]sbs
+nmnsny[.]sbs
+ovcloudcontrol[.]cdn[.]cardoor[.]cn
+t2[.]kshahnd[.]sbs
+t2[.]mdsjhd[.]sbs
+t2[.]nmnsny[.]sbs
+ty4523[.]space
+ty54fgd435[.]my
+ue886578433[.]online
+xmsae[.]sbs
+
+# IPs (3)
+107[.]151[.]248[.]132
+128[.]14[.]210[.]58
+144[.]217[.]243[.]201
+
+# URLs (14)
+hxxp://144[.]217[.]243[.]201/vr34der34/dex3.68.png
+hxxp://144[.]217[.]243[.]201/vr34der34/sh65.io\
+hxxp://a2[.]kshahnd[.]sbs
+hxxp://a2[.]mdsjhd[.]sbs
+hxxp://a2[.]nmnsny[.]sbs
+hxxp://admin[.]uipoxy[.]com/proxy/u/login
+hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2024-11-07/fa831c3c23824b99871163387bcda7ad.apk
+hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2025-06-10/fe71af9ecf174de48d2b2ccc2c15fb04.apk
+hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2026-06-08/bd80bd3c3d0e4bf6b5b4a825650d01f5.apk
+hxxp://t2[.]kshahnd[.]sbs
+hxxp://t2[.]mdsjhd[.]sbs
+hxxp://t2[.]nmnsny[.]sbs
+hxxps://a2[.]nmnsny[.]sbs
+hxxps://t2[.]nmnsny[.]sbs
+
+# File hashes (22)
+0fbaa7092204f4b1494e0b840b014774
+1dcf031c40ce456b6a36a00b0acf3d11
+3ad4bf5a86d26ffbf09cae42af330a98
+412e9243f2981bbea3894254d105b3b8
+44b6b213a6a3f299eaf88e078de95ecb
+67dc78e544ebce16b85dc7c195dfbc58
+6c2e34b30da42085240ede53ab6107d4
+71ab5517f71866279d0d87d37f2ae320
+89ef78f716a75964539f2db6520be362
+8b5e513144a6138a966ea59e68bf9da2
+9642ae619b3165d23c6349002d1abe24
+a4223ce4288a230d1e6c3ff2c7639045
+b067d5b0dbecbd6498bcdfba45dba77e
+ba27951b4ee1c341f4415d033369ecd3
+bd4d81cd27125ad3d9a114922d468499
+c6bfb1643ac7474ed8a7b4f96a187fdb
+d63bacd6d6709dd68a10ef9d374c7835
+de77c3303e93c9450424759f1741441c
+e119845877089d6f4b0a70dc7388f316
+e9f3a0dab6949ce2cddab9e0aa80ae1a
+f0e3f7eba2cde91e2dedb921bab47422
+f8cf8c23ff597700d471fb7767df8bac

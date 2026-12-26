@@ -1,0 +1,19 @@
+# Campaign: OpenSUpdater Hides in Recompiled 7zip SFX
+# Source: G DATA
+# Published: 2026-09-24
+
+# Reference
+https://blog.gdatasoftware.com/2026/09/38490-opensupdater-evades-with-recompiled-7zip-sfx
+
+# Domains (2)
+codeonicinc[.]com
+setupsoftwarecenter[.]com
+
+# URLs (2)
+hxxps://codeonicinc[.]com
+hxxps://setupsoftwarecenter[.]com
+
+# File hashes (3)
+a7666e5aa3c6ecae0295caa7c3f49714eb561d6e1be6807cf1020b79f1902cd0
+ba38916e82c47cff6de71791f179ce762e640e2975e40d6a1803d16ff591b752
+e99a053b9d6a414256177e1529417f85867d6ed355f6009300d626f63429753c

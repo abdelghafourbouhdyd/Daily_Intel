@@ -1,0 +1,73 @@
+# Campaign: Mirage Kitten targeting aviation and FinTech sectors across the Middle East and Africa with a new malware set
+# Source: Kaspersky Securelist
+# Published: 2026-09-01
+
+# Reference
+https://securelist.com/mirage-kitten-new-backdoors-noderabbit-pollcat/121244/
+
+# Domains (38)
+aceofspadesmanagement[.]com
+crossdwm[.]azurewebsites[.]net
+digimediaskill[.]com
+dnshnsdev[.]azurewebsites[.]net
+gamebarapp[.]azurewebsites[.]net
+gamebarappinformation[.]azurewebsites[.]net
+glmediaagency[.]com
+greenyjsgfd[.]azurewebsites[.]net
+healthcomfsdpower[.]com
+healthful-hub[.]com
+healthfullyrecipes[.]com
+healthvitalitycare[.]com
+healthyweightplan[.]com
+hecowime-aqdphyd4bbdef6es[.]westeurope-01[.]azurewebsites[.]net
+helptellerbls[.]azurewebsites[.]net
+hpjumpsrv[.]azurewebsites[.]net
+kyrasey-f8hfexa5cqamh7fk[.]westeurope-01[.]azurewebsites[.]net
+lifespotify[.]com
+mens-health-online[.]com
+msmanagementgrp[.]com
+msmanagementgrpmedia[.]com
+naturalapplication[.]azurewebsites[.]net
+neumedicahealthcare[.]com
+optimumhealthcredit[.]com
+oracle-challenge[.]s3[.]us-east-1[.]amazonaws[.]com
+plugplay[.]azurewebsites[.]net
+refreshhealthandwellness[.]com
+retaildemo[.]azurewebsites[.]net
+rgbteller[.]azurewebsites[.]net
+sahi-finance[.]com
+storview[.]azurewebsites[.]net
+timedrv[.]azurewebsites[.]net
+tubitak[.]azurewebsites[.]net
+userwellgtfs[.]azurewebsites[.]net
+visitfinancedentists[.]com
+wdisystem[.]azurewebsites[.]net
+wslmenus[.]azurewebsites[.]net
+wslwebui[.]azurewebsites[.]net
+
+# URLs (11)
+hxxps://GamebarApp[.]azurewebsites[.]net
+hxxps://GamebarAppinformation[.]azurewebsites[.]net
+hxxps://Rgbteller[.]azurewebsites[.]net
+hxxps://Wslwebui[.]azurewebsites[.]net
+hxxps://healthcomfsdpower[.]com
+hxxps://kyrasey-f8hfexa5cqamh7fk[.]westeurope-01[.]azurewebsites[.]net
+hxxps://lifespotify[.]com/api/users/b879746e-fed9-4211-a6da-4d8223681267/otp/validate
+hxxps://oracle-challenge[.]s3[.]us-east-1[.]amazonaws[.]com/Front-Technical-Challenge.zip
+hxxps://plugplay[.]azurewebsites[.]net
+hxxps://sahi-finance[.]com
+hxxps://visitfinancedentists[.]com
+
+# File hashes (12)
+0962f56d7ec69f4f2a0162dcbe22116b
+1ea83e4e4592b01e4acab63eb867bee5
+291ac3abe73c5158e59a437b75d5f0aa
+366515822d5ac1cc500711ef57a2e32e
+795e053a990a1569ffdcb57f48f6d085
+810f8e3b88eb05f710c09552941d6f56
+be086789568441d0d7e4679aee51f566
+cbaaf0900a13f28e380f49adecec932c
+cf449f1992c2819e62ac44a0b06ac2e7
+de5af16a3757ef700b01dc34d67079ae
+e259c5edf158aac4cfe14f77ddd0b196
+e95a4366686e3f786ea3c056fab5b0da

@@ -1,0 +1,78 @@
+# Campaign: SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts
+# Source: Bitdefender Labs
+# Published: 2026-11-26
+
+# Reference
+https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts
+
+# Domains (30)
+4kwallpapers[.]top
+avela[.]top
+best-pc-softs[.]top
+bmap[.]top
+cdn[.]static-contents[.]com
+content[.]document-hub[.]top
+dnow[.]top
+esora[.]top
+geliang[.]top
+gover[.]top
+grosir[.]top
+keshen[.]top
+lelebag[.]com
+merio[.]top
+okara[.]top
+pcsofts[.]site
+pitanie[.]top
+porugo[.]com
+rarer[.]top
+schools-account[.]com
+scontent[.]storys[.]top
+shashen[.]top
+static[.]docs-helper[.]top
+svc[.]workplace-local[.]com
+sybase[.]top
+upfiles[.]top
+volosy[.]top
+wallpaper-engine[.]pro
+wallpapers[.]top
+wallpapersengine[.]com
+
+# URLs (31)
+hxxps://4kwallpapers[.]top
+hxxps://avela[.]top
+hxxps://best-pc-softs[.]top
+hxxps://bmap[.]top
+hxxps://cdn[.]httplivelywallpaper[.]app
+hxxps://cdn[.]static-contents[.]com
+hxxps://content[.]document-hub[.]top
+hxxps://dnow[.]top
+hxxps://esora[.]top
+hxxps://geliang[.]top
+hxxps://gover[.]top
+hxxps://grosir[.]top
+hxxps://keshen[.]top
+hxxps://lelebag[.]com
+hxxps://merio[.]top
+hxxps://okara[.]top
+hxxps://openmagic[.]net
+hxxps://pcsofts[.]site
+hxxps://pitanie[.]top
+hxxps://porugo[.]com
+hxxps://rarer[.]top
+hxxps://scontent[.]storys[.]top
+hxxps://shashen[.]top
+hxxps://static[.]docs-helper[.]top
+hxxps://svc[.]workplace-local[.]com
+hxxps://sybase[.]top
+hxxps://upfiles[.]top
+hxxps://volosy[.]top
+hxxps://wallpaper-engine[.]pro
+hxxps://wallpapers[.]top
+hxxps://wallpapersengine[.]com
+
+# File hashes (5)
+3d155fb874cbef9bf44cff125520a437e791e6faf33efb9f5937097a99f6d31e
+419f95a427116725e8eb691a53afacaf71ca023139b3f78d51edf66d332b5ec9
+5f5f2d9a34e03dc59530173a1315c344dc690acee3cd7a65c3ff72da65ca68a9
+92686bac718b5853bc26abeafe3bd0d5a542060c94a8715e76dc1a62834f6691
+a1e3c512e1b8036d3c2fd2cc7bbefad7b2919000be169db110f1e32e8a085201

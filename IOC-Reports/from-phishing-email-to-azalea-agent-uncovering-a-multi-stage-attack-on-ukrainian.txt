@@ -1,0 +1,20 @@
+# Campaign: From Phishing Email to Azalea Agent: Uncovering a Multi-Stage Attack on Ukrainian Government Bodies
+# Source: Seqrite Labs
+# Published: 2026-11-23
+
+# Reference
+https://www.seqrite.com/blog/from-phishing-email-to-azalea-agent-uncovering-a-multi-stage-attack-on-ukrainian-government-bodies/
+
+# IPs (1)
+151[.]244[.]30[.]176
+
+# URLs (2)
+hxxp://151[.]244[.]30[.]176/194ff485-5d31-4a51-912e-b138e98ff750
+hxxp://151[.]244[.]30[.]176:80/505a3c0c-3cf2-4f5d-83b7-f6637ca3209f
+
+# File hashes (5)
+240196bff6c00f5365df69ed50b7164f56e9b1831236b80edc0782ea1e167234
+46f8061e237bcc615a0b17b83ff4042853ec42327034e1e3dba6df5f873264bb
+564754458cf28616e072c9b5fcb01ebe1de452a652c9b74fd1548c95ae257f5b
+5f4bc01dea3f65f2612a7e1ecb369e244e2417b2af8b0df7425b9ff04ff75101
+6803d4272e449eb77c6572c49c5aba1f933e2413def6f58252de5e8e867ae169

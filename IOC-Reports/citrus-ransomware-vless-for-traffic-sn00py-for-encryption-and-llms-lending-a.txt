@@ -1,0 +1,19 @@
+# Campaign: Citrus Ransomware: VLESS for traffic, Sn00py for encryption, and LLMs lending a hand
+# Source: Kaspersky Securelist
+# Published: 2026-11-11
+# CVEs mentioned: CVE-2026-54121, CVE-2020-1337
+
+# Reference
+https://securelist.com/citrus-ransomware/121879/
+
+# IPs (2)
+91[.]210[.]108[.]180
+91[.]210[.]109[.]118
+
+# File hashes (6)
+17b29b6c9de80402a45e321bbe1168fa
+7107fb029e7c63523e3aca5fc8e56b38
+9eee984b187423c46c10a63d080da15d
+cf903e4a1629aa0582fd0363b5786676
+d631627131b90d576d77f4bf530e1abe
+e251df2d0b7c3682965efb4d2009a2f4

@@ -1,0 +1,23 @@
+# Campaign: Caught in 4K: The Rhysida Files
+# Source: CloudSEK
+# Published: 2026-11-29
+# CVEs mentioned: CVE-2026-72898, CVE-2026-90436, CVE-2024-40711
+
+# Reference
+https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks
+
+# Domains (1)
+licensering[.]com
+
+# IPs (7)
+194[.]213[.]18[.]54
+194[.]61[.]120[.]233
+45[.]83[.]182[.]68
+5[.]255[.]101[.]162
+62[.]106[.]66[.]187
+64[.]95[.]13[.]164
+84[.]200[.]205[.]145
+
+# File hashes (2)
+847a0408ae3bc0362261ff294f4506994ca77d095afe9dcdd6d2e117f7d8def1
+a77215147d4584c0fb3b12be5473c31be67bdb34b21d2d00d912a4de2996b282

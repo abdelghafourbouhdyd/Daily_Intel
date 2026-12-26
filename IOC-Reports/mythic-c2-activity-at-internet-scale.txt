@@ -1,0 +1,18 @@
+# Campaign: Mythic C2 Activity at Internet Scale
+# Source: Censys
+# Published: 2026-09-15
+
+# Reference
+https://censys.com/blog/mythic-c2/
+
+# Domains (1)
+telemetry-update[.]services
+
+# IPs (7)
+142[.]93[.]52[.]11
+170[.]64[.]183[.]242
+192[.]169[.]176[.]54
+194[.]26[.]192[.]117
+65[.]87[.]7[.]11
+68[.]178[.]202[.]150
+68[.]178[.]205[.]17

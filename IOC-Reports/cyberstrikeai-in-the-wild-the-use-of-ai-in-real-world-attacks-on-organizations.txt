@@ -1,0 +1,23 @@
+# Campaign: CyberStrikeAI in the wild: the use of AI in real-world attacks on organizations
+# Source: Kaspersky Securelist
+# Published: 2026-11-02
+
+# Reference
+https://securelist.com/tr/cyberstrikeai-attacks/121715/
+
+# Domains (2)
+fastcdn[.]bar
+media[.]fastcdn[.]bar
+
+# IPs (2)
+104[.]234[.]26[.]163
+185[.]186[.]245[.]144
+
+# File hashes (7)
+09e1da2afa1216ecc55648ec8e122d2a
+0bbd08af95f877f1d568b03de2eb76b4
+2770562d104391b92b42671c270079bb
+29efd64dd3c7fe1e2b022b7ad73a1ba5
+74f57b3e897a4960dcdd5b7e8a54f9df
+805b9e4ae74c903787416800999b8418
+d726a8b4886c636f76ca6d30ef6a6ff4

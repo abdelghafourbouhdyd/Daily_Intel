@@ -1,0 +1,15 @@
+# Campaign: Caught in 4K: The Gentlemen Files
+# Source: CloudSEK
+# Published: 2026-10-05
+
+# Reference
+https://www.cloudsek.com/blog/caught-in-4k-the-gentlemen-files
+
+# Domains (1)
+forgitlab[.]com
+
+# IPs (4)
+141[.]95[.]252[.]30
+162[.]220[.]163[.]26
+23[.]236[.]169[.]183
+66[.]179[.]30[.]155

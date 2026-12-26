@@ -1,0 +1,32 @@
+# Campaign: The SOC Files 5: Ghost in the pipeline, or a fileless SharePoint breach by Storm-2603
+# Source: Kaspersky Securelist
+# Published: 2026-11-05
+# CVEs mentioned: CVE-2025-53770, CVE-2025-53771, CVE-2025-6264
+
+# Reference
+https://securelist.com/storm-2603-fileless-toolshell-attack/121467/
+
+# Domains (2)
+auth[.]qgtxtebl[.]workers[.]dev
+vdfccjpnedujhrzscjtq[.]supabase[.]co
+
+# IPs (3)
+204[.]76[.]203[.]219
+45[.]91[.]94[.]204
+91[.]224[.]92[.]121
+
+# URLs (3)
+hxxps://auth[.]qgtxtebl[.]workers[.]dev/
+hxxps://files[.]catbox[.]moe/8f7vex.msi
+hxxps://vdfccjpnedujhrzscjtq[.]supabase[.]co/storage/v1/object/public/image/v4.msi
+
+# File hashes (9)
+054a32d6033b1744dca7f49b2e466ea2
+112a86eca3cb5a0b5e20ab744cc5af93
+2c32e44a013cbfc5a323efb7694701d2
+2d9ebf9c042f596f435865b40edad928
+3a55d8f8f29716c694671834d8c6cb29
+3d553b9061c03f891ce97d7d2e64ddee
+991ec6e04413f2d4d29341c17a8a54d5
+a930f81e3fb0a226ec5904d9043a17b8
+fd91321bf7ff7245dda9b7b5d791ace8

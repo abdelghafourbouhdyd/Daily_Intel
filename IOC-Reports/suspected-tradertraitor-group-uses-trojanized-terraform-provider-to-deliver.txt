@@ -1,0 +1,36 @@
+# Campaign: Suspected TraderTraitor Group Uses Trojanized Terraform Provider to Deliver Cross-Platform Malware
+# Source: Zscaler ThreatLabz
+# Published: 2026-10-08
+
+# Reference
+https://www.zscaler.com/blogs/security-research/suspected-tradertraitor-group-uses-trojanized-terraform-provider-deliver
+
+# Domains (6)
+arusupport-region1-webhook[.]online
+delay[.]servehttp[.]com
+diagnose[.]hashicorp-terraform[.]io
+hashicorp-terraform[.]io
+stage-fashion365[.]vercel[.]app
+supportaru[.]serveftp[.]com
+
+# URLs (6)
+hxxps://arusupport-region1-webhook[.]online/statics/cache/v11/abicfjej
+hxxps://diagnose[.]hashicorp-terraform[.]io/plugins/grpc/v6/schema/metrics/333afe63-c5a2-43f0-b046-7cbaa7797e8a
+hxxps://pastebin[.]com/raw/3yptBDhL
+hxxps://raw[.]githubusercontent[.]com/bluearuhost/hospitalrun-frontend/refs/heads/main/public/fonts/version1/
+hxxps://stage-fashion365[.]vercel[.]app/static/tinymce4.7.5/plugins/fonts/v1104/
+hxxps://supportaru[.]serveftp[.]com/statics/cache/v11/
+
+# File hashes (12)
+116f7189ed7b41f1b339a749d56e63be
+2621753691be9521288664bb551dfba6
+2b81aceab0142472d94eb42e500b27b1
+34a52e6a4d803e94fe497bab682abfd3
+3826dc7a9ba8bd5b1c143560c1530d89
+4b8509cde757b5428e5f99c8dffe73ca
+58fa0d651898446d5f5d2ed8a27a3330
+73adaea97f003735335505858c1c6def
+9d78ece09457907b730d139e4e0c64dd
+9d88b4494c7bc27b10358b68a899ad54
+ad0b1b6d2c8b9d09d6473a4a299470ab
+be60c52ca8a01fef7dc15c2f0ebb77d8

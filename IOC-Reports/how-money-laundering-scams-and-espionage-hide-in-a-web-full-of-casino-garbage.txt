@@ -1,0 +1,33 @@
+# Campaign: How Money Laundering, Scams, and Espionage Hide in a Web Full of Casino Garbage
+# Source: Infoblox Threat Intel
+# Published: 2026-09-15
+
+# Reference
+https://www.infoblox.com/blog/threat-intelligence/how-money-laundering-scams-and-espionage-hide-in-a-web-full-of-casino-garbage/
+
+# Domains (18)
+312zym001[.]cc
+am125[.]cc
+appcasino[.]online
+asg78[.]com
+cache-cdn[.]org
+cache-mcp[.]com
+dollycasino[.]com
+dragobet[.]net
+githubassets[.]net
+js[.]cache-mcp[.]com
+mcp-source[.]online
+puqxr[.]com
+realz[.]com
+storebet77[.]support
+summer138[.]fit
+vip311[.]cc
+zenplay77-x[.]space
+zzyud[.]com
+
+# IPs (2)
+146[.]103[.]91[.]133
+157[.]185[.]143[.]150
+
+# URLs (1)
+hxxps://dragobet[.]net/

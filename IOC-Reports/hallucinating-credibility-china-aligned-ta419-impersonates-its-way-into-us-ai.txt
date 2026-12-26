@@ -1,0 +1,33 @@
+# Campaign: Hallucinating Credibility: China-Aligned TA419 Impersonates its Way into US AI Policy Circles
+# Source: Proofpoint
+# Published: 2026-10-01
+
+# Reference
+https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy
+
+# Domains (19)
+cirrushare[.]co
+cloudsyncpulse[.]com
+driftshare[.]co
+fileswiftonline[.]cloud
+globalfileshareplatform[.]com
+goshshare[.]online
+heritiage[.]org
+heritiages[.]org
+msfile[.]online
+mypublicshare[.]com
+onecloudfilesync[.]com
+publicsharefile[.]cloud
+quickfly[.]online
+sharehub[.]space
+shinjirou[.]info
+smartsyncbox[.]com
+synchvault[.]co
+tw-koryu[.]org
+winsync[.]cloud
+
+# IPs (1)
+108[.]61[.]163[.]187
+
+# File hashes (1)
+b314a1499cd728ca3e54b7150661fd0c7d2279065fe3f570f0f66c395d744460

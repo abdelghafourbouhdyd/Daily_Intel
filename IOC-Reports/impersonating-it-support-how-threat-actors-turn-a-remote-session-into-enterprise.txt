@@ -1,0 +1,24 @@
+# Campaign: Impersonating IT support: how threat actors turn a remote session into enterprise-wide access
+# Source: Microsoft Threat Intelligence
+# Published: 2026-09-02
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/09/02/impersonating-it-support-threat-actors-turn-remote-session-into-enterprise-wide-access/
+
+# Domains (8)
+dssdfvsdfvsdfvsdgbfbdvdzv[.]org
+synctimes[.]australiaeast[.]cloudapp[.]azure[.]com
+update1n5[.]blob[.]core[.]windows[.]net
+update1n6[.]blob[.]core[.]windows[.]net
+update1n7[.]blob[.]core[.]windows[.]net
+update1n9[.]blob[.]core[.]windows[.]net
+updatetmp[.]blob[.]core[.]windows[.]net
+webwether[.]eastus[.]cloudapp[.]azure[.]com
+
+# File hashes (6)
+0d2fc28af246f62f27e49207d1f64e236ad9ea029412b27877d1ae6c098e86e3
+4cfdcae6dd1d6d98b870c8f0654d504f2bf10479a117dc297de789c249dc389d
+69e10e0cb7bb2137ebea12971adb02c662cf5543a4f8c9530812bcbf7b183a23
+a135fe4df18c711097e69b4f27ea32a74a955160bf2fb12da841f21866d95d87
+a4d145a6347e47d40b3ca48af5c6dba01bf019d0110e31a44bb70fc77d1d1676
+cc6d0f3f47afeba018173604e34f527e8413d3a54ffb35caed529bff49055ec5

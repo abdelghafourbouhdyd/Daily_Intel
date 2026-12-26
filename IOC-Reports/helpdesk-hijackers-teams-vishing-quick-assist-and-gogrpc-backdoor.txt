@@ -1,0 +1,22 @@
+# Campaign: Helpdesk Hijackers: Teams Vishing, Quick Assist, and GoGRPC Backdoor
+# Source: Zscaler ThreatLabz
+# Published: 2026-07-27
+
+# Reference
+https://www.zscaler.com/blogs/security-research/helpdesk-hijackers-teams-vishing-quick-assist-and-gogrpc-backdoor
+
+# Domains (1)
+re102[.]fastwinnow[.]com
+
+# File hashes (11)
+35ea50f16bd5c080c91dbaa3dd4937408ed9563c1d9aa1cd0c751ae58db0eedc
+41748648b71a70431123ec48e38868ff8aad3a7a06f5d781c2d2a4f718e7fd91
+51edd14233483bcf36e0b0f31451f28eac681fe3f2036f76c02b7ec1bb17ce33
+5d53246b0e6b681bc624739a7bead39a61fb07c0f4474b8170112e829c053f85
+65af5c3ba2d00967b25b9165d2d3171fa81f209ee0790299805bb907d492a670
+66b2b22397cea219266afb8cbbb28fe93997c1444f642a183ac8fc9ca1fabed5
+759287052b8cc4f4ce16065857cbc9dba72aab218e709d3419483a95092c6f96
+7dcabb6d07d52b92bbf8d659d1ed373fa780e7839fd3d744826a56fc1cd2372f
+9136ffb749c6cec13b826cd4f25ffdcf170375889feba9fee28dd74c32578f52
+f36bfccf944b5d1e5e306958c1a728e38786c042ee4e536cc44c9d43940b1121
+f85960dee17ba587b712cd8cdf89042bcd6ba711c3d5d548bef7c7f0988413f5

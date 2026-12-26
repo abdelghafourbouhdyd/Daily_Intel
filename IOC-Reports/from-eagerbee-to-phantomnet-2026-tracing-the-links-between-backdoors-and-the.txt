@@ -1,0 +1,37 @@
+# Campaign: From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia
+# Source: Kaspersky Securelist
+# Published: 2026-12-03
+
+# Reference
+https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/
+
+# Domains (3)
+seat[.]glongtim[.]com
+top[.]argshipgis[.]com
+top[.]glongtim[.]com
+
+# IPs (6)
+107[.]148[.]37[.]48
+176[.]32[.]39[.]195
+38[.]180[.]38[.]218
+45[.]89[.]229[.]19
+5[.]39[.]253[.]206
+82[.]25[.]35[.]104
+
+# File hashes (16)
+05f52c204d17e8e77c49307b20ed51f0
+1bfe2b9493128574907a8279256a8bcc
+24425b8093a62f0dd6146433c1512da8
+3fc2e5595db5fd940064055400ba0b89
+43f77c670bd24663463f169a533d749c
+49d010bce681df8d560184e5aaa3cfe2
+6001829a128fe264b4403138700c11a8
+6a63d036581e091260e959f2821a7baf
+8ebef026edb03188c032074521584f67
+9466aa6a33ee07d0b3cb4189d439a3ca
+a435b2a7b224fa96a614a12350200d59
+a73f0fa21e7f895d6182aaa0290d889e
+c12f657efa3fa47e43e2b313a4e28d27
+ced9a1d9f49704d4fbc9a3b03d8610a1
+d7078d00009d85cc42aa367635d4ddc4
+e2a4fa22e28b65aa5abcaf6ddcb10623

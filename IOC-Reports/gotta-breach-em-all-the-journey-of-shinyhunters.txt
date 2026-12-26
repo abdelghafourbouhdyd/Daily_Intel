@@ -1,0 +1,16 @@
+# Campaign: Gotta Breach 'Em All! The Journey Of ShinyHunters
+# Source: Sekoia TDR
+# Published: 2026-09-24
+# CVEs mentioned: CVE-2026-35273
+
+# Reference
+https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters
+
+# Domains (2)
+breachforums[.]hn
+breachforums[.]st
+
+# File hashes (3)
+a4e525d8825c1bac6dd934ef2c008b5fb9988289190b5b98d854799e07e207e4
+d5efdf6f35e9c6edcad5fbec707e6c88570c9d8796bf089c29303d591b94e384
+fa210f015399de16bf7cb1e05856d179dfaabb1ecc9bb5fd277f94972a3bdc43

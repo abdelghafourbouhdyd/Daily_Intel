@@ -1,0 +1,28 @@
+# Campaign: Off the Rails: Inside an Exposed Silent Lynx Server
+# Source: CloudSEK
+# Published: 2026-11-11
+
+# Reference
+https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server
+
+# Domains (1)
+foreverpeace[.]ru
+
+# IPs (2)
+134[.]17[.]14[.]24
+89[.]125[.]213[.]123
+
+# URLs (2)
+hxxp://89[.]125[.]213[.]123:8080/P.ps1
+hxxp://89[.]125[.]213[.]123:8080/decoy.pdf
+
+# File hashes (9)
+19b68e504e1512dc19feef6b1da0f67f876191a937fdcd64ffb965c12d1f0bf0
+27dc5628adc666da702c9a33e8f96bb87087ac68a7064f99b91fb76b932aef6e
+368cb250f7b962c551dd721f6f62224a936dd7cffb8e0d92f223d82b991a0e6d
+5d8a2df90fa3cf913e2b5764e586ee3405a101294909df091060bd3e3d1a44c1
+af2822560bc0e44b600eefbe0170d3526e035704b533a806f9d455da6ac30d2c
+bf7fe6b518676a3e6d40459ac16b491e62d0e0a222ebb243a44d64ac33aed826
+e6907392677134a1a4ffec14d303471352eee90da09db1991eb47486611f2e0d
+efc1bbb873e9b691657a66e987b0ea87c454bb16e89126d1a41bcaa9bae9fab1
+f26756cabe92842e25d82bee5f65ef9c22c80aec895386b9840b471b42e01463

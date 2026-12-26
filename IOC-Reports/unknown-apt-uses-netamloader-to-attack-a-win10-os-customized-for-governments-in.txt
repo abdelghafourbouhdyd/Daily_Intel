@@ -1,0 +1,27 @@
+# Campaign: Unknown APT uses NetamLoader to attack a Win10 OS customized for governments in Asia
+# Source: Kaspersky Securelist
+# Published: 2026-10-29
+
+# Reference
+https://securelist.com/netamloader/121676/
+
+# Domains (1)
+openaigpt4v[.]com
+
+# URLs (3)
+hxxps://openaigpt4v[.]com/model_v4/
+hxxps://openaigpt4v[.]com/model_v4/94aafd58-c00c-402a-aae6-858b4486a1a4
+hxxps://openaigpt4v[.]com/model_v4/94aafd58-c00c-402a-aae6-858b4486a1a4?b=lM4V3VwrWtXBy4oBGUkXOHfxyLUlrT2hIZGn4C37W1Z3%2FeW1WURJqzaNLQhGFHsWxA2lpJHZSpd8VDLMOQRD%2FfsDswnomIrBpoaNzug3dOtrh1J2KIqZRmKx1TtQsxq1RAGu1y45rSKaPHm9s2HF8A%3D%3D&c=41bd7f37-c3f6-4a9e-b2f3-5363e9a2c095
+
+# File hashes (11)
+4f28622c5e60c01319bf48cf742fe1a5
+514117d536e347560d049cfe0c609632
+514ac0d73b8a1b73488ef5e2e55a75c3
+67e3617f8709d34f806f8e02badba8a5
+9000820d8153c24cd60d53001d3a97b6
+ab81564bcb8ca7e710c66832de747556
+b3c4a635179680edafb5d006cf0cffc6
+c86d53392a87dd3f3e62d62c9b92a9bd
+cfb8b281bdf5d9390e64b10c312fb2c1
+e1dc6f1ed193594f2284be22ae08dfa4
+e4537a1762fcafd2fd96bfc825bad34f9db9a24d

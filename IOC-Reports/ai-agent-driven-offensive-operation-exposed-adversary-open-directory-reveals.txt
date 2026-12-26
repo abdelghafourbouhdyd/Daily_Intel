@@ -1,0 +1,11 @@
+# Campaign: AI-Agent-Driven Offensive Operation : Exposed Adversary Open Directory Reveals Autonomous Crypto-Theft Campaign Leading to Mass Wallet and Credential Compromise
+# Source: CloudSEK
+# Published: 2026-08-19
+
+# Reference
+https://www.cloudsek.com/blog/ai-agent-driven-offensive-operation-crypto-wallet-credential-compromise
+
+# IPs (3)
+165[.]154[.]152[.]47
+165[.]154[.]157[.]40
+80[.]96[.]109[.]64

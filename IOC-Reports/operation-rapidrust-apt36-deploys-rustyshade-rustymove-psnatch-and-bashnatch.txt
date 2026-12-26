@@ -1,0 +1,22 @@
+# Campaign: Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH
+# Source: Zscaler ThreatLabz
+# Published: 2026-09-16
+
+# Reference
+https://www.zscaler.com/blogs/security-research/operation-rapidrust-apt36-deploys-rustyshade-rustymove-psnatch-and
+
+# Domains (4)
+clients-easy[.]s3[.]us-east-005[.]backblazeb2[.]com
+indiatodays[.]org
+officialinfo[.]org
+theprints[.]org
+
+# URLs (2)
+hxxps://clients-easy[.]s3[.]us-east-005[.]backblazeb2[.]com/Automata-20.zip
+hxxps://f005[.]backblazeb2[.]com/file/Clients-easy/DriverInstaller.zip
+
+# File hashes (4)
+05bbeea42f481a3dd1b3f670aba481f7c5c8e897ef321d65188317be5a65a4d7
+52d07b3ef0c5f27d082551d51027de452682e1fbd5bb38a897ea4b31bd387523
+70fc6cba3c2021889fb4093d0221dc6925818666df25718a630c562cac18da31
+80fdde0dafa450ae33937ccef752b46666da567926b2f39b37e02e77f9d6a92e

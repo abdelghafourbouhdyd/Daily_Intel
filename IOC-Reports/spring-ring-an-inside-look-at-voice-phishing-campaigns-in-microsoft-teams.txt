@@ -1,0 +1,33 @@
+# Campaign: Spring Ring: An Inside Look at Voice Phishing Campaigns in Microsoft Teams
+# Source: Unit 42
+# Published: 2026-08-31
+
+# Reference
+https://unit42.paloaltonetworks.com/spring-ring-voice-phishing-campaigns/
+
+# Domains (1)
+san-sid[.]com
+
+# IPs (16)
+136[.]0[.]20[.]6
+178[.]130[.]47[.]46
+185[.]155[.]99[.]161
+185[.]213[.]155[.]226
+185[.]234[.]67[.]53
+185[.]65[.]133[.]51
+185[.]65[.]134[.]209
+193[.]138[.]7[.]142
+193[.]32[.]248[.]251
+2[.]56[.]172[.]214
+45[.]182[.]189[.]80
+45[.]33[.]22[.]47
+45[.]8[.]157[.]185
+5[.]181[.]3[.]106
+80[.]66[.]72[.]215
+92[.]118[.]232[.]131
+
+# URLs (1)
+hxxps://san-sid[.]com/owners
+
+# File hashes (1)
+24ab9fe5d5be62d3bf055a0ca4508e8bca2996b6d78649dce8145d8a27bc1c5b

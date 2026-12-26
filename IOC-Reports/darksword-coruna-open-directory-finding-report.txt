@@ -1,0 +1,57 @@
+# Campaign: DarkSword/Coruna Open Directory Finding Report
+# Source: Censys
+# Published: 2026-10-07
+# CVEs mentioned: CVE-2026-31001, CVE-2025-24201, CVE-2025-31200
+
+# Reference
+https://censys.com/blog/darksword-coruna-open-directory-finding-report/
+
+# Domains (12)
+66ds[.]lol
+escofiringbijou[.]com
+fc[.]rsqqq[.]top
+g[.]northlab[.]cn
+hdios[.]cn
+i[.]131422[.]com
+iplcz[.]cn
+manager[.]g[.]northlab[.]cn
+northlab[.]cn
+siekeltd[.]com
+st[.]onlinefc[.]top
+wumian[.]cc[.]cd
+
+# IPs (18)
+101[.]35[.]158[.]183
+112[.]213[.]108[.]85
+14[.]128[.]47[.]81
+154[.]18[.]187[.]160
+154[.]217[.]250[.]206
+156[.]239[.]230[.]120
+166[.]88[.]95[.]90
+185[.]189[.]45[.]40
+199[.]30[.]90[.]154
+202[.]146[.]222[.]253
+203[.]91[.]77[.]253
+218[.]25[.]85[.]177
+218[.]25[.]85[.]178
+23[.]148[.]212[.]237
+43[.]134[.]165[.]205
+47[.]102[.]192[.]23
+59[.]46[.]4[.]117
+59[.]46[.]4[.]119
+
+# URLs (2)
+hxxp://199[.]30[.]90[.]154:18090
+hxxps://66ds[.]lol
+
+# File hashes (10)
+09d0b8d58a71653cd1c89c64c866f2e6
+1334417664270db20af705f422878c53c8378203
+2d2aebba0bf3d7d694194a7ab93b0a96
+54a4166ab33ffe02b41de9c943e783d20129b6cc22f56b7fe7d564fd02bde006
+7ff5bb16cd5f8c92bc4fec72bba162662f202af075418db5000a1b4f81489fc2
+864d68e64618d6bfc26d75d6f780ae0b7bfed3698cc8333818ed32519e560d1f
+8973e80ab494c02463d4123f76fc5e2dca2ea2c097317d246323d75c1f2eb791
+a50c4da5c92636b2b1f170cdce3bd967a213886a8df5656cf3519214fcecfac5
+c391bce7b09a0ea263e4b2c1d1bde0327c180723fa3299b006485429564c61ee
+c73dfcfd60a0c7ebcc03352d433349bc

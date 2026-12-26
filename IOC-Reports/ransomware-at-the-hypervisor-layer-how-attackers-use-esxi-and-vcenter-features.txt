@@ -1,0 +1,21 @@
+# Campaign: Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes
+# Source: Kaspersky Securelist
+# Published: 2026-11-13
+# CVEs mentioned: CVE-2021-21972, CVE-2021-22005, CVE-2021-21974, CVE-2021-21985, CVE-2023-34048, CVE-2024-37085, CVE-2024-38812, CVE-2025-22224, CVE-2025-22225, CVE-2024-40711, CVE-2025-23120
+
+# Reference
+https://securelist.com/esxi-ransomware/121959/
+
+# Domains (1)
+api[.]cloudvflare[.]com
+
+# IPs (4)
+188[.]240[.]57[.]94
+31[.]41[.]33[.]212
+45[.]149[.]154[.]135
+91[.]92[.]242[.]121
+
+# File hashes (3)
+15dc419b7fbeb50c50820a7cd27997541deafa4fa710f074bb657f0149574baf
+28f8da19ddcdf26e426875c7a834b34a79bc1c33
+5a9b7a0d3f25757aea957713d7e84cabec87597b3474368328a8fd5ed7a12f78

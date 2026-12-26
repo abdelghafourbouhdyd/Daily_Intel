@@ -1,0 +1,25 @@
+# Campaign: Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1
+# Source: Kaspersky Securelist
+# Published: 2026-11-17
+
+# Reference
+https://securelist.com/operation-shadowcloud-gitdoor/122004/
+
+# IPs (1)
+27[.]102[.]66[.]162
+
+# File hashes (14)
+12345678901234567890123456789012
+14ec33ea808e697870d00c5e434c2952
+32151547d912488ac5242731057170a3
+3896d44bc6d517291c60ee3f70543a31
+552f0a9cc5fc3755721fa49be05e8035
+6a54f8008ee659b6923abf5dba2b2cc1
+74b025084026d8d9a64661bf995d835b
+84802caf2579cfe7a38f079a64a3cd22
+8b78ef5609d942036e93721d75bd1f29
+b930fb3ab14fe45b378d5acfa6e0a763
+be739a7036dc8e2ee8608fba13c8c3a4
+d955d03104f988582cbd2967177693d3
+e63ec733393e4e7e3424cbff918003a3
+e9d4081fac4a5111e6856f333d490439

@@ -1,0 +1,45 @@
+# Campaign: Analyzing an Illegal Android Gambling App Built with Flutter
+# Source: FortiGuard Labs
+# Published: 2026-11-09
+
+# Reference
+https://feeds.fortinet.com/~/972693755/0/fortinet/blog/threat-research~Analyzing-an-Illegal-Android-Gambling-App-Built-with-Flutter
+
+# Domains (14)
+api[.]cloudfareproxy2618[.]xyz
+api[.]testylhg24[.]online
+hsreg[.]youkureg510[.]xyz
+line[.]yongli250627linecfg[.]xyz
+reg[.]alibabareg0303[.]com
+reg[.]baidureg0621[.]xyz
+reg[.]baidureg0627[.]xyz
+reg[.]gitshreg611[.]xyz
+reg[.]gptreg0706[.]xyz
+up[.]logupload0628[.]xyz
+www[.]game250522linecfg[.]xyz
+www[.]tt250627linecfg[.]xyz
+www[.]ylhg250627linecfg[.]xyz
+zc[.]nationbj[.]com
+
+# URLs (18)
+hxxps://api[.]cloudfareproxy2618[.]xyz
+hxxps://api[.]testylhg24[.]online
+hxxps://gitee[.]com/lspxgit/nocode/raw/master/address.txt
+hxxps://gitee[.]com/lspxgit/yongli/raw/main/helpline.txt
+hxxps://hsreg[.]youkureg510[.]xyz
+hxxps://line[.]yongli250627linecfg[.]xyz
+hxxps://raw[.]githubusercontent[.]com/kaerkaerkaerzzz/yongli/main/helpline.txt
+hxxps://reg[.]alibabareg0303[.]com
+hxxps://reg[.]baidureg0621[.]xyz
+hxxps://reg[.]baidureg0627[.]xyz
+hxxps://reg[.]gitshreg611[.]xyz/device/register
+hxxps://reg[.]gptreg0706[.]xyz
+hxxps://up[.]logupload0628[.]xyz/app/log/raw/report
+hxxps://www[.]game250522linecfg[.]xyz
+hxxps://www[.]tt250627linecfg[.]xyz
+hxxps://www[.]ylhg250627linecfg[.]xyz
+hxxps://zc[.]nationbj[.]com
+hxxps://zc[.]nationbj[.]com/device/register
+
+# File hashes (1)
+d9020e64482821585245bf29fc96a046395b33d8e1830e17eeb949a2eb16a4d0

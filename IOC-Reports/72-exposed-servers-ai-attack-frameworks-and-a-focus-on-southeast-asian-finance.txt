@@ -1,0 +1,26 @@
+# Campaign: 72 Exposed Servers, AI Attack Frameworks and a Focus on Southeast Asian Finance
+# Source: Silent Push
+# Published: 2026-12-23
+
+# Reference
+https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/
+
+# IPs (18)
+101[.]32[.]241[.]13
+111[.]90[.]158[.]78
+112[.]213[.]124[.]163
+137[.]220[.]145[.]6
+137[.]220[.]145[.]62
+137[.]220[.]145[.]8
+154[.]12[.]86[.]207
+155[.]138[.]136[.]5
+185[.]202[.]103[.]237
+198[.]211[.]117[.]57
+23[.]95[.]190[.]126
+38[.]49[.]210[.]117
+45[.]136[.]15[.]209
+56[.]10[.]176[.]1
+62[.]238[.]8[.]158
+64[.]7[.]199[.]201
+81[.]90[.]25[.]70
+92[.]118[.]56[.]219

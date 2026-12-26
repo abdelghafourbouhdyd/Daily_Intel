@@ -1,0 +1,20 @@
+# Campaign: When AI Becomes the Lure: A Fake Gemini Installer Delivers Vidar
+# Source: Darktrace
+# Published: 2026-08-23
+
+# Reference
+https://www.darktrace.com/blog/when-ai-becomes-the-lure-a-fake-gemini-installer-delivers-vidar
+
+# Domains (2)
+dtm[.]kijangturbo88[.]top
+micronsoftwares[.]com
+
+# IPs (2)
+91[.]98[.]111[.]49
+91[.]98[.]98[.]86
+
+# URLs (1)
+hxxps://micronsoftwares[.]com
+
+# File hashes (1)
+1e13c2c9eac72daf63fd00a9946878949e159ae6ec51b54ec64f942d79d61913

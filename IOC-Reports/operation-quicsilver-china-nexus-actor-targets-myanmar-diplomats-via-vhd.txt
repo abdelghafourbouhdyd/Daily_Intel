@@ -1,0 +1,30 @@
+# Campaign: Operation QUICSILVER: China-Nexus Actor Targets Myanmar Diplomats via VHD-Delivered Go Backdoor
+# Source: Seqrite Labs
+# Published: 2026-08-17
+
+# Reference
+https://www.seqrite.com/blog/operation-quicsilver-china-nexus-actor-targets-myanmar-diplomats-via-vhd-delivered-go-backdoor/
+
+# Domains (5)
+appupdate[.]0cmds20cj2cdf8[.]workers[.]dev
+maui-cocktailbar[.]com
+mediumser[.]com
+register[.]mediumser[.]com
+regupdate[.]eamakfu49dc28wa[.]workers[.]dev
+
+# IPs (1)
+38[.]60[.]244[.]141
+
+# URLs (2)
+hxxps://appupdate[.]0cmds20cj2cdf8[.]workers[.]dev/A3cmf0q9ASCion
+hxxps://regupdate[.]eamakfu49dc28wa[.]workers[.]dev/vere0zme82cadre
+
+# File hashes (8)
+0803521a7e9081f46f8f9f61d72371ecc1f49657f10202fffa9a33f581d8bb39
+26f735cbbb1257be94e6d01656a35bf66a8ae9c34868548d69ec5cb588f9f916
+4a1a1b1455c3ea91a3d9203ebff025553227302cede6077e821d303655e2c9f2
+575305cdaeb1d2187ca6d5ebe32f4c3e3fb53f5ccbe1c0cc257a7f71d84e6f35
+aeff39943e254c34187e4a60be3d09d49687439e709eeb4be2b1984310d8ba5c
+c4b4647795567ab15528edd1ab1bf37fb50e21b442e59a653051061973e87c02
+cd147efe37003399e174951927e5fe727a4481756b116f0204a14a64cc62b059
+daeac66441b88ba22806f6617058a2dbf1ea0ddcc6c94f291542ea853ac6f9d3

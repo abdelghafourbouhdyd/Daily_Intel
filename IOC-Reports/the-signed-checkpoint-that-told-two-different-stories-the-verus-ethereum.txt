@@ -1,0 +1,17 @@
+# Campaign: The signed checkpoint that told two different stories: the Verus-Ethereum incident
+# Source: Kaspersky Securelist
+# Published: 2026-12-23
+
+# Reference
+https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/
+
+# File hashes (9)
+51b1c8341da4092b7d1e0e4865f7b318de4e96245358b05b2bff2df50adaf0c9
+54e03a1682fd0bb065b669f6296f97028dcfd4ce
+5b5043febfd7f7c089e976d11d0f87a904881266bb96dd118b3d69b0e02aab52
+71518580f36feceffe0721f06ba4703218cd7f63
+8f21bd8f0fce72ac959caa93a9923d85f902dfc6eddac2785ac5bc49c3b28d8f
+a1f1e65c1cea4dba4ae439cd4dcdba6cc2dbda0ed1228e61f29ae9c9324eb099
+bda71b58cec0b1c20a8f87ccd52fa0679747855c
+cfd0a20703cd11e0b9f665e1c3f1ef989c142d54
+e26e270d33543520abf4948980edbe62adf85564e512f43cc6da0808ca4e09a6

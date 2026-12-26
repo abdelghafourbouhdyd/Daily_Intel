@@ -1,0 +1,14 @@
+# Campaign: Omegatech Is Disrupted, and the Pressure on Bulletproof Hosting Keeps Building
+# Source: Silent Push
+# Published: 2026-10-27
+
+# Reference
+https://www.silentpush.com/blog/operation-omegaline-fbi-seizes-virtualine/
+
+# Domains (3)
+anonrdp[.]com
+ghostynetworks[.]com
+virtualine[.]org
+
+# IPs (1)
+91[.]92[.]240[.]5

@@ -1,0 +1,15 @@
+# Campaign: So Your CFO's Phone Has Been Pwned: A DFIR Journey
+# Source: Censys
+# Published: 2026-08-31
+
+# Reference
+https://censys.com/blog/so-your-cfos-phone-has-been-pwned-a-dfir-journey/
+
+# Domains (1)
+ng28jt[.]xyz
+
+# IPs (4)
+103[.]106[.]190[.]217
+118[.]107[.]45[.]29
+156[.]234[.]84[.]242
+23[.]248[.]212[.]122

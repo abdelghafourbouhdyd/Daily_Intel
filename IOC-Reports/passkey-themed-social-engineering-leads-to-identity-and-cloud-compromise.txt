@@ -1,0 +1,23 @@
+# Campaign: Passkey-themed social engineering leads to identity and cloud compromise
+# Source: Microsoft Threat Intelligence
+# Published: 2026-09-09
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/09/09/passkey-themed-social-engineering-leads-identity-cloud-compromise/
+
+# Domains (15)
+add-passkey[.]com
+integratedsso[.]com
+keysyncos[.]com
+myconnectkey[.]com
+oktasession[.]com
+oskeyconnect[.]com
+oskeyregister[.]com
+oskeysetup[.]com
+oskeysync[.]com
+passkeyhelpdesk[.]com
+portalsetuphub[.]com
+secure-passkey[.]com
+setupmypasskey[.]com
+syncmykey[.]com
+validationsetupac[.]com

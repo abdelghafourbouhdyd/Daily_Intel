@@ -1,0 +1,17 @@
+# Campaign: How Peer2Profit and Astroproxy Turn Your Bandwidth Into Someone Else's Product
+# Source: Silent Push
+# Published: 2026-08-20
+
+# Reference
+https://www.silentpush.com/blog/peer2profit-astroproxy/?utm_source=rss&utm_medium=rss&utm_campaign=peer2profit-astroproxy
+
+# IPs (3)
+135[.]181[.]73[.]138
+162[.]19[.]83[.]163
+94[.]130[.]135[.]167
+
+# File hashes (4)
+0b10a1e48df2884a7a8a1ebf5aa903207955433c8ea00d7602c78be6e6c177cc
+8871d12a7bb7529ff6e90ad5a18c86e92a402a2d02d3283d1385bdb52ba2b0f2
+c85c7436fdb71cf52db6ef134b336d66c7dbd3738a7866f8b9992434d1208a4b
+eb8826bac873442045a6a05f1fa25b410ca18db6942053f6d146467c00d5338d

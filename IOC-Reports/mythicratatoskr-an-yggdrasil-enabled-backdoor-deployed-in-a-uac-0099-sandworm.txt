@@ -1,0 +1,22 @@
+# Campaign: MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration
+# Source: ESET WeLiveSecurity
+# Published: 2026-10-22
+
+# Reference
+https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/
+
+# Domains (2)
+egyptanimals[.]com
+uztickets[.]com
+
+# URLs (2)
+hxxps://egyptanimals[.]com/animals/photoalbum
+hxxps://uztickets[.]com
+
+# File hashes (6)
+000000000143db657d1d6f80b5066dd109a4cb31f7dc6cb5d56050fffb014217
+0000000998b5ff8c0f1115ce9212f772d0427151f50fe858e6de1d22600f1680
+0000006149970f245e6cec43664bce203f2514b60a153e194f31e2b229a1339d
+5636b3af4738c3998284c4805d91209cab38921159c66a6f359f3f692af1c908
+ecbbcb3298e7d3b4196103333c3e839cfe47a6ca47602b94a6d596683f6bb358
+f91b909f43829f8b20732b3bcf80cbc4bb078dd47b41638379a078e35984c9a4

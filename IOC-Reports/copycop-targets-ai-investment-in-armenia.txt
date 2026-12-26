@@ -1,0 +1,13 @@
+# Campaign: CopyCop Targets AI Investment in Armenia
+# Source: Recorded Future Insikt
+# Published: 2026-08-18
+
+# Reference
+https://www.recordedfuture.com/blog/copycop-targets-ai-investment
+
+# Domains (5)
+euronews[.]us[.]com
+gizmodo[.]cc
+haaretz24[.]com
+politico-24[.]com
+tech-crunch[.]org

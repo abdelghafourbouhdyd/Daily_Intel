@@ -1,0 +1,15 @@
+# Campaign: Flash Alert: Weaponizing the November 2026 Microsoft Outage
+# Source: Cofense
+# Published: 2026-11-16
+
+# Reference
+https://cofense.com/blog/flash-alert-weaponizing-the-november-2026-microsoft-outage
+
+# Domains (1)
+reallifeaccounting[.]com
+
+# URLs (4)
+hxxps://objectstorage[.]us-phoenix-1[.]oraclecloud[.]com/n/axganqadk0hk/b/bucket-20261109-1305/o/index1880353.htm
+hxxps://reallifeaccounting[.]com/
+hxxps://u113727626[.]ct[.]sendgrid[.]net/ls/click?upn=u001.p6ehk-2BB718ZETNiZNGuxo3j1P0MVD3rdvOVI9sP-2BnPsLzlJ1kC0BGXSrA87FxGV2LBuH_Rk2LDnblG5xWVF2dT3dh-2FberWpp4-2BOacrlV2EMJReNe6pMTzZfjko6erW4fp5o1eRQSOnf2DJcgH-2B9JX5vwL93T3DQxstmVXwYg0HSc-2FwFD4KGDM1Zb1EDgHenaXB64YI8Dh4N3n7QIeXGLIbBsGXkVs3s4MVnZU9lrOzqdn0DFEztdcUma4FQxIKjX5Z8hJPH16Bzm8y3Tspl-2F4Eo3ddQ-3D-3D
+hxxps://u113727626[.]ct[.]sendgrid[.]net/ls/click?upn=u001.p6ehk-2BB718ZETNiZNGuxo3j1P0MVD3rdvOVI9sP-2BnPsLzlJ1kC0BGXSrA87FxGV2Tnsq_96ijWxyw2QhPoDszBH5r8uFrkpMdds2hZIWoYU12UFM0KmXhzX0rj-2FxyFcYINxbp9rSw7Gb5QdD8oEJaioSfGCmyeDiuuOlmPJ116OhpznfdyxrHNHFfsh1apj8s5KSN-2FySIYfZUmzPcKVs3t7AgkIP5gJ-2B1oZzxBsRObsGCq12EeX8StojlenAPzNLWTLvWdvEJTpbDRcMNhoMnwRpF1g-3D-3D

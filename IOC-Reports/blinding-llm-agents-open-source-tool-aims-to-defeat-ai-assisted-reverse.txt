@@ -1,0 +1,19 @@
+# Campaign: Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering
+# Source: SentinelLabs
+# Published: 2026-11-30
+
+# Reference
+https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/
+
+# Domains (2)
+firano[.]site
+raxeni[.]site
+
+# File hashes (7)
+4508714011555150dbc232e7ba3fedb89fadfa2d196c332b0e093cd9c6a3f1db
+904a527a2dc0d54895ff9bdb3825ba1c9d063050869bbdc9c6717eb97f3407e8
+9750541c53e95a37ce54d393cc2ce6116714a09b580b49dd3599d91276a04379
+a3fbff7950c96e9f1e98f3c2d6dc6233e581c0f120a0edff4fef3325f1043a6d
+cd7360a83e5cdbbbbbceb0e78748baba6740d07b
+dfee4a9db3ce33ccecfb0b19ad6f3deb37b204030d4e4e8efaac7d72539f1d7c
+f98826bd9798cd42f72b1538ef57e30c61359d04

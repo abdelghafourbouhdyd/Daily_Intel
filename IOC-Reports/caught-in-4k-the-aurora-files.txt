@@ -1,0 +1,20 @@
+# Campaign: Caught in 4K: The Aurora Files
+# Source: CloudSEK
+# Published: 2026-08-27
+
+# Reference
+https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments
+
+# IPs (8)
+104[.]194[.]134[.]167
+144[.]172[.]116[.]150
+167[.]88[.]167[.]37
+172[.]86[.]113[.]245
+172[.]86[.]90[.]75
+23[.]234[.]108[.]48
+45[.]61[.]148[.]166
+89[.]106[.]83[.]49
+
+# File hashes (2)
+a4af136d159a8eb96b54924fa80355ca52874913301300f55af7d67ae97edcfe
+eb0aab1e892d7e09e2c7bcf1d21fd83c1743ed9196b3efac6c78482fb0d99207

@@ -1,0 +1,38 @@
+# Campaign: Dropcatch Scavengers: Expired Malicious Domains Become Cash Cows
+# Source: Infoblox Threat Intel
+# Published: 2026-08-13
+
+# Reference
+https://www.infoblox.com/blog/threat-intelligence/dropcatch-scavengers-expired-malicious-domains-become-cash-cows/
+
+# Domains (30)
+ads-analytic[.]com
+advanceslibrary[.]com
+blacksaltys[.]com
+blackshelter[.]org
+blocksovetnik[.]ru
+bluegaslamp[.]org
+brodirect3s[.]site
+cdnjslibraries[.]com
+checkoutbump[.]com
+draggedline[.]org
+getshopstar[.]com
+gsstats[.]ru
+hpmdnetwork[.]ru
+imhd[.]io
+jqueryapihelpers[.]com
+lzdatheme[.]com
+magesource[.]su
+memtkh[.]com
+pausewatchings[.]com
+pills-europe[.]com
+renpaste[.]top
+renteres[.]ru
+simplejscdn[.]com
+slurpslimes[.]org
+sport2news[.]com
+tofuturepubs[.]com
+weatherplllatform[.]com
+webpixel[.]app
+wesq[.]me
+windowlight[.]org

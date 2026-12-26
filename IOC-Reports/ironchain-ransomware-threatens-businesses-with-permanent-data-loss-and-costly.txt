@@ -1,0 +1,15 @@
+# Campaign: IronChain Ransomware Threatens Businesses with Permanent Data Loss and Costly Downtime
+# Source: ANY.RUN
+# Published: 2026-10-06
+# CVEs mentioned: CVE-2024-51324, CVE-2025-70795, CVE-2025-8061, CVE-2025-7771
+
+# Reference
+https://any.run/cybersecurity-blog/ironchain-analysis/
+
+# File hashes (6)
+09b550d66b7ce269fa577edcac54d6ba3e0f3cb5b660a2921b9372d37d52e254
+16f83f056177c4ec24c7e99d01ca9d9d6713bd0497eeedb777a3ffefa99c97f0
+2ac6ca0dd3cc83f5a12d12742d539fc9
+5b4f59236a9b950bcd5191b35d19125f60cfb9e1a1e1aa2e4f914b6745dde9df
+977d3b78bdf5723430e2e21cf1eb515a2335a0e370c76fa2dda4315ba062f429
+d8ce0a5866178495a66d23c9587822164966111fcd34764011e907951c599711

@@ -1,0 +1,22 @@
+# Campaign: Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign
+# Source: Cofense
+# Published: 2026-12-15
+
+# Reference
+https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign
+
+# Domains (7)
+connect-manager[.]app
+continue-to-event[.]claudewebinar[.]com
+continue-to-event[.]claudewebinnar[.]com
+nvidia-careers[.]eventrsvp-authenticate[.]com
+nvidia-careers[.]eventsvp-authenticate[.]com
+nvidia[.]connectmanager-partner[.]app
+openai[.]connectmanager-partner[.]app
+
+# URLs (5)
+hxxps://continue-to-event[.]claudewebinnar[.]com/mt/raaegh/Z37FofeCVh?f09c016d054957=bed9384240a78f&297a428a2411db=2ece0108490fc2&a9bfd5a5c9ba8e=199e4f9f32bd83&1a954858=74abad8915426f1cf29843b9&flowName=GlifWebSignIn&dsh=S-954783464%3A1795698763016312
+hxxps://nvidia-careers[.]eventrsvp-authenticate[.]com/?0tvbJH3ncPgE=ZGRteXFoZA==
+hxxps://nvidia[.]connectmanager-partner[.]app/
+hxxps://openai[.]connectmanager-partner[.]app/
+hxxps://zpr[.]io/CyH5prWmikzV

@@ -1,0 +1,50 @@
+# Campaign: Don’t Call Us, We’ll Call Your APIs | TraderTraitor Backdoors Resurface on Victim With No Crypto Ties
+# Source: SentinelLabs
+# Published: 2026-09-18
+
+# Reference
+https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/
+
+# Domains (29)
+185-66-91-112[.]cprapid[.]com
+213-111-146-132[.]cprapid[.]com
+anesthesiaschool[.]com
+app[.]heyhay[.]online
+dela[.]servehttp[.]com
+galaxy-royal[.]online
+game[.]galaxy-royal[.]online
+grenight[.]com
+hashicorp-aws[.]com
+hashicorp-aws[.]io
+hashicorp-terraform[.]io
+heyhay[.]online
+mactroubleshoots[.]pro
+mx01[.]galaxy-royal[.]online
+ns4[.]galaxy-royal[.]online
+registry[.]hashicorp-aws[.]com
+registry[.]hashicorp-aws[.]io
+registry[.]hashicorp-terraform[.]io
+storage[.]hubpage[.]cloud
+technicais[.]sytes[.]net
+tinklify[.]com
+update[.]heyhay[.]online
+vaimage[.]com
+wss[.]sytes[.]net
+www[.]anesthesiaschool[.]com
+www[.]freehealth[.]lat
+www[.]heyhay[.]online
+www[.]mactroubleshoots[.]pro
+www[.]tinklify[.]com
+
+# IPs (4)
+176[.]97[.]114[.]232
+45[.]11[.]59[.]140
+85[.]137[.]56[.]10
+85[.]137[.]56[.]245
+
+# File hashes (5)
+02df07a173ab03b82a4fb6a08973fff8b1467f28
+4ad92bf92ee614b05c340ce17bef7b6ef5a25e82
+4b2d3e8ccce8920a6d01e7d02b84236545a20e5f754b3eec253f8b416b731daa
+5728b11d30586bbfc1d8bd12df1c722a06e767a2
+c491d477dbe0ae04e9aed9dbe237144c03f73ec4

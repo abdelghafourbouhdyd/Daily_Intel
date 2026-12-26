@@ -1,0 +1,40 @@
+# Campaign: Holiday Lures, Real Threats: 5 Thanksgiving and Black Friday Campaigns from 2026
+# Source: ANY.RUN
+# Published: 2026-11-23
+
+# Reference
+https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/
+
+# Domains (15)
+addictionmiddletown[.]com
+awakeserver[.]com
+commercialbuygroup[.]com
+exploredomainpole[.]com
+forum[.]cryptopia[.]gdn
+naverio[.]boats
+nepaldentalhome1[.]screenconnect[.]com
+ni03hfph[.]com
+om[.]anthonnyfry[.]com
+pakagrico[.]com
+solidfairhubhost[.]com
+specialhostdense[.]com
+trident-ww[.]com
+trustedaftermark[.]com
+xcxfi08q[.]com
+
+# IPs (1)
+135[.]148[.]5[.]91
+
+# URLs (1)
+hxxps://forum[.]cryptopia[.]gdn/sys.exe
+
+# File hashes (9)
+08fee2a1e29a649f0f7c69aa701304c32e015b49ba39709b57ac21b5459e4f73
+0a3a566ba438488d89286bb937827049
+5c8c5c5a71c1f18d49b6a781ea300c6ca01a0938a60fbd23d7dd2f72ade68051
+5fd4b1ef7a3069c8ae76b83f220e0beff5b2b7f939357656f4b198ed02cd850c
+7fe07cdc67e233fb4fb4847993fadbd99e4fa64a38d323b33d12233b023b5cbd
+a7447db99ba60c2f7bfd9e9bcfadfb05a4fc0ea214450b76ea85d386db1f727b
+c29eb8b3b8bccd4f2e154a1230b6a435f4c8b9d27c1dab683a5d1b86f9cf2de5
+e390b1892ac7f26c0348644d088ebb16a0332c02132caec9a53c832892e15ac3
+f67a2de79ed8b4da056619dc29e16824478ee028efb86f53aaa94536f77ef742

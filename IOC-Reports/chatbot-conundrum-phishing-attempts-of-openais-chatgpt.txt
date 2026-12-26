@@ -1,0 +1,14 @@
+# Campaign: Chatbot Conundrum: Phishing Attempts of OpenAI’s ChatGPT
+# Source: Cofense
+# Published: 2026-09-17
+
+# Reference
+https://cofense.com/blog/chatbot-conundrum-phishing-attempts-of-openai-s-chatgpt
+
+# Domains (1)
+e83cedb076[.]nxcli[.]io
+
+# URLs (3)
+hxxps://e83cedb076[.]nxcli[.]io/fertaq/app/key.php
+hxxps://e83cedb076[.]nxcli[.]io/fertaq/app/login.php
+hxxps://notifications[.]googleapis[.]com/email/redirect?t=AFG8qyW_Su5LnlMKcIA7MTSSwtdIBp6-pVpWF_Tm7YFcNgju_01zhPKtjCpIcIfTVDTsqk_NT5E4LWD15nZyb_erqoslbxoHKRH8O_TRSdvyON9ZbKAejE3mykvuQ2_t43Pveg7wh8bYrPQvCoCTK_XbSbXSCAsu3vTNbz0XJSMLjnnC

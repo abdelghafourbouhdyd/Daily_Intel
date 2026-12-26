@@ -1,0 +1,20 @@
+# Campaign: ValleyRAT masquerading as adware
+# Source: Kaspersky Securelist
+# Published: 2026-08-31
+
+# Reference
+https://securelist.com/valleyrat-backdoor-adware/121175/
+
+# IPs (2)
+103[.]45[.]66[.]18
+192[.]253[.]225[.]173
+
+# File hashes (8)
+07ddbbe2c71c45577a7a4fbcdba0df91
+48826d5ca845979d2e6ebd66dc1aae90
+6c158c0f8e029342192d4f0d72e102b7
+7ad1e3ef4e6d9d636c9e7e967733850e
+8a626d844943da3456b044f38deae3a2
+9a71d6a41cd258b9e89cdc5fc224de73
+c24e99f9437feacaa63766a3cde3fe3d
+edfdc30cbd85879776b8f735ea7de1f1

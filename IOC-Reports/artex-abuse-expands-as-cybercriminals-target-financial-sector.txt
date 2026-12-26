@@ -1,0 +1,16 @@
+# Campaign: ARTEX abuse expands as cybercriminals target financial sector
+# Source: Microsoft Threat Intelligence
+# Published: 2026-11-07
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/
+
+# IPs (8)
+178[.]16[.]54[.]129
+199[.]19[.]95[.]66
+199[.]19[.]95[.]67
+199[.]19[.]95[.]68
+31[.]77[.]229[.]35
+85[.]11[.]167[.]52
+85[.]11[.]168[.]45
+91[.]92[.]240[.]238

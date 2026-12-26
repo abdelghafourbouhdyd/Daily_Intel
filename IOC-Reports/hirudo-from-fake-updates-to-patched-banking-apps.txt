@@ -1,0 +1,32 @@
+# Campaign: Hirudo: From Fake Updates to Patched Banking Apps
+# Source: ThreatFabric
+# Published: 2026-10-14
+
+# Reference
+https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps
+
+# Domains (6)
+d21gcldn8gp80l[.]cloudfront[.]net
+d3q4tlm7pw29zr[.]cloudfront[.]net
+d3s06yhcwfnwcx[.]cloudfront[.]net
+dydjjnnjg7jeb[.]cloudfront[.]net
+jiekou[.]baojingtextile[.]cn
+www[.]helloharmonyos[.]com
+
+# IPs (5)
+134[.]122[.]153[.]136
+134[.]122[.]153[.]68
+134[.]122[.]153[.]92
+18[.]139[.]79[.]161
+43[.]225[.]157[.]157
+
+# URLs (1)
+hxxp://43[.]225[.]157[.]157:8766/request_token
+
+# File hashes (6)
+0097a0406be20544e98e981075427f40789db40fe4a53b1b4523383a945328b7
+2e45277acfde3fb704179476b08f428f66a03670bbdbf2e8ec79c0b0333c009b
+425cd7072b5e9386ac94e97fe272980b6ef36240df6b5d77b371ab7378004c83
+b2270c29b3d0a49a716730d6ef108cffec0b1a4b159dd02e93333fb85e492b99
+d51f2bd7ffb49c224d8eaec2c8ca1c8ab9fce2fd5fdceea01eb54296c2f47b4d
+f796eb9ecf516e4f1fafcf89200d9f7d8ddd234f705e63f1bc8fc3ef583f0248

@@ -1,0 +1,27 @@
+# Campaign: The Psychedelic Stealer: When a CAPTCHA Becomes an Installer
+# Source: Arctic Wolf Labs
+# Published: 2026-09-24
+
+# Reference
+https://arcticwolf.com/resources/blog/psychedelic-stealer-fake-clickfix-captcha-targets-ukraine/
+
+# Domains (2)
+fsputnik[.]com
+uasputnik[.]com
+
+# IPs (3)
+107[.]175[.]82[.]242
+176[.]53[.]159[.]40
+193[.]178[.]159[.]128
+
+# URLs (6)
+hxxp://107[.]175[.]82[.]242:9000/wilow/psychedeliclove.exe
+hxxp://193[.]178[.]159[.]128:8080
+hxxps://fsputnik[.]com/tds/tracker.js
+hxxps://uasputnik[.]com/
+hxxps://uasputnik[.]com/elita.msi
+hxxps://uasputnik[.]com/sputnik.html
+
+# File hashes (2)
+06f434695f93d7fd11eeff71358ff69fed79d310a66d993bbcc4ff979c117c90
+38e90affe37342ee36917cdc535fe9bf04589afa8430eb8d1ba1016adcfc1878

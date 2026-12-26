@@ -1,0 +1,45 @@
+# Campaign: What the ERMAC Source Leak Says About HookBot
+# Source: Censys
+# Published: 2026-08-25
+
+# Reference
+https://censys.com/blog/ermac-source-leak-hookbot/
+
+# Domains (6)
+ces[.]yeyr[.]lol
+errr[.]onllee[.]com
+havijmail[.]com
+orapopo[.]store
+vps-d798fb0f[.]vps[.]ovh[.]net
+www[.]racon[.]online
+
+# IPs (16)
+103[.]118[.]199[.]85
+118[.]107[.]45[.]29
+118[.]107[.]45[.]70
+118[.]107[.]45[.]73
+118[.]107[.]5[.]135
+137[.]220[.]219[.]244
+185[.]99[.]255[.]17
+212[.]193[.]23[.]223
+45[.]207[.]206[.]169
+51[.]38[.]113[.]113
+62[.]169[.]31[.]177
+77[.]73[.]135[.]34
+82[.]158[.]90[.]131
+82[.]158[.]90[.]133
+82[.]158[.]90[.]134
+93[.]127[.]141[.]93
+
+# File hashes (11)
+10cdbf95c65e1ac64ba341551c7524f0153d4aa6e3df1cc66a629b5f65f6a56c
+3991246a9f124baef285f53fa1bf63f325bcf2f16a5ef02dd055349caf5b1dab
+54536eda036ae8d15baba8e6f7236a5a895e49fe4fe00413cf8e61ffe9ec8353
+6a2cada709868f96a488b1167270c04d771a52adb3cc538d683d6cdf1dc3d7a0
+6c3c7e9d2d2b180f40e8effc5c2de58744d8502c2336c197cb3f2f2e094766ab
+8f2b1ddb2cbe98ddeb92a14434da8ad5076a72a5491a80d87fd037f2d74d73af
+96411de04d2511f35481d5803aa6bfb2d9fc48c17c0362ef7d9f429837b35b1f
+a8b0ee73d386fe7dbd9be196197421cd87a0672a20b34fc7bbaf2c6016b2f5f6
+b75bb1b99e0157cbc5ea7d3e6cfec967c9b2466f1d24403e95be7608869b5ce4
+ef56aba60776990fd585b0a853588eb141a71ebd496adbea495c96b08a2746d2
+f6ae6018366457ee74eba8d14c164a35d4d57b93e1f346455a4b771e8ab46e07

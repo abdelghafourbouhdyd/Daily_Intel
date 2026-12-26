@@ -1,0 +1,17 @@
+# Campaign: Beyond the Payload: The Hidden Complexity Behind a Batch-to-Python Windows Malware Loader
+# Source: G DATA
+# Published: 2026-12-17
+
+# Reference
+https://blog.gdatasoftware.com/2026/12/38520-batch-to-python-malware-loader
+
+# IPs (1)
+195[.]177[.]94[.]28
+
+# URLs (2)
+hxxp://195[.]177[.]94[.]28:8771
+hxxp://195[.]177[.]94[.]28:8771/b/ksrun
+
+# File hashes (2)
+7535a27fca1e9af2c0d8891c5ce12d04719a7360a27187c133f64138725997b9
+d456307ee8a1523b54f9320a05edb4c27600d7d96926ca2a251a06e4aff2d06c

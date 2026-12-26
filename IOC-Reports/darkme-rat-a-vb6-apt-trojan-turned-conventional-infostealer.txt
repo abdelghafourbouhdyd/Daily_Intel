@@ -1,0 +1,34 @@
+# Campaign: DarkMe RAT: A VB6 APT Trojan Turned Conventional Infostealer
+# Source: Huntress
+# Published: 2026-09-22
+# CVEs mentioned: CVE-2023-38831, CVE-2024-21412
+
+# Reference
+https://www.huntress.com/blog/darkme-rat-abandons-exploits
+
+# Domains (8)
+advancedfuturetechnology[.]com
+megchartedbk7[.]com
+onlineview365[.]com
+readonline365[.]com
+sharedfuturetech[.]com
+storageonline[.]me
+thatawful[.]boutique
+viewdocument[.]live
+
+# IPs (1)
+67[.]43[.]50[.]11
+
+# URLs (2)
+hxxps://onlineview365[.]com/propi.msi
+hxxps://readonline365[.]com/view/image.png
+
+# File hashes (8)
+1c923c685f97e556f241d0f1880283500a61dc7ecae8cafe75f34c720ff6b918
+3052352ac811c48590f0239281312c35560fc06b4dc39790e365eb1e7cab8634
+394c93dfbb7581c66a23c52b20cd90b31415c0825a2eab7107e60ee3fe693c04
+4a18f65ab7de7be385cbcebc78c9ae49334294f93726822b8900f9b7a324a6b0
+52b242047a8055c0936b384b952c1c16c1072a590610140b01f4acefa8ae883a
+54ed18aa883b53794810be0428b3a0167758183c5b3ba5660af747dc81dd5b76
+9fb5888f9ac99227a35f3e08ca08bfb9eed676e1f91638599eba0d7a5aac847f
+d7185bd7b450b478c793ece3025bdd867eed70bb7b739a5f26375b5ba6cf0d93

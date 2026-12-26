@@ -1,0 +1,16 @@
+# Campaign: Shai-Hulud strikes again: CHAINDROP worm hits 400+ npm packages
+# Source: Elastic Security Labs
+# Published: 2026-08-06
+
+# Reference
+https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain
+
+# Domains (2)
+awqhnjewqjkl[.]icu
+npm-cache[.]com
+
+# File hashes (4)
+54dc7ea54a1317cca0e890a2770630cf7fa6c97813e0cb9d2caa93012b350668
+9fc2570b7cef51c1b8df116d144d11ff4096357be7d2c4c6367cfc2509cf1bcc
+e1f2395ee43e45a1556ec6438a88c31b83493103
+fd3ca4007b225fdf8de7af4345a19179d5efa8c4bb9205f88cda806e5684b1eb

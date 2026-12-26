@@ -1,0 +1,38 @@
+# Campaign: Inside Knight Office, a New M365 AiTM Phishing Kit
+# Source: Huntress
+# Published: 2026-09-02
+
+# Reference
+https://www.huntress.com/blog/inside-knight-office-m365-aitm-attack
+
+# Domains (26)
+advancedplacyncement[.]vu
+amstardmzsmc[.]vu
+arandasoftzfdware[.]vu
+avisoretentiunionllc[.]vu
+capitalflwxinancialpartners[.]vu
+certififiycationedge[.]vu
+connectivnqzityltd[.]vu
+crrbcearegroup[.]vu
+digitaltrafwwrficsystems[.]vu
+exceltecbusinessbwpsolutions[.]vu
+genamewwgdiamarketing[.]vu
+globaieflsoftinc[.]vu
+globalmixeucbdmodetechnologyinc[.]vu
+globalprojectspvtltd[.]vu
+idoej[.]com
+joinbusinessmanagementconsdjeulting[.]vu
+kentmanqhfufacturingcompany[.]vu
+kleepxrnlinecorporation[.]vu
+knsinternacshtional[.]vu
+monttmmlrustcompany[.]vu
+mtprormtductions[.]vu
+realestatecotblrp[.]vu
+siottxgroup[.]vu
+summitcapitaltrapojininggroup[.]vu
+techcompositnkoes[.]vu
+techromixsolutionlonsinc[.]vu
+
+# IPs (2)
+104[.]37[.]188[.]94
+154[.]127[.]53[.]78

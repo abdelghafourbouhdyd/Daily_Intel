@@ -1,0 +1,15 @@
+# Campaign: C2Looper: A New Backdoor Likely Tied To Ransomware With GitHub C2
+# Source: Zscaler ThreatLabz
+# Published: 2026-08-17
+
+# Reference
+https://www.zscaler.com/blogs/security-research/c2looper-new-backdoor-likely-tied-ransomware-github-c2
+
+# IPs (2)
+45[.]158[.]196[.]184
+45[.]158[.]196[.]23
+
+# File hashes (3)
+20675a659c338f7267fd09bacb431f4491f061d3acf42d07aca2dec3d25fa549
+f59f32c9af4fa8a5dbd4668df8893593bc0c4324816cbf9b956acedcbfb8cdb6
+f96ff2f3abbff7f382ace509b90e54853b4b61c402ecde27d82f1c17b414867b

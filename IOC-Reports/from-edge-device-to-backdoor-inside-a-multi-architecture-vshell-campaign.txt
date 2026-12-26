@@ -1,0 +1,21 @@
+# Campaign: From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign
+# Source: FortiGuard Labs
+# Published: 2026-12-17
+# CVEs mentioned: CVE-2025-9387, CVE-2023-30135, CVE-2018-14558, CVE-2020-10987, CVE-2021-45401, CVE-2024-28545, CVE-2024-30645, CVE-2025-44872, CVE-2026-24105
+
+# Reference
+https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign
+
+# Domains (2)
+ingest[.]zki[.]lol
+snowgirl[.]zki[.]lol
+
+# IPs (1)
+5[.]161[.]217[.]124
+
+# File hashes (5)
+04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3
+2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58
+8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678
+937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c
+aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd

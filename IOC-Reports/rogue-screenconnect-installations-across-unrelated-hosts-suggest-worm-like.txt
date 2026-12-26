@@ -1,0 +1,27 @@
+# Campaign: Rogue ScreenConnect Installations Across Unrelated Hosts Suggest Worm-Like Activity
+# Source: Huntress
+# Published: 2026-09-09
+# CVEs mentioned: CVE-2026-84869, CVE-2024-1709, CVE-2024-1708
+
+# Reference
+https://www.huntress.com/blog/rogue-screenconnect-installations
+
+# Domains (3)
+borertors92[.]anondns[.]net
+homehub[.]opik[.]net
+tele-sync[.]opik[.]net
+
+# IPs (5)
+131[.]123[.]40[.]98
+146[.]59[.]55[.]107
+15[.]204[.]185[.]204
+45[.]13[.]237[.]190
+45[.]32[.]192[.]150
+
+# File hashes (6)
+08bc4e82883eb42fc5219b206555b7a02a879860c76b4a12b2f82a64f6cc9020
+110fffc85370bb7cc60fa023447165c7e99175473d76bc5ffb2abecaa3a41d66
+19a3534da9f60c726be426ec5cc2b72c2d1254fefa0782bd2f08ef08117f3260
+de3b6836a88ae4b117e3b6de0e9cce3cd56a2b27b462d69e50c2fcac4089a457
+de89d560fc8302c778d88e3938327b240fa0db9a64fc1d5643067eedcbd2aede
+ffd6d23f579571cc61936145791975da78b6ae914d780a9447a8f53c3688a0de

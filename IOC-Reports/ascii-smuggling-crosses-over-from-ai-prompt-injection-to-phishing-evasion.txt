@@ -1,0 +1,28 @@
+# Campaign: ASCII smuggling crosses over from AI prompt injection to phishing evasion
+# Source: Microsoft Threat Intelligence
+# Published: 2026-09-03
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/09/03/ascii-smuggling-crosses-over-from-ai-prompt-injection-to-phishing-evasion/
+
+# Domains (20)
+advancefundingboost[.]com
+catalystboostfunding[.]com
+catalystcapitalharbor[.]com
+digitalcapitalboost[.]com
+digitalrushcapital[.]com
+directcapitalboost[.]com
+directcapitalpulse[.]com
+elevatecapitalrush[.]com
+fundingexpresscapital[.]com
+guardiancapitalway[.]com
+guardiangrowthfunding[.]com
+guardianloccapital[.]com
+guardianlocchoice[.]com
+harboradvancefunding[.]com
+onlinedirectfinance[.]com
+ourbusinessloans[.]com
+rocketboostfunding[.]com
+thebusinessloanexpress[.]com
+unitedfundingwave[.]com
+yourlocfunding[.]com

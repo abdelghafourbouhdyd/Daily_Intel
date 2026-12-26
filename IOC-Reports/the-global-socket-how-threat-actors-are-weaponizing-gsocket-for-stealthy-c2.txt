@@ -1,0 +1,16 @@
+# Campaign: The global socket: how threat actors are weaponizing GSocket for stealthy C2
+# Source: Microsoft Threat Intelligence
+# Published: 2026-11-11
+# CVEs mentioned: CVE-2026-43284
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/
+
+# URLs (1)
+hxxps://gsgg[.]b-cdn[.]net/bin/gs-netcat_mini-linux-x86_64
+
+# File hashes (4)
+12450bafc7a4398040e1ad3a16dbf4dbc79b6a8f83ef306c4f0f73f59886f06c
+55d141bb2f62c527c3fea3413b8429fed7d52633d0b123b5e611bfa42165229f
+d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa
+f95c4d029e6784e3849b4d1e2e2ae1a661187236ef7c5d487c71158a290a03b5

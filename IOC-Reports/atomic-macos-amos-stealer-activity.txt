@@ -1,0 +1,28 @@
+# Campaign: Atomic macOS (AMOS) Stealer Activity
+# Source: Unit 42
+# Published: 2026-09-16
+
+# Reference
+https://unit42.paloaltonetworks.com/atomic-macos-amos-stealer-activity/
+
+# Domains (3)
+ferncore13[.]com
+getmacouscloud[.]com
+grove-89[.]com
+
+# IPs (2)
+161[.]35[.]146[.]120
+188[.]166[.]78[.]138
+
+# URLs (4)
+hxxps://ferncore13[.]com/2kqYRM0DCrnyJgoS4gVLl_FHJRRdTUhGCbjyuYwpZ6c/m1/update
+hxxps://ferncore13[.]com/curl/608e70d1338612686917ee5cd300ff7ed8e318dfd787a50257f92142e99bd688
+hxxps://getmacouscloud[.]com
+hxxps://grove-89[.]com/api/metrics/run?event=pasted
+
+# File hashes (5)
+4504006d1911057be42435d4625f03d83c4d0b7b6898d14beb9cdeba6cf667b9
+6bfcdb4920383375b7e519918df7eb4db751b974b5571a15ce66b82478012620
+71781ad8adefb499aee9bcbe1a166e69ccc37a47066682f617d65c76d8cde88c
+7ea6ff8b12c59aaae1ab6f4f5a57045dad5a8127954f3ffd3d1c154d40d7ca3a
+a598fcdcd49247312861ff90c16cb4a5d49fede6072e30e7416dd276668fa2a9

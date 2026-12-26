@@ -1,0 +1,23 @@
+# Campaign: Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS
+# Source: ESET WeLiveSecurity
+# Published: 2026-12-17
+# CVEs mentioned: CVE-2026-43499, CVE-2026-43284, CVE-2025-43520
+
+# Reference
+https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/
+
+# Domains (6)
+a[.]168[.]bot
+admin[.]168[.]bot
+api[.]auroraex[.]top
+auroraex[.]info
+chat[.]auroraex[.]net
+relay[.]168[.]bot
+
+# IPs (2)
+82[.]21[.]80[.]108
+82[.]21[.]81[.]164
+
+# URLs (2)
+hxxps://auroraex[.]info/download.html
+hxxps://chat[.]auroraex[.]net/chat.html

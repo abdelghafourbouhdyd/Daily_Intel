@@ -1,0 +1,26 @@
+# Campaign: PHP2Shell: Critical PHP Vulnerabilities Enable Unauthenticated Remote Code Execution
+# Source: Arctic Wolf Labs
+# Published: 2026-10-22
+# CVEs mentioned: CVE-2026-109618, CVE-2026-109619
+
+# Reference
+https://arcticwolf.com/resources/blog/php2shell-critical-php-vulnerabilities-enable-unauthenticated-remote-code-execution/
+
+# Domains (2)
+hackattackkaboom[.]botlesscucks[.]st
+thunder[.]godofthunder[.]st
+
+# IPs (4)
+45[.]115[.]26[.]26
+45[.]198[.]224[.]169
+5[.]175[.]189[.]76
+92[.]118[.]112[.]100
+
+# URLs (3)
+hxxp://45[.]115[.]26[.]26:8000/cCmono
+hxxp://92[.]118[.]112[.]100/mountpoint
+hxxp://92[.]118[.]112[.]100/nfs-setup
+
+# File hashes (2)
+0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486
+e2529d4afa39ae4db2eb05d5176317c906289abf09660c75bdeec43e54c55aa3

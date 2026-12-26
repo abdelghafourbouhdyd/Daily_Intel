@@ -1,0 +1,25 @@
+# Campaign: High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors
+# Source: Microsoft Threat Intelligence
+# Published: 2026-11-17
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/
+
+# Domains (10)
+em4493[.]moments-notice[.]com
+em[.]newbooker[.]com
+moments-notice[.]com
+newbooker[.]com
+outagefixed[.]sbs
+outagerestored[.]sbs
+planetmaison[.]com
+reallifeaccounting[.]com
+url7489[.]newbooker[.]com
+url[.]newbooker[.]com
+
+# IPs (1)
+162[.]120[.]17[.]69
+
+# URLs (2)
+hxxps://outagerestored[.]sbs/topics_pxyk/themelist0.html
+hxxps://reallifeaccounting[.]com/themelist0.html

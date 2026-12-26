@@ -1,0 +1,12 @@
+# Campaign: Inside A Brazilian Telegram Shop Selling Stolen Cards From The World’s Top Bank’s Customers
+# Source: CloudSEK
+# Published: 2026-12-02
+
+# Reference
+https://www.cloudsek.com/blog/brazilian-telegram-marketplace-35000-stolen-payment-cards-top-banks
+
+# File hashes (4)
+3524d310eb0f80812117302cd5fa2d90d2503ace
+97d2f35608b8215a841ac7b1ed475eabced2069c
+991a4d861750fffac639902c603a9b76b14b89f1
+a373cb176fec276a0d403fc6963d85fee481dce4

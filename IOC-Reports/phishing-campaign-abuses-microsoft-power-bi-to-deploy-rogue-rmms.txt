@@ -1,0 +1,32 @@
+# Campaign: Phishing Campaign Abuses Microsoft Power BI to Deploy Rogue RMMs
+# Source: Huntress
+# Published: 2026-10-07
+# CVEs mentioned: CVE-2023-47246
+
+# Reference
+https://www.huntress.com/blog/screenconnect-power-bi
+
+# Domains (8)
+burnsworth[.]site
+check[.]vykyn[.]click
+dailylifeproject[.]site
+essaywritingservice[.]site
+hamham27[.]screenconnect[.]com
+instance-g01s1n-relay[.]screenconnect[.]com
+onthegotree[.]site
+openpediatrics[.]site
+
+# URLs (9)
+hxxps://app[.]powerbi[.]com/view?r=eyJrIjoiNTk0NmViNDktYzM1Yy00MjEwLTkyZTctNGU5ZTJmYzMzYjEwIiwidCI6IjU1YTI4YmU2LTFiYzQtNDIzMS05MTA0LTdkMmFlYTVmMGZhNiJ9
+hxxps://burnsworth[.]site/S/main.html
+hxxps://dailylifeproject[.]site/S/
+hxxps://essaywritingservice[.]site/S/main.html
+hxxps://hamham27[.]screenconnect[.]com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=ILEAYEASAN
+hxxps://hamham27[.]screenconnect[.]com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=PAPASUPE
+hxxps://hamham27[.]screenconnect[.]com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=PERFECTO
+hxxps://onthegotree[.]site/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+hxxps://openpediatrics[.]site/S/main.html
+
+# File hashes (2)
+5956f9afb3ba610c38b2cfda88dd15be98783963769a12020c93ce05e749b3c3
+f048400c23add8c75abe189393d33c873c02c74eeaf43d47b950c8d643763b35

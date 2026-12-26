@@ -1,0 +1,22 @@
+# Campaign: Targeted Attack on Government Entities in the Middle East | Part 2
+# Source: Zscaler ThreatLabz
+# Published: 2026-08-03
+
+# Reference
+https://www.zscaler.com/blogs/security-research/targeted-attack-government-entities-middle-east-part-2
+
+# Domains (5)
+about[.]blsouqs[.]com
+cert[.]hypersnet[.]com
+domaincert[.]hypersnet[.]com
+ftabnews[.]com
+ssl[.]blsouqs[.]com
+
+# IPs (1)
+107[.]175[.]172[.]40
+
+# File hashes (4)
+3b0c658ebaa2bae80af97f390b9b2bb20a2f815eb584b2251255e84da4fa669d
+577b1cc894636f4ac5ad670b0079b9b7ade137c3
+59fe1ef7707fe497d89f34505222862f
+7a14a99d70d42d3f7bf72f843185fc07

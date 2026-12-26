@@ -1,0 +1,33 @@
+# Campaign: Unit 42 Uncovers PEERSTITCH, a Stealthy FortiGate Implant
+# Source: Unit 42
+# Published: 2026-10-14
+# CVEs mentioned: CVE-2024-47575, CVE-2025-61624, CVE-2024-26009, CVE-2024-26008, CVE-2025-59718, CVE-2025-59719
+
+# Reference
+https://unit42.paloaltonetworks.com/fortimanager-cve-2024-47575-peerstitch-malware/
+
+# IPs (4)
+198[.]199[.]122[.]22
+23[.]240[.]77[.]233
+45[.]32[.]41[.]202
+47[.]18[.]167[.]159
+
+# URLs (8)
+hxxp://23[.]240[.]77[.]233:8084/acme/authz/1
+hxxp://23[.]240[.]77[.]233:8084/acme/finalize/61924744/774083503
+hxxp://23[.]240[.]77[.]233:8084/acme/new-acct
+hxxp://23[.]240[.]77[.]233:8084/acme/order/11111
+hxxp://23[.]240[.]77[.]233:8084/directory
+hxxp://23[.]240[.]77[.]233:8085/
+hxxp://23[.]240[.]77[.]233:8085/pM.js
+hxxp://47[.]18[.]167[.]159:8085/pM.js
+
+# File hashes (8)
+829b1cd270b30565739a478441833f49f10a49bd06f0d18cc96c8ae4a0431f11
+8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92
+9c4c4436ff5cdf0d6d68f5108031cbf3708a095cde4ef8c09316af7a7110437e
+b7ae166fd49a7ecfe6322a80b8aa56d6aa0825d8f5d106dab2e4fb7d14ce15a8
+b9fb0b27ddd59b58d3ae53c7227298a3e0de1e6f868b9429ae21533bb9cd1e70
+bd064244dad748cf2a44074bee56f5bfab4a2b18ee944b75d1b3febd4c1fe02a
+f84eea718526706afdf2d1a2774fab76ecb11c18fb61995a37be8249c5e379ab
+fc1b10c58057ef9f1f9a1e2a3d4a1c89f43b0ead451398c70ed7a6e0312b36ee

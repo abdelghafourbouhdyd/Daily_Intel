@@ -1,0 +1,15 @@
+# Campaign: Open by Default, Already Occupied: Threat Actors are Renting your Compute
+# Source: Rapid7 Labs
+# Published: 2026-11-18
+# CVEs mentioned: CVE-2024-37032
+
+# Reference
+https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers
+
+# IPs (6)
+103[.]249[.]201[.]108
+185[.]165[.]171[.]21
+24[.]144[.]109[.]68
+43[.]143[.]113[.]68
+62[.]31[.]247[.]107
+76[.]13[.]49[.]213

@@ -1,0 +1,15 @@
+# Campaign: Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed
+# Source: Arctic Wolf Labs
+# Published: 2026-12-02
+
+# Reference
+https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/
+
+# IPs (7)
+154[.]12[.]32[.]118
+179[.]43[.]171[.]202
+185[.]136[.]15[.]2
+213[.]199[.]49[.]235
+2[.]57[.]122[.]207
+45[.]148[.]10[.]183
+80[.]82[.]65[.]22

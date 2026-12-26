@@ -1,0 +1,36 @@
+# Campaign: Operation FlashHole: Lazarus breaks security, defies control
+# Source: Kaspersky Securelist
+# Published: 2026-10-21
+
+# Reference
+https://securelist.com/lazarus-operation-flashhole/121541/
+
+# Domains (7)
+cubedesign[.]co[.]kr
+fp-news[.]co[.]kr
+javadevhouse[.]co[.]kr
+k-wbc[.]co[.]kr
+pythonapischool[.]com
+rcsh[.]co[.]kr
+www[.]ksog[.]org
+
+# URLs (10)
+hxxps://cubedesign[.]co[.]kr/mobile/fashion
+hxxps://cubedesign[.]co[.]kr/news
+hxxps://cubedesign[.]co[.]kr/news/AABBCC
+hxxps://cubedesign[.]co[.]kr/news/economy/article/12345678
+hxxps://fp-news[.]co[.]kr/shop/cart
+hxxps://javadevhouse[.]co[.]kr/ajax/libs/jquery/1.7.3/jquery.min.js
+hxxps://k-wbc[.]co[.]kr/skin/social/social_view.php
+hxxps://pythonapischool[.]com/api/detach
+hxxps://rcsh[.]co[.]kr/modules/bbs/tiles/bbs_div/inputForm.php
+hxxps://www[.]ksog[.]org/insert_file/handle.php
+
+# File hashes (7)
+2f8475a90a25624ed02f1d18d4e6d65d
+676fabe30a28b53925fba98e34b35986
+a28cba214058fcae2883d8cffc883abd
+b4a7eff35f048f06fb0a2d7631f23a7d
+c105d6b16f544582772de0159f24c00a
+ec84d6cb2ae7974767aedac246b50a3e
+ff07641dc56914dd90ee0bd7404d7ad7

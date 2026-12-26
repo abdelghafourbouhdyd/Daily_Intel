@@ -1,0 +1,34 @@
+# Campaign: A USB worm’s second life: Retadup spreading CoffeeLoader
+# Source: Kaspersky Securelist
+# Published: 2026-11-16
+
+# Reference
+https://securelist.com/retadup-delivers-coffeeloader/121908/
+
+# Domains (10)
+alphanoob[.]com
+internet-speed-check[.]com
+minernewage[.]com
+newblackage[.]com
+newminersage[.]com
+rad2016[.]publicvm[.]com
+radnewage[.]com
+radpal[.]publicvm[.]com
+roro2016[.]linkpc[.]net
+rurjfvn[.]rs
+
+# URLs (1)
+hxxp://rurjfvn[.]rs/update.exe:!:update.exe-download
+
+# File hashes (11)
+00000000000000000000000000000000
+2026f751079659cf71c7ba64b345c12a
+2272dde17925d6179bea6fcf4d543d20
+449c9e8bc6eb308aa3c46c88959e1a4f
+58886d45a0c5e802a5d0a7545c36112d
+62327438664878386332786c5a5841744e6a41774d4441774c584e735a575677
+a21251838432306f2cd2540593656b9e
+cca710c5455c1fe2732771afbac16a09
+d7785198d9341310978e4cedc7bdb735
+dce55eec553f6af16ba6481eaacb8638
+fd0c7ee872277f33e3335530299b836a

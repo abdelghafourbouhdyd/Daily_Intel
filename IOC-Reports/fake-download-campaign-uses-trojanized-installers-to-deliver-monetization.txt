@@ -1,0 +1,22 @@
+# Campaign: Fake-download campaign uses trojanized installers to deliver monetization payloads
+# Source: Microsoft Threat Intelligence
+# Published: 2026-11-03
+
+# Reference
+https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/
+
+# Domains (5)
+beliefdesk[.]xyz
+companyharbor[.]xyz
+inkact[.]xyz
+signalpane[.]cfd
+wishgrove[.]cfd
+
+# File hashes (7)
+006510ce1da2b7410376f0788c19e55616eb4bcc30072d25b7d0871dc32aa11c
+21306fc5716f95e252388f920314b42f1c8bcc7df67cb4d39da30217b96f4044
+452a210bba4c8d08f7cb7733a816d7220a7fa570a469aea0a997cfc8b594b6a0
+523fb81fae0c7beba7b5171243cc0dee7a4d04ae0483be9172eef2394a5a2152
+55cd3d36fdcc58016a64398357b2c9724a060da9f0d09266e537a61ec9552e4f
+72750d32b440e9f2b6d05ff3d218a561a75d3d75fb976b461fa59897674a7f70
+ab2c2dd37fdcfe1e7620a57f98c80bd063258bea145adc0cc6a0f8b1e24c6a8f

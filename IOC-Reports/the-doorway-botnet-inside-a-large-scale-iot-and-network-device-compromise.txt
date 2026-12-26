@@ -1,0 +1,40 @@
+# Campaign: The Doorway Botnet: Inside a Large-Scale IoT and Network Device Compromise Campaign
+# Source: CloudSEK
+# Published: 2026-10-28
+# CVEs mentioned: CVE-2023-30799
+
+# Reference
+https://www.cloudsek.com/blog/doorway-botnet-global-iot-router-camera-enterprise-server-attacks
+
+# Domains (2)
+19z[.]in
+fd6[.]eu
+
+# IPs (15)
+151[.]243[.]11[.]210
+151[.]243[.]11[.]240
+151[.]243[.]11[.]242
+16[.]5[.]0[.]224
+16[.]5[.]0[.]225
+16[.]5[.]0[.]226
+16[.]5[.]0[.]228
+16[.]5[.]0[.]241
+176[.]98[.]182[.]21
+184[.]174[.]96[.]216
+45[.]205[.]1[.]9
+45[.]90[.]13[.]11
+45[.]90[.]13[.]169
+46[.]246[.]97[.]179
+66[.]151[.]33[.]14
+
+# URLs (2)
+hxxp://151[.]243[.]11[.]210/wtg83.ps1
+hxxp://45[.]90[.]13[.]169:8080/2mqz7
+
+# File hashes (6)
+1fc4d07f44b576cfa77092c143d432cb089ce10ed38ac7559e77ae6b4c85b509
+4f3bac31caf103ec8fcf47f979ce94bc35b0d295d43ebebb602e85033b2986a8
+73f67931bb28b97da3311ee5ab2babea06de82c13fec10a8298b5902e88c459f
+e07a71c229952c52008fc52dd5beb06e2e299f8d51d84ac08a5acb57f29480fd
+f1292b5d6dd752d51bfe6bdf03f6244ac50e0fb0876e5d4e061d11c191cb5503
+f4e650447e879edcb7ae9b70b1a7168834414f868e924eb56358711565e07ed0
