@@ -17,21 +17,16 @@ itdeskassist[.]com
 kilan[.]com[.]pl
 scapini[.]com[.]br
 
-# Role not stated: Domains (30)
+# Payload delivery: Domains (25)
 assis-programupdate[.]top
 data-sys-seq[.]top
 expertassist[.]top
-fix-it[.]top
-get-help-systems[.]top
 get-help[.]top
 get-info-check[.]top
 get-sys-info[.]top
 get-upd-sys[.]top
-getitconnect[.]top
 getsysmonitor[.]top
 getsystembridge[.]top
-help-desk-get[.]top
-helpdesk-sys[.]top
 infoupdate-it[.]top
 it-assistant[.]top
 it-seccontrol[.]top
@@ -48,3 +43,10 @@ update-software[.]top
 updsysseq[.]top
 verifcontrol-update[.]top
 verifsec-update[.]top
+
+# Role not stated: Domains (5)
+fix-it[.]top
+get-help-systems[.]top
+getitconnect[.]top
+help-desk-get[.]top
+helpdesk-sys[.]top

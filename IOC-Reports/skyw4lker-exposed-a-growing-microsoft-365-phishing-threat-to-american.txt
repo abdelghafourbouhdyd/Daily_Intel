@@ -6,7 +6,7 @@
 # Reference
 https://any.run/cybersecurity-blog/skyw4lker-phishing-kit-analysis/
 
-# Role not stated: Domains (171)
+# Phishing: Domains (171)
 0350pvas[.]acs-wcst[.]com
 0utlook0ffice365admin[.]twilightparadox[.]com
 1355bcra[.]ck29material[.]com
@@ -179,7 +179,7 @@ wsochares[.]authpayments[.]common[.]paid2026[.]bullochdirtwroks[.]com
 wwriwashingtonenergy[.]com
 zrs-wooding[.]com
 
-# Role not stated: IPs (3)
+# Phishing: IPs (3)
 162[.]243[.]64[.]121
 172[.]86[.]85[.]51
 67[.]205[.]154[.]32

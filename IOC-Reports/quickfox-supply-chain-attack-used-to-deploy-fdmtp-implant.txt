@@ -7,25 +7,15 @@
 # Reference
 https://feeds.fortinet.com/~/966214247/0/fortinet/blog/threat-research~QuickFox-Supply-Chain-Attack-Used-to-Deploy-FDMTP-Implant
 
-# C2: Domains (4)
+# C2: Domains (6)
 www[.]icloud-cdn[.]net
 www[.]wangmeng66[.]top
 www[.]wangmeng[.]xyz
 www[.]wangmengsb[.]com
-
-# Payload delivery: Domains (4)
-cdns3[.]51quickfox[.]cn
-www[.]google-apis[.]net
 www[.]techcheck1[.]com
-www[.]yahoo-cdn[.]it[.]com
-
-# Payload delivery: URLs (1)
-hxxp://cdns3[.]51quickfox[.]cn/2025090411/update.zip
-
-# Role not stated: Domains (1)
 51quickfox[.]cn
 
-# Role not stated: IPs (43)
+# C2: IPs (43)
 103[.]231[.]15[.]135
 103[.]231[.]15[.]219
 103[.]231[.]15[.]248
@@ -69,6 +59,14 @@ hxxp://cdns3[.]51quickfox[.]cn/2025090411/update.zip
 47[.]83[.]122[.]51
 47[.]86[.]14[.]22
 47[.]88[.]21[.]252
+
+# Payload delivery: Domains (3)
+cdns3[.]51quickfox[.]cn
+www[.]google-apis[.]net
+www[.]yahoo-cdn[.]it[.]com
+
+# Payload delivery: URLs (1)
+hxxp://cdns3[.]51quickfox[.]cn/2025090411/update.zip
 
 # File hashes (30)
 03fd832b81dd54d2bf5f610a8ff27856

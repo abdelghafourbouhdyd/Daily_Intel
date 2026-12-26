@@ -6,7 +6,7 @@
 # Reference
 https://www.recordedfuture.com/research/bluedelta-targets-with-hookedge
 
-# Role not stated: URLs (30)
+# C2: URLs (30)
 hxxp://webhook[.]site/1e72b758-79e4-4c1c-90ed-7a8dc118f105
 hxxp://webhook[.]site/62114596-33f5-47fb-9012-0223529e5a13/docopened.jpg
 hxxp://webhook[.]site/68d68fc7-aa94-4f2d-a727-d18fb40b0d69/docopened.jpg

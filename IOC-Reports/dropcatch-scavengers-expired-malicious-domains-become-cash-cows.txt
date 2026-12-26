@@ -6,15 +6,13 @@
 # Reference
 https://www.infoblox.com/blog/threat-intelligence/dropcatch-scavengers-expired-malicious-domains-become-cash-cows/
 
-# C2: Domains (2)
+# Payload delivery: Domains (3)
 ads-analytic[.]com
-cdnjslibraries[.]com
-
-# Payload delivery: Domains (1)
 sport2news[.]com
+advanceslibrary[.]com
 
 # Role not stated: Domains (27)
-advanceslibrary[.]com
+cdnjslibraries[.]com
 blacksaltys[.]com
 blackshelter[.]org
 blocksovetnik[.]ru

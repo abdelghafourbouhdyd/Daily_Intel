@@ -6,7 +6,20 @@
 # Reference
 https://blog.talosintelligence.com/china-nexus-uat-11587-targets-government-and-policy-organizations-across-asia-with-antino-backdoor/
 
-# Payload delivery: URLs (18)
+# Payload delivery: Domains (11)
+microsoft-flash[.]com
+my-662ylt3w[.]pages[.]dev
+my-6g16qsfe[.]pages[.]dev
+my-goq6xmbm[.]pages[.]dev
+my-h3qli6kq[.]pages[.]dev
+my-sv7c1fzs[.]pages[.]dev
+my-u0up9qri[.]pages[.]dev
+my-vtsdod2n[.]pages[.]dev
+my-wgoxp32b[.]pages[.]dev
+wps-cn[.]com
+www[.]wps-cn[.]com
+
+# Payload delivery: URLs (46)
 hxxps://microsoft-flash[.]com/download/flashcenter_pp_ax_install_en.exe
 hxxps://my-662ylt3w[.]pages[.]dev/Institutional_Disciplinary_Action_Report_May_2026.hta
 hxxps://my-662ylt3w[.]pages[.]dev/Institutional_Disciplinary_Action_Report_May_2026.wsf
@@ -25,54 +38,6 @@ hxxps://my-vtsdod2n[.]pages[.]dev/Extravaganza%20Latin%20Carnival%20post%20copy.
 hxxps://my-wgoxp32b[.]pages[.]dev/Internal_Review_Dossier_0520.hta
 hxxps://my-wgoxp32b[.]pages[.]dev/Internal_Review_Dossier_0520.wsf
 hxxps://www[.]wps-cn[.]com/downloads/flashcenter_pp_ax_install_en.exe
-
-# Role not stated: Domains (19)
-d2nq35tel3ucuo[.]cloudfront[.]net
-d32tpl7xt7175h[.]cloudfront[.]net
-microsoft-flash[.]com
-my-3lyt6wcp[.]pages[.]dev
-my-662ylt3w[.]pages[.]dev
-my-6g16qsfe[.]pages[.]dev
-my-goq6xmbm[.]pages[.]dev
-my-h3qli6kq[.]pages[.]dev
-my-qc39r814[.]pages[.]dev
-my-sv7c1fzs[.]pages[.]dev
-my-u0up9qri[.]pages[.]dev
-my-vtsdod2n[.]pages[.]dev
-my-wgoxp32b[.]pages[.]dev
-oisadjfoinsiduhfnoisdnfosdnoifnsoid[.]pages[.]dev
-osc-cdn[.]com
-pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev
-pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev
-wps-cn[.]com
-www[.]wps-cn[.]com
-
-# Role not stated: IPs (1)
-103[.]27[.]110[.]220
-
-# Role not stated: URLs (50)
-hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/4oyE4n4ozLQ0.log
-hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/LtVGUSsyUTDA.log
-hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/TzzyYlYnJ40Z.log
-hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/tdyvHHVcrci8.log
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/5SVIdjpRQjkZ
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/5TGrbjCCLa8M
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/5U7kzhvlYlVF
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/6HJV5qV5BTLs
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/BKvYRxPiGpbM
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/HenUWB51MwpG
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/MKJacn3hFt3Y
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/PbyfSk69AwVf
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/byrdvvZEZZlk
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/cX8MChhuVvzz
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/icWMOGLJcfQO
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/nswz3cb9lhuC
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/q9LgxIaU1CJK
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/qMD71Z95clTf
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/s0p18dgHR4PZ
-hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/zlKDeyO3HuUS
-hxxp://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/Qw7Womin4X6N
-hxxp://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/kVFPxm1uAjOY
 hxxps://d2nq35tel3ucuo[.]cloudfront[.]net/9q9OlLKCm0an2ct1.js
 hxxps://d2nq35tel3ucuo[.]cloudfront[.]net/HsOw0YU9s11dxyr1.txt
 hxxps://d2nq35tel3ucuo[.]cloudfront[.]net/LwqPW64Xl0ti3q7s.txt
@@ -101,6 +66,43 @@ hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/hjgzBskgGatherOsState.ex
 hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/hjgzBskgOsGather.dat.ael
 hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/hjgzBskgslc.dll.iwq
 hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/wyLwwCu43j1wf2pg.js
+
+# Role not stated: Domains (8)
+d2nq35tel3ucuo[.]cloudfront[.]net
+d32tpl7xt7175h[.]cloudfront[.]net
+my-3lyt6wcp[.]pages[.]dev
+my-qc39r814[.]pages[.]dev
+oisadjfoinsiduhfnoisdnfosdnoifnsoid[.]pages[.]dev
+osc-cdn[.]com
+pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev
+pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev
+
+# Role not stated: IPs (1)
+103[.]27[.]110[.]220
+
+# Role not stated: URLs (22)
+hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/4oyE4n4ozLQ0.log
+hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/LtVGUSsyUTDA.log
+hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/TzzyYlYnJ40Z.log
+hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/tdyvHHVcrci8.log
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/5SVIdjpRQjkZ
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/5TGrbjCCLa8M
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/5U7kzhvlYlVF
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/6HJV5qV5BTLs
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/BKvYRxPiGpbM
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/HenUWB51MwpG
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/MKJacn3hFt3Y
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/PbyfSk69AwVf
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/byrdvvZEZZlk
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/cX8MChhuVvzz
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/icWMOGLJcfQO
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/nswz3cb9lhuC
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/q9LgxIaU1CJK
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/qMD71Z95clTf
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/s0p18dgHR4PZ
+hxxp://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/zlKDeyO3HuUS
+hxxp://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/Qw7Womin4X6N
+hxxp://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/kVFPxm1uAjOY
 
 # File hashes (65)
 0173d1566dcd4fd49fa25f11f14bfe4c

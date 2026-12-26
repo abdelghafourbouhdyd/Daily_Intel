@@ -7,13 +7,13 @@
 # Reference
 https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign
 
-# Payload delivery: Domains (1)
+# Payload delivery: Domains (2)
 data-zt[.]newpayapp[.]com
+newpayapp[.]com
 
-# Role not stated: Domains (3)
+# Role not stated: Domains (2)
 2ev5[.]newpayapp[.]com
 api-zt[.]newpayapp[.]com
-newpayapp[.]com
 
 # Role not stated: IPs (69)
 173[.]239[.]211[.]234

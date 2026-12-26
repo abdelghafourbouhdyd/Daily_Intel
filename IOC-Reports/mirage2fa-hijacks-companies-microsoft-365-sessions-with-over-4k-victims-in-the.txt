@@ -6,7 +6,7 @@
 # Reference
 https://any.run/cybersecurity-blog/mirage2fa-phishing-targets-us-companies/
 
-# Role not stated: Domains (65)
+# Phishing: Domains (65)
 adp[.]pslcertlive[.]site
 ans[.]rsxbenefits[.]com
 ari[.]vslbertlive[.]info

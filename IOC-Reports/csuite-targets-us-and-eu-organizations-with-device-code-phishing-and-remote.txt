@@ -6,10 +6,16 @@
 # Reference
 https://any.run/cybersecurity-blog/csuite-attack-analysis/
 
+# C2: Domains (1)
+instance-t7o41i-relay[.]screenconnect[.]com
+
+# Phishing: URLs (1)
+hxxps://localcontex[.]online/review.signal-doc.cloud/.DocuSign/
+
 # Payload delivery: URLs (1)
 hxxps://localcontex[.]online/AdobecloudReader/pdf_Reader_en_install.msi
 
-# Role not stated: Domains (70)
+# Role not stated: Domains (69)
 agithub[.]com
 allshore-io[.]cam
 ambitiousaboutautismorguk[.]com
@@ -43,7 +49,6 @@ ghs[.]coorpes[.]com
 giiro[.]net
 greaterheights[.]sbs
 greenbullet[.]ba
-instance-t7o41i-relay[.]screenconnect[.]com
 keepsecurepasserword[.]cam
 legacy-bridge-node[.]net
 localcontex[.]online
@@ -96,9 +101,6 @@ zerichoproject[.]org
 31[.]57[.]38[.]60
 64[.]204[.]180[.]203
 91[.]92[.]41[.]114
-
-# Role not stated: URLs (1)
-hxxps://localcontex[.]online/review.signal-doc.cloud/.DocuSign/
 
 # File hashes (29)
 07682ca34a9bf18beb664088e55035a83306b95b31d4aaba242e9d67f8c378a3

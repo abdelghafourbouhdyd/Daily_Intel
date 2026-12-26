@@ -6,8 +6,7 @@
 # Reference
 https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/
 
-# C2: Domains (6)
-cnpcyprus[.]net
+# C2: Domains (5)
 mesh[.]websitegate[.]net
 nl-backend[.]cabelenet[.]com
 nl-backend[.]cnpcyprus[.]net
@@ -26,11 +25,14 @@ remote[.]medochomie[.]com
 # Payload delivery: IPs (1)
 185[.]205[.]187[.]109
 
-# Payload delivery: URLs (2)
+# Payload delivery: URLs (4)
 hxxp://185[.]205[.]187[.]109:8000/X
 hxxps://remote[.]medochomie[.]com/api/ClientDownloads/WindowsInstaller/0f3db892-22d4-4479-a7ec-e54a375bd19c
+hxxps://files[.]catbox[.]moe/hnrhw9.zip
+hxxps://www[.]dropbox[.]com/scl/fi/yr21f2wlppfbxf4tvb59k/.zip?rlkey=p2dxe0c4eeahon6sogbpq54db&st=nt5t3k3n&dl=1
 
-# Role not stated: Domains (12)
+# Role not stated: Domains (13)
+cnpcyprus[.]net
 aegeneair[.]com
 cabelenet[.]com
 corenewsnetwork[.]com
@@ -64,10 +66,8 @@ websitegate[.]net
 94[.]126[.]227[.]67
 95[.]182[.]88[.]89
 
-# Role not stated: URLs (3)
+# Role not stated: URLs (1)
 hxxp://185[.]106[.]102[.]70:8080/HK5PpjU6I9ug0zmNZqAFdIPa9wayXl2RZ
-hxxps://files[.]catbox[.]moe/hnrhw9.zip
-hxxps://www[.]dropbox[.]com/scl/fi/yr21f2wlppfbxf4tvb59k/.zip?rlkey=p2dxe0c4eeahon6sogbpq54db&st=nt5t3k3n&dl=1
 
 # File hashes (69)
 02a12f39429d7f111aa4f087dd73fd8d8415fe7be0e76202a4cfd5242144040e

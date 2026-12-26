@@ -12,7 +12,7 @@ idoej[.]com
 # C2: IPs (1)
 104[.]37[.]188[.]94
 
-# Role not stated: Domains (25)
+# Phishing: Domains (25)
 advancedplacyncement[.]vu
 amstardmzsmc[.]vu
 arandasoftzfdware[.]vu

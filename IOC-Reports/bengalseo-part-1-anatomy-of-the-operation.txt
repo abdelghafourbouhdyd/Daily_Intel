@@ -6,7 +6,7 @@
 # Reference
 https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/
 
-# Role not stated: Domains (1069)
+# Phishing: Domains (1069)
 0xc004f050[.]com
 1200lowincomeforseniors[.]readthedocs[.]io
 123-hp-setup[.]readthedocs[.]io
@@ -1077,9 +1077,9 @@ yttomp3[.]io
 zellecustomerservicenumber[.]github[.]io
 zsolution[.]com[.]au
 
-# Role not stated: IPs (1)
+# Phishing: IPs (1)
 5[.]101[.]140[.]80
 
-# Role not stated: URLs (2)
+# Phishing: URLs (2)
 hxxps://oculus-app[.]com/
 hxxps://stats[.]us3[.]org/matomo.php
