@@ -1,16 +1,17 @@
 # Campaign: KGB RAT: A Fully Undetectable Windows Trojan Built to Spy, Steal, and Terrorize
 # Source: Group-IB
 # Published: 2026-10-14
+# Malware / actor: KGB RAT
 
 # Reference
 https://www.group-ib.com/blog/kgb-rat-windows-fud-trojan/
 
-# Domains (1)
-kgbrat[.]org
-
-# IPs (2)
+# C2: IPs (2)
 104[.]248[.]130[.]195
 2[.]59[.]134[.]215
+
+# Role not stated: Domains (1)
+kgbrat[.]org
 
 # File hashes (12)
 1b3c95cf2a030df15d1474af2ae96bfe9a6ed160319c1a8782237206035d82c7

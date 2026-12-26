@@ -2,58 +2,60 @@
 # Source: Proofpoint
 # Published: 2026-09-09
 # CVEs mentioned: CVE-2026-85046, CVE-2026-87491, CVE-2026-85880
+# Malware / actor: BlueMoon, TA412, ShadowPad, GemStone
 
 # Reference
 https://www.proofpoint.com/us/blog/threat-insight/once-bluemoon-multiple-state-aligned-threat-actors-rapidly-adopt-novel-exploit
 
-# Domains (61)
-1a062f4982564d6d19a76884ce8bcbb6[.]r2[.]cloudflarestorage[.]com
-airindia[.]fit
-airliquide[.]lol
-airproducts[.]ink
-api-prod[.]secboxes[.]com
-apollohospitals[.]fit
-app[.]eduac[.]workers[.]dev
-asianstudies[.]secboxes[.]com
-attcdn[.]com
+# C2: Domains (15)
 aurexdefense[.]online
 black-flower-9250[.]v93xdd5g[.]workers[.]dev
-bosch-sensortec[.]site
-brianwilli[.]com
 checrity[.]com
-cyclokinetics[.]online
-daoahueb[.]workers[.]dev
-data[.]attcdn[.]com
 dns[.]elixnovorem[.]com
 dns[.]getaiexo[.]com
 dns[.]velodynaity[.]com
-download[.]secboxes[.]com
-eduac[.]workers[.]dev
 elixnovorem[.]com
-emcore[.]ink
-epsilonsystems[.]net
-evidence[.]msbenefit[.]com
 extension-management-portal[.]centerfjdr658[.]workers[.]dev
 extension-management-portal[.]kmjukilo-lkjh[.]workers[.]dev
 fracons[.]com
 getaiexo[.]com
+ms[.]checrity[.]com
+royal-surf-a2e2[.]daoahueb[.]workers[.]dev
+v93xdd5g[.]workers[.]dev
+velodynaity[.]com
+
+# C2: IPs (1)
+79[.]133[.]56[.]90
+
+# Payload delivery: Domains (40)
+1a062f4982564d6d19a76884ce8bcbb6[.]r2[.]cloudflarestorage[.]com
+airindia[.]fit
+airliquide[.]lol
+airproducts[.]ink
+apollohospitals[.]fit
+app[.]eduac[.]workers[.]dev
+asianstudies[.]secboxes[.]com
+attcdn[.]com
+bosch-sensortec[.]site
+brianwilli[.]com
+cyclokinetics[.]online
+data[.]attcdn[.]com
+download[.]secboxes[.]com
+emcore[.]ink
+epsilonsystems[.]net
+evidence[.]msbenefit[.]com
 haloengines[.]net
 homepage[.]brianwilli[.]com
 jetoptera[.]co
 joinmacket[.]com
 lindes[.]ink
-mailtbox[.]workers[.]dev
 materials-project[.]secboxes[.]com
-ms[.]checrity[.]com
-msbenefit[.]com
 openlumakora[.]com
 precipart[.]ink
 project[.]secboxes[.]com
 publish[.]openlumakora[.]com
 recommendation-letter[.]secboxes[.]com
 rocketlabusa[.]ink
-royal-surf-a2e2[.]daoahueb[.]workers[.]dev
-secboxes[.]com
 silvustechnologies[.]online
 small-union-7018[.]daoahueb[.]workers[.]dev
 smxtech[.]xyz
@@ -61,18 +63,13 @@ sncorp[.]fit
 snowy-block-ae0a[.]daoahueb[.]workers[.]dev
 spectrolab[.]fit
 tcomlp[.]online
-v93xdd5g[.]workers[.]dev
-velodynaity[.]com
 vncdc[.]mailtbox[.]workers[.]dev
 wcce[.]joinmacket[.]com
 worldview[.]fit
 yhv41nji[.]workers[.]dev
 zki0y83[.]msbenefit[.]com
 
-# IPs (1)
-79[.]133[.]56[.]90
-
-# URLs (17)
+# Payload delivery: URLs (17)
 hxxps://1a062f4982564d6d19a76884ce8bcbb6[.]r2[.]cloudflarestorage[.]com/datago/SysPr.prx
 hxxps://1a062f4982564d6d19a76884ce8bcbb6[.]r2[.]cloudflarestorage[.]com/datago/krita.dll
 hxxps://1a062f4982564d6d19a76884ce8bcbb6[.]r2[.]cloudflarestorage[.]com/datago/krita.exe
@@ -90,6 +87,14 @@ hxxps://recommendation-letter[.]secboxes[.]com/ChromeUpdate.exe
 hxxps://small-union-7018[.]daoahueb[.]workers[.]dev/
 hxxps://snowy-block-ae0a[.]daoahueb[.]workers[.]dev/
 hxxps://zki0y83[.]msbenefit[.]com:443/feed
+
+# Role not stated: Domains (6)
+api-prod[.]secboxes[.]com
+daoahueb[.]workers[.]dev
+eduac[.]workers[.]dev
+mailtbox[.]workers[.]dev
+msbenefit[.]com
+secboxes[.]com
 
 # File hashes (18)
 1a062f4982564d6d19a76884ce8bcbb6

@@ -5,7 +5,7 @@
 # Reference
 https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/
 
-# IPs (7)
+# Role not stated: IPs (7)
 154[.]12[.]32[.]118
 179[.]43[.]171[.]202
 185[.]136[.]15[.]2

@@ -1,11 +1,12 @@
 # Campaign: Hallucinating Credibility: China-Aligned TA419 Impersonates its Way into US AI Policy Circles
 # Source: Proofpoint
 # Published: 2026-10-01
+# Malware / actor: TA419
 
 # Reference
 https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy
 
-# Domains (19)
+# Phishing: Domains (19)
 cirrushare[.]co
 cloudsyncpulse[.]com
 driftshare[.]co
@@ -26,7 +27,7 @@ synchvault[.]co
 tw-koryu[.]org
 winsync[.]cloud
 
-# IPs (1)
+# Role not stated: IPs (1)
 108[.]61[.]163[.]187
 
 # File hashes (1)

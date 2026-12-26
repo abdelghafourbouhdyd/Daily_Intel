@@ -1,11 +1,41 @@
 # Campaign: ClearFake WebDAV infection chain delivers Amatera stealer, ZigCryptoStealer, and NetSupport Manager
 # Source: Cisco Talos
 # Published: 2026-09-08
+# Malware / actor: ClearFake, Amatera, ZigCryptoStealer, NetSupport Manager
 
 # Reference
 https://blog.talosintelligence.com/clearfake-webdav-infection-chain/
 
-# Domains (45)
+# C2: Domains (8)
+fd[.]gstats-api-contact[.]cc
+kffd3[.]vexlatech[.]cc
+kffd3[.]vogueatelier[.]cc
+lb[.]propertyfind[.]cc
+paternal-angrily[.]com
+pkg[.]vogueatelier[.]cc
+static[.]quorashift[.]cc
+update[.]dubbedmuch[.]cc
+
+# C2: IPs (3)
+145[.]249[.]109[.]147
+212[.]118[.]56[.]166
+45[.]150[.]34[.]2
+
+# C2: URLs (1)
+hxxps://telegra[.]ph/Functions-04-03
+
+# Payload delivery: Domains (4)
+kr[.]cedar2glanz[.]ru
+leaguejazire[.]com
+phys[.]stunned-amniotic[.]com
+riyazinikokar[.]xyz
+
+# Payload delivery: URLs (3)
+hxxps://kr[.]cedar2glanz[.]ru/jewel.js
+hxxps://phys[.]stunned-amniotic[.]com/hub.log
+hxxps://www[.]mediafire[.]com/file_premium/uoixtb8zxevpi6e/vk_swiftshader_icd.dat/file
+
+# Role not stated: Domains (33)
 br[.]hugo-lapp[.]co
 dau[.]hugo-mapp[.]co
 dmt[.]unguidedfreewill[.]co
@@ -16,33 +46,21 @@ fd-api-iris[.]velqo7[.]co
 fd-api-irs[.]velqo7[.]co
 fd-api-rop[.]velqo7[.]co
 fd-api-zog[.]velqo7[.]co
-fd[.]gstats-api-contact[.]cc
 fd[.]gstats-api-contd[.]cc
 fgp[.]unguidedfreewill[.]co
 fr[.]hugo-mapp[.]co
 jup[.]unguidedfreewill[.]co
-kffd3[.]vexlatech[.]cc
-kffd3[.]vogueatelier[.]cc
-kr[.]cedar2glanz[.]ru
-lb[.]propertyfind[.]cc
-leaguejazire[.]com
 metrics[.]demobunfiber[.]top
 mgo[.]gstats-api-contact[.]cc
 paf[.]hugo-mapp[.]co
-paternal-angrily[.]com
 pf[.]hugo-mapp[.]co
-phys[.]stunned-amniotic[.]com
-pkg[.]vogueatelier[.]cc
 pt[.]hugo-lapp[.]co
-riyazinikokar[.]xyz
 sdx[.]unguidedfreewill[.]co
 smart[.]hugo-mapp[.]co
 sp13[.]gstats-api-coni[.]co
 sp13[.]gstats-api-cont[.]co
 sp1[.]gstats-api-coni[.]co
-static[.]quorashift[.]cc
 tnt[.]unguidedfreewill[.]co
-update[.]dubbedmuch[.]cc
 wdm[.]unguidedfreewill[.]co
 wdm[.]velqo7[.]co
 wdx[.]unguidedfreewill[.]co
@@ -52,19 +70,12 @@ xn--b1ahgbfifq[.]gstats-api-cont[.]co
 xn--b1aluem3j[.]gstats-api-contd[.]cc
 xn--i-ctbr1afp[.]gstats-api-contd[.]cc
 
-# IPs (4)
-145[.]249[.]109[.]147
+# Role not stated: IPs (1)
 150[.]241[.]94[.]112
-212[.]118[.]56[.]166
-45[.]150[.]34[.]2
 
-# URLs (6)
+# Role not stated: URLs (2)
 hxxps://geo[.]estimator-undermostshelving[.]in[.]net/dc06681a3f4e
 hxxps://geo[.]estimator-undermostshelving[.]in[.]net/jquery.min.js
-hxxps://kr[.]cedar2glanz[.]ru/jewel.js
-hxxps://phys[.]stunned-amniotic[.]com/hub.log
-hxxps://telegra[.]ph/Functions-04-03
-hxxps://www[.]mediafire[.]com/file_premium/uoixtb8zxevpi6e/vk_swiftshader_icd.dat/file
 
 # File hashes (26)
 0c9bb4ced6c55776b0b2b903b4f65f2653d5868214601a4dcceea27789701dd5

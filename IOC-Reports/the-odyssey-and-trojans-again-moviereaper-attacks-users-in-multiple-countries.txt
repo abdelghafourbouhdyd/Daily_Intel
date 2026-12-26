@@ -1,19 +1,20 @@
 # Campaign: The Odyssey and Trojans again: MovieReaper attacks users in multiple countries through compromised torrents
 # Source: Kaspersky Securelist
 # Published: 2026-09-17
+# Malware / actor: MovieReaper
 
 # Reference
 https://securelist.com/moviereaper-malware-torrent-odyssey-solana/121344/
 
-# Domains (1)
+# C2: Domains (1)
 deadhub[.]org
 
-# IPs (3)
+# C2: IPs (3)
 193[.]23[.]118[.]155
 208[.]64[.]33[.]90
 208[.]94[.]246[.]53
 
-# URLs (2)
+# C2: URLs (2)
 hxxp://193[.]23[.]118[.]155
 hxxps://deadhub[.]org
 

@@ -5,7 +5,7 @@
 # Reference
 https://www.group-ib.com/blog/cyberdakait-seven-android-trojans-indian-banking/
 
-# Domains (79)
+# Role not stated: Domains (79)
 81service[.]icu
 81service[.]in
 accessor[.]fud2026[.]com
@@ -86,14 +86,14 @@ www[.]secureici[.]online
 www[.]servicecpp[.]com
 www[.]serviceic[.]com
 
-# IPs (5)
+# Role not stated: IPs (5)
 144[.]31[.]244[.]184
 46[.]151[.]182[.]28
 64[.]89[.]163[.]3
 64[.]89[.]163[.]4
 78[.]159[.]156[.]74
 
-# URLs (2)
+# Role not stated: URLs (2)
 hxxp://64[.]89[.]163[.]3/idfc/1/api/
 hxxp://64[.]89[.]163[.]3/pnb/1/api/
 

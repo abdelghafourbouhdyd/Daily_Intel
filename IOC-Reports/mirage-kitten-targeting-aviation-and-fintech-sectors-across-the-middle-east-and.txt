@@ -1,38 +1,26 @@
 # Campaign: Mirage Kitten targeting aviation and FinTech sectors across the Middle East and Africa with a new malware set
 # Source: Kaspersky Securelist
 # Published: 2026-09-01
+# Malware / actor: Mirage Kitten, NodeRabbit, PollCat
 
 # Reference
 https://securelist.com/mirage-kitten-new-backdoors-noderabbit-pollcat/121244/
 
-# Domains (38)
-aceofspadesmanagement[.]com
+# C2: Domains (25)
 crossdwm[.]azurewebsites[.]net
-digimediaskill[.]com
 dnshnsdev[.]azurewebsites[.]net
 gamebarapp[.]azurewebsites[.]net
 gamebarappinformation[.]azurewebsites[.]net
-glmediaagency[.]com
 greenyjsgfd[.]azurewebsites[.]net
 healthcomfsdpower[.]com
-healthful-hub[.]com
-healthfullyrecipes[.]com
-healthvitalitycare[.]com
-healthyweightplan[.]com
 hecowime-aqdphyd4bbdef6es[.]westeurope-01[.]azurewebsites[.]net
 helptellerbls[.]azurewebsites[.]net
 hpjumpsrv[.]azurewebsites[.]net
 kyrasey-f8hfexa5cqamh7fk[.]westeurope-01[.]azurewebsites[.]net
-lifespotify[.]com
-mens-health-online[.]com
 msmanagementgrp[.]com
 msmanagementgrpmedia[.]com
 naturalapplication[.]azurewebsites[.]net
-neumedicahealthcare[.]com
-optimumhealthcredit[.]com
-oracle-challenge[.]s3[.]us-east-1[.]amazonaws[.]com
 plugplay[.]azurewebsites[.]net
-refreshhealthandwellness[.]com
 retaildemo[.]azurewebsites[.]net
 rgbteller[.]azurewebsites[.]net
 sahi-finance[.]com
@@ -45,18 +33,41 @@ wdisystem[.]azurewebsites[.]net
 wslmenus[.]azurewebsites[.]net
 wslwebui[.]azurewebsites[.]net
 
-# URLs (11)
+# C2: URLs (9)
 hxxps://GamebarApp[.]azurewebsites[.]net
 hxxps://GamebarAppinformation[.]azurewebsites[.]net
 hxxps://Rgbteller[.]azurewebsites[.]net
 hxxps://Wslwebui[.]azurewebsites[.]net
 hxxps://healthcomfsdpower[.]com
 hxxps://kyrasey-f8hfexa5cqamh7fk[.]westeurope-01[.]azurewebsites[.]net
-hxxps://lifespotify[.]com/api/users/b879746e-fed9-4211-a6da-4d8223681267/otp/validate
-hxxps://oracle-challenge[.]s3[.]us-east-1[.]amazonaws[.]com/Front-Technical-Challenge.zip
 hxxps://plugplay[.]azurewebsites[.]net
 hxxps://sahi-finance[.]com
 hxxps://visitfinancedentists[.]com
+
+# Payload delivery: Domains (1)
+oracle-challenge[.]s3[.]us-east-1[.]amazonaws[.]com
+
+# Payload delivery: URLs (1)
+hxxps://oracle-challenge[.]s3[.]us-east-1[.]amazonaws[.]com/Front-Technical-Challenge.zip
+
+# Exfiltration: Domains (1)
+lifespotify[.]com
+
+# Exfiltration: URLs (1)
+hxxps://lifespotify[.]com/api/users/b879746e-fed9-4211-a6da-4d8223681267/otp/validate
+
+# Role not stated: Domains (11)
+aceofspadesmanagement[.]com
+digimediaskill[.]com
+glmediaagency[.]com
+healthful-hub[.]com
+healthfullyrecipes[.]com
+healthvitalitycare[.]com
+healthyweightplan[.]com
+mens-health-online[.]com
+neumedicahealthcare[.]com
+optimumhealthcredit[.]com
+refreshhealthandwellness[.]com
 
 # File hashes (12)
 0962f56d7ec69f4f2a0162dcbe22116b

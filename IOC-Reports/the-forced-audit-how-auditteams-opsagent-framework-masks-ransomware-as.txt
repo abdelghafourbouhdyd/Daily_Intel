@@ -1,15 +1,16 @@
 # Campaign: The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting
 # Source: Kaspersky Securelist
 # Published: 2026-11-18
+# Malware / actor: AuditTeam, OpsAgent
 
 # Reference
 https://securelist.com/auditteam-opsagent-forced-audit/122031/
 
-# Domains (2)
+# Role not stated: Domains (2)
 d19v1tntmz2i98[.]cloudfront[.]net
 d35htktbyt7nxc[.]cloudfront[.]net
 
-# IPs (1)
+# Role not stated: IPs (1)
 157[.]20[.]104[.]111
 
 # File hashes (7)

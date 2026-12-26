@@ -1,14 +1,15 @@
 # Campaign: ARTEX führt zu einer dauerhaften ZQAgent-Backdoor
 # Source: NVISO Labs
 # Published: 2026-11-23
+# Malware / actor: ZQAgent
 
 # Reference
 https://blog.nviso.eu/2026/11/23/https-blog-nviso-eu-2026-11-20-artex-fog0003-zqagent-backdoor-de/
 
-# Domains (1)
+# C2: Domains (1)
 bloonspace[.]com
 
-# IPs (1)
+# C2: IPs (1)
 37[.]122[.]150[.]15
 
 # File hashes (9)

@@ -6,7 +6,7 @@
 # Reference
 https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers
 
-# IPs (6)
+# Role not stated: IPs (6)
 103[.]249[.]201[.]108
 185[.]165[.]171[.]21
 24[.]144[.]109[.]68

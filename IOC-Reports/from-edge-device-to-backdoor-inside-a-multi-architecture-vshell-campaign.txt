@@ -2,15 +2,18 @@
 # Source: FortiGuard Labs
 # Published: 2026-12-17
 # CVEs mentioned: CVE-2025-9387, CVE-2023-30135, CVE-2018-14558, CVE-2020-10987, CVE-2021-45401, CVE-2024-28545, CVE-2024-30645, CVE-2025-44872, CVE-2026-24105
+# Malware / actor: VShell
 
 # Reference
 https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign
 
-# Domains (2)
+# C2: Domains (1)
 ingest[.]zki[.]lol
+
+# Payload delivery: Domains (1)
 snowgirl[.]zki[.]lol
 
-# IPs (1)
+# Payload delivery: IPs (1)
 5[.]161[.]217[.]124
 
 # File hashes (5)

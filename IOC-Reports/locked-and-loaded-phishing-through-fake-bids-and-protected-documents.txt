@@ -5,19 +5,23 @@
 # Reference
 https://cofense.com/blog/locked-and-loaded-phishing-through-fake-bids-and-protected-documents
 
-# Domains (3)
+# Phishing: Domains (2)
 mm-lasertechnik[.]lastingonlineexperiences[.]de
-nbpn[.]lastingonlineexperiences[.]de
 slotpastimaxwin50jt[.]online
 
-# IPs (1)
-67[.]205[.]150[.]245
-
-# URLs (4)
+# Phishing: URLs (3)
 hxxps://mm-lasertechnik[.]lastingonlineexperiences[.]de/1Dmw9/?email=
 hxxps://mm-lasertechnik[.]lastingonlineexperiences[.]de/1Dmw9/?key=NKsIDYXvtY
-hxxps://nbpn[.]lastingonlineexperiences[.]de/nasa.php
 hxxps://slotpastimaxwin50jt[.]online/autoproject@autoproject.com/index.php
+
+# Exfiltration: Domains (1)
+nbpn[.]lastingonlineexperiences[.]de
+
+# Exfiltration: URLs (1)
+hxxps://nbpn[.]lastingonlineexperiences[.]de/nasa.php
+
+# Role not stated: IPs (1)
+67[.]205[.]150[.]245
 
 # File hashes (1)
 9ca705d6466d4d71c3fb0cae5097933afe1de1bc139d53bb63565a52dc9ebccb

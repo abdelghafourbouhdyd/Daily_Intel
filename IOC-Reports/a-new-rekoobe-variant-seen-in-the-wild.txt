@@ -1,6 +1,7 @@
 # Campaign: A new Rekoobe variant seen in the wild
 # Source: Kaspersky Securelist
 # Published: 2026-12-18
+# Malware / actor: Rekoobe
 
 # Reference
 https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/

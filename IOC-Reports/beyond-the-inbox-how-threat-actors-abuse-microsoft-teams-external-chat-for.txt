@@ -5,7 +5,19 @@
 # Reference
 https://arcticwolf.com/resources/blog/threat-actors-abuse-microsoft-teams-external-chat-for-initial-access/
 
-# Domains (40)
+# Phishing: Domains (10)
+ggc[.]com[.]ph
+helpdesk-call[.]com
+helpdesk-s1x[.]com
+helpdesk-support-office-3[.]com
+helpdesk-support-office-4[.]com
+helpdesk-support-us-ny[.]com
+helpdesk-support-us3[.]com
+itdeskassist[.]com
+kilan[.]com[.]pl
+scapini[.]com[.]br
+
+# Role not stated: Domains (30)
 assis-programupdate[.]top
 data-sys-seq[.]top
 expertassist[.]top
@@ -18,24 +30,14 @@ get-upd-sys[.]top
 getitconnect[.]top
 getsysmonitor[.]top
 getsystembridge[.]top
-ggc[.]com[.]ph
 help-desk-get[.]top
-helpdesk-call[.]com
-helpdesk-s1x[.]com
-helpdesk-support-office-3[.]com
-helpdesk-support-office-4[.]com
-helpdesk-support-us-ny[.]com
-helpdesk-support-us3[.]com
 helpdesk-sys[.]top
 infoupdate-it[.]top
 it-assistant[.]top
 it-seccontrol[.]top
-itdeskassist[.]com
-kilan[.]com[.]pl
 ms-system-check[.]top
 programupdate-assis[.]top
 scan-updseq[.]top
-scapini[.]com[.]br
 sec-check-it[.]top
 soft-network[.]top
 soft-program[.]top

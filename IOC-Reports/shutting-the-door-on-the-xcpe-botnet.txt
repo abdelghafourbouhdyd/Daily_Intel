@@ -1,11 +1,12 @@
 # Campaign: Shutting the Door on the XCPE Botnet
 # Source: Google Threat Intelligence (Mandiant)
 # Published: 2026-11-02
+# Malware / actor: XCPE
 
 # Reference
 https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/
 
-# Domains (142)
+# Role not stated: Domains (142)
 absolut[.]fit
 alpivara[.]com
 alptk[.]com
@@ -149,13 +150,13 @@ zoraipinex[.]com
 zorapslwsnic[.]com
 zrawsomble[.]com
 
-# IPs (4)
+# Role not stated: IPs (4)
 219[.]134[.]163[.]210
 219[.]134[.]163[.]211
 23[.]94[.]49[.]57
 38[.]145[.]197[.]135
 
-# URLs (1)
+# Role not stated: URLs (1)
 hxxp://ott[.]szbboys[.]com:8000/cpe/file/upload
 
 # File hashes (81)

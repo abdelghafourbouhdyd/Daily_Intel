@@ -5,10 +5,10 @@
 # Reference
 https://cofense.com/blog/rsvp-to-disaster-how-one-click-installs-a-rat
 
-# Domains (1)
+# Phishing: Domains (1)
 theinvitationestateco[.]vu
 
-# URLs (2)
+# Phishing: URLs (2)
 hxxps://theinvitationestateco[.]vu/EdesktopInvite/
 hxxps://theinvitationestateco[.]vu/EdesktopInvite/RsvpNow/invitedetails.php
 

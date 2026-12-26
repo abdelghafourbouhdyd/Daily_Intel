@@ -1,6 +1,7 @@
 # Campaign: Inside IRAHook: Unpacking an Electron-Wrapped Java RAT
 # Source: G DATA
 # Published: 2026-12-02
+# Malware / actor: IRAHook
 
 # Reference
 https://blog.gdatasoftware.com/2026/12/38519-irahook-electron-java-rat

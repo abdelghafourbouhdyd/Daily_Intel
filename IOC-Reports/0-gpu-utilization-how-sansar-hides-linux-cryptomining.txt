@@ -1,6 +1,7 @@
 # Campaign: 0% GPU utilization: How SANSAR hides Linux cryptomining
 # Source: Elastic Security Labs
 # Published: 2026-11-12
+# Malware / actor: SANSAR, REF3364
 
 # Reference
 https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware

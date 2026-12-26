@@ -1,17 +1,24 @@
 # Campaign: Balonx Sistema: The Face Behind the PhaaS Affecting Mexican Banking
 # Source: Group-IB
 # Published: 2026-08-19
+# Malware / actor: Balonx Sistema
 
 # Reference
 https://www.group-ib.com/blog/balonx-sistema-mexico-phaas/
 
-# Domains (5)
-aclaraciones-digital[.]online
-balonx[.]online
+# C2: Domains (2)
 callbalonx[.]info
 panelbalonxfs[.]xyz
+
+# C2: IPs (1)
+196[.]251[.]84[.]11
+
+# Phishing: Domains (2)
+aclaraciones-digital[.]online
 soporte-aclaracion[.]xyz
 
-# IPs (2)
-196[.]251[.]84[.]11
+# Role not stated: Domains (1)
+balonx[.]online
+
+# Role not stated: IPs (1)
 85[.]31[.]235[.]109

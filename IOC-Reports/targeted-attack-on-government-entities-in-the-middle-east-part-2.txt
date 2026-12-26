@@ -1,18 +1,21 @@
 # Campaign: Targeted Attack on Government Entities in the Middle East | Part 2
 # Source: Zscaler ThreatLabz
 # Published: 2026-08-03
+# Malware / actor: BINDCLOAK, OctLurk, TELESHIM, MIXEDKEY
 
 # Reference
 https://www.zscaler.com/blogs/security-research/targeted-attack-government-entities-middle-east-part-2
 
-# Domains (5)
+# C2: Domains (4)
 about[.]blsouqs[.]com
 cert[.]hypersnet[.]com
 domaincert[.]hypersnet[.]com
-ftabnews[.]com
 ssl[.]blsouqs[.]com
 
-# IPs (1)
+# Role not stated: Domains (1)
+ftabnews[.]com
+
+# Role not stated: IPs (1)
 107[.]175[.]172[.]40
 
 # File hashes (4)

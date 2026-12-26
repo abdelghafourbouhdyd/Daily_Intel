@@ -1,19 +1,20 @@
 # Campaign: Formbook Targets European Manufacturing and Technology Businesses with Localized Order Lures
 # Source: ANY.RUN
 # Published: 2026-11-10
+# Malware / actor: Formbook
 
 # Reference
 https://any.run/cybersecurity-blog/formbook-malware-analysis-november-2026/
 
-# Domains (2)
+# C2: Domains (2)
 www[.]hlushkova[.]top
 www[.]stanbicfinanceug[.]com
 
-# IPs (2)
+# C2: IPs (2)
 2[.]58[.]67[.]83
 91[.]234[.]194[.]113
 
-# URLs (2)
+# C2: URLs (2)
 hxxp://www[.]hlushkova[.]top/ef5f/
 hxxp://www[.]stanbicfinanceug[.]com/9wgi/
 

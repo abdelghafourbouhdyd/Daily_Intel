@@ -2,11 +2,12 @@
 # Source: Sekoia TDR
 # Published: 2026-09-24
 # CVEs mentioned: CVE-2026-35273
+# Malware / actor: ShinyHunters
 
 # Reference
 https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters
 
-# Domains (2)
+# Role not stated: Domains (2)
 breachforums[.]hn
 breachforums[.]st
 

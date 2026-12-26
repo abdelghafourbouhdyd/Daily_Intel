@@ -2,18 +2,21 @@
 # Source: Cyble
 # Published: 2026-10-28
 # CVEs mentioned: CVE-2019-19006, CVE-2025-57819, CVE-2021-45461, CVE-2025-64328
+# Malware / actor: INJ3CTOR3, JOMANGY
 
 # Reference
 https://cyble.com/blog/hijacked-pbx-to-stolen-trunk-inj3ctor3s-campaign/
 
-# IPs (3)
+# Payload delivery: IPs (2)
 160[.]119[.]69[.]4
-160[.]119[.]76[.]250
 45[.]95[.]147[.]178
 
-# URLs (2)
+# Payload delivery: URLs (2)
 hxxp://160[.]119[.]69[.]4/hima_data/index.php
 hxxp://45[.]95[.]147[.]178/hima_data/index.php
+
+# Role not stated: IPs (1)
+160[.]119[.]76[.]250
 
 # File hashes (12)
 1c14a761620691a43b1a554a9eccd38d21c15d59463945250d4f57b10d20fce9

@@ -1,6 +1,7 @@
 # Campaign: Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
 # Source: Unit 42
 # Published: 2026-12-02
+# Malware / actor: Neural Override
 
 # Reference
 https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/

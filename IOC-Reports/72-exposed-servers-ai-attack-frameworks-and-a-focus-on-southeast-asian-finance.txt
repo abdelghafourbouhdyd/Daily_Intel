@@ -5,7 +5,7 @@
 # Reference
 https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/
 
-# IPs (18)
+# Role not stated: IPs (18)
 101[.]32[.]241[.]13
 111[.]90[.]158[.]78
 112[.]213[.]124[.]163

@@ -5,10 +5,10 @@
 # Reference
 https://www.silentpush.com/blog/operation-omegaline-fbi-seizes-virtualine/
 
-# Domains (3)
+# Role not stated: Domains (3)
 anonrdp[.]com
 ghostynetworks[.]com
 virtualine[.]org
 
-# IPs (1)
+# Role not stated: IPs (1)
 91[.]92[.]240[.]5

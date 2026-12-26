@@ -5,11 +5,11 @@
 # Reference
 https://securelist.com/tr/cyberstrikeai-attacks/121715/
 
-# Domains (2)
+# C2: Domains (2)
 fastcdn[.]bar
 media[.]fastcdn[.]bar
 
-# IPs (2)
+# C2: IPs (2)
 104[.]234[.]26[.]163
 185[.]186[.]245[.]144
 

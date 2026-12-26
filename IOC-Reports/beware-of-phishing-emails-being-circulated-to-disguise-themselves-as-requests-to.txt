@@ -1,15 +1,18 @@
 # Campaign: Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport
 # Source: AhnLab ASEC
 # Published: 2026-12-12
+# Malware / actor: Remcos RAT
 
 # Reference
 https://asec.ahnlab.com/en/97144/
 
-# IPs (2)
-204[.]44[.]93[.]81
+# C2: IPs (1)
 45[.]141[.]148[.]72
 
-# URLs (2)
+# Payload delivery: IPs (1)
+204[.]44[.]93[.]81
+
+# Payload delivery: URLs (2)
 hxxp://204[.]44[.]93[.]81/27/secured_stub.ps1?IMAGE.PNG
 hxxp://204[.]44[.]93[.]81/E?etbrains.com/clion/promo/?Msclkid=82308686b1a41bde3f4bec7d2e18ce07&utm_source=bing&utm_medium=cpc&utm_campaign=apac_en_in_clion_ai_search&utm_term=a
 

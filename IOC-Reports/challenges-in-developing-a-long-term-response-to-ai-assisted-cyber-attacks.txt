@@ -6,7 +6,7 @@
 # Reference
 https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html
 
-# IPs (3)
+# Role not stated: IPs (3)
 104[.]223[.]55[.]96
 176[.]65[.]144[.]71
 207[.]241[.]172[.]54

@@ -2,16 +2,17 @@
 # Source: Cyble
 # Published: 2026-12-03
 # CVEs mentioned: CVE-2025-31324, CVE-2025-42999, CVE-2025-61884, CVE-2026-35273, CVE-2026-42608, CVE-2026-21858
+# Malware / actor: ShinyHunters
 
 # Reference
 https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/
 
-# Domains (3)
+# Role not stated: Domains (3)
 bf[.]st
 breached[.]rs
 breachforums[.]ai
 
-# IPs (5)
+# Role not stated: IPs (5)
 176[.]120[.]22[.]24
 91[.]202[.]233[.]104
 91[.]202[.]4[.]68

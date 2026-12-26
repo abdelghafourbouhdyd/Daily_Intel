@@ -1,25 +1,34 @@
 # Campaign: 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal
 # Source: CloudSEK
 # Published: 2026-11-26
+# Malware / actor: Godfather Tech
 
 # Reference
 https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal
 
-# Domains (11)
+# C2: Domains (6)
 a2[.]xlopz[.]cn
 admins[.]xiongmaodaxia[.]top
-alidown3[.]com
 beta666888[.]cc
-esou[.]bond
 mc[.]333[.]autos
-s95[.]cn
 ts5025[.]cc
-www[.]yaxin000[.]com
 xfxf[.]liconsinc[.]top
+
+# C2: IPs (1)
+103[.]43[.]11[.]143
+
+# Phishing: Domains (1)
+esou[.]bond
+
+# Payload delivery: Domains (2)
+alidown3[.]com
 zj410wtg7[.]apkdown1[.]lol
 
-# IPs (3)
-103[.]43[.]11[.]143
+# Role not stated: Domains (2)
+s95[.]cn
+www[.]yaxin000[.]com
+
+# Role not stated: IPs (2)
 14[.]128[.]50[.]149
 14[.]128[.]50[.]253
 

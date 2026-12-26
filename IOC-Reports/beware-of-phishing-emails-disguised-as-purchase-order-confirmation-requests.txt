@@ -2,14 +2,15 @@
 # Source: AhnLab ASEC
 # Published: 2026-11-11
 # CVEs mentioned: CVE-2017-11882
+# Malware / actor: XLoader
 
 # Reference
 https://asec.ahnlab.com/en/96513/
 
-# Domains (1)
+# C2: Domains (1)
 www[.]dumbsplash[.]com
 
-# URLs (1)
+# C2: URLs (1)
 hxxp://www[.]dumbsplash[.]com/ilto/
 
 # File hashes (3)

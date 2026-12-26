@@ -5,7 +5,7 @@
 # Reference
 https://www.silentpush.com/blog/peer2profit-astroproxy/?utm_source=rss&utm_medium=rss&utm_campaign=peer2profit-astroproxy
 
-# IPs (3)
+# Role not stated: IPs (3)
 135[.]181[.]73[.]138
 162[.]19[.]83[.]163
 94[.]130[.]135[.]167

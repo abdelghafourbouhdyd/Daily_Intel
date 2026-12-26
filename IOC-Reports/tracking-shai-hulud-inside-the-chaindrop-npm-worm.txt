@@ -1,15 +1,16 @@
 # Campaign: Tracking Shai-Hulud: Inside the ChainDrop NPM Worm
 # Source: Zscaler ThreatLabz
 # Published: 2026-08-11
+# Malware / actor: ChainDrop, Mini Shai-Hulud, TeamPCP
 
 # Reference
 https://www.zscaler.com/blogs/security-research/tracking-shai-hulud-inside-chaindrop-npm-worm
 
-# Domains (2)
+# C2: Domains (2)
 awqhnjewqjkl[.]icu
 npm-cache[.]com
 
-# URLs (1)
+# C2: URLs (1)
 hxxps://npm-cache[.]com:443/router
 
 # File hashes (4)

@@ -1,14 +1,15 @@
 # Campaign: Uncovering a SectopRAT Variant Embedded in Legitimate Software
 # Source: FortiGuard Labs
 # Published: 2026-09-24
+# Malware / actor: SectopRAT, ArechClient2
 
 # Reference
 https://feeds.fortinet.com/~/969841961/0/fortinet/blog/threat-research~Uncovering-a-SectopRAT-Variant-Embedded-in-Legitimate-Software
 
-# IPs (1)
+# C2: IPs (1)
 98[.]142[.]252[.]140
 
-# URLs (1)
+# Role not stated: URLs (1)
 hxxp://98[.]142[.]252[.]140:9000/wmglb
 
 # File hashes (5)

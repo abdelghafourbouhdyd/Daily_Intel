@@ -1,34 +1,41 @@
 # Campaign: RemControl: AI Built the Overlays. Victims Lose their PINs
 # Source: Group-IB
 # Published: 2026-09-23
+# Malware / actor: RemControl
 
 # Reference
 https://www.group-ib.com/blog/remcontrol-android-banking-trojan/
 
-# Domains (8)
+# C2: Domains (2)
 bnbnhura[.]top
-cdn[.]dlmafi[.]top
 definatelynoone[.]com
+
+# C2: IPs (1)
+157[.]90[.]179[.]116
+
+# C2: URLs (4)
+hxxps://157[.]90[.]179[.]116
+hxxps://definatelynoone[.]com
+hxxps://telegram[.]me/+Psyt04xu-cRjMTg0
+hxxps://telegram[.]me/ftestera
+
+# Payload delivery: Domains (6)
+cdn[.]dlmafi[.]top
 ff-de[.]shutgpt[.]ir
 tvtap-hd[.]app
 tvtap-liveapp[.]com
 vpn[.]askarzadeh[.]com
 vpn[.]doneplay[.]site
 
-# IPs (2)
-157[.]90[.]179[.]116
+# Payload delivery: IPs (1)
 216[.]126[.]229[.]216
 
-# URLs (11)
+# Payload delivery: URLs (7)
 hxxp://216[.]126[.]229[.]216/
 hxxp://cdn[.]dlmafi[.]top/
 hxxp://ff-de[.]shutgpt[.]ir/
 hxxp://vpn[.]askarzadeh[.]com/
 hxxp://vpn[.]doneplay[.]site/
-hxxps://157[.]90[.]179[.]116
-hxxps://definatelynoone[.]com
-hxxps://telegram[.]me/+Psyt04xu-cRjMTg0
-hxxps://telegram[.]me/ftestera
 hxxps://tvtap-hd[.]app/
 hxxps://tvtap-liveapp[.]com/dl.php
 

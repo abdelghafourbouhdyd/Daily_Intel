@@ -1,16 +1,17 @@
 # Campaign: From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia
 # Source: Kaspersky Securelist
 # Published: 2026-12-03
+# Malware / actor: HelloNet, EAGERBEE, PhantomNet, ShadowRelay
 
 # Reference
 https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/
 
-# Domains (3)
+# C2: Domains (3)
 seat[.]glongtim[.]com
 top[.]argshipgis[.]com
 top[.]glongtim[.]com
 
-# IPs (6)
+# C2: IPs (6)
 107[.]148[.]37[.]48
 176[.]32[.]39[.]195
 38[.]180[.]38[.]218

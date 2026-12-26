@@ -6,13 +6,15 @@
 # Reference
 https://securelist.com/esxi-ransomware/121959/
 
-# Domains (1)
+# C2: Domains (1)
 api[.]cloudvflare[.]com
 
-# IPs (4)
+# C2: IPs (1)
+45[.]149[.]154[.]135
+
+# Role not stated: IPs (3)
 188[.]240[.]57[.]94
 31[.]41[.]33[.]212
-45[.]149[.]154[.]135
 91[.]92[.]242[.]121
 
 # File hashes (3)

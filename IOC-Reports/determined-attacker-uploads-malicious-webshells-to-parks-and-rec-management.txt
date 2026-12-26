@@ -5,14 +5,18 @@
 # Reference
 https://www.huntress.com/blog/parks-recreation-platform-webshell-attack
 
-# Domains (2)
-chat[.]ririmochii[.]workers[.]dev
+# C2: Domains (1)
 fk[.]bubuneeko[.]workers[.]dev
 
-# URLs (3)
-hxxps://chat[.]ririmochii[.]workers[.]dev/core.js
+# C2: URLs (2)
 hxxps://fk[.]bubuneeko[.]workers[.]dev/_cf/ice
 hxxps://fk[.]bubuneeko[.]workers[.]dev/_cf/rel
+
+# Payload delivery: Domains (1)
+chat[.]ririmochii[.]workers[.]dev
+
+# Payload delivery: URLs (1)
+hxxps://chat[.]ririmochii[.]workers[.]dev/core.js
 
 # File hashes (6)
 0d8f7bf30aa1ac95d59fed24c433dd2b3d57767f38c088721699c841c6e861d3

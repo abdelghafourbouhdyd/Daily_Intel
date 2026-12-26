@@ -1,22 +1,25 @@
 # Campaign: Carry-On Compromise: TA4922 Packs PackClient
 # Source: Proofpoint
 # Published: 2026-08-27
+# Malware / actor: PackClient, TA4922
 
 # Reference
 https://www.proofpoint.com/us/blog/threat-insight/carry-compromise-ta4922-packs-packclient
 
-# Domains (1)
-gov12366[.]com
-
-# IPs (6)
+# C2: IPs (5)
 154[.]36[.]188[.]201
-154[.]36[.]188[.]98
 192[.]229[.]87[.]219
 192[.]252[.]180[.]45
 206[.]238[.]196[.]96
 64[.]81[.]30[.]99
 
-# URLs (1)
+# Payload delivery: Domains (1)
+gov12366[.]com
+
+# Payload delivery: IPs (1)
+154[.]36[.]188[.]98
+
+# Payload delivery: URLs (1)
 hxxp://154[.]36[.]188[.]98:8080/Sz9110.bin
 
 # File hashes (10)

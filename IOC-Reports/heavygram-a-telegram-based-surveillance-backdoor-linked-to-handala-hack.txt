@@ -1,19 +1,16 @@
 # Campaign: HEAVYGRAM: A Telegram-based Surveillance Backdoor Linked to Handala Hack
 # Source: Group-IB
 # Published: 2026-09-17
+# Malware / actor: HEAVYGRAM, Handala Hack
 
 # Reference
 https://www.group-ib.com/blog/heavygram-handala-hack-telegram-c2/
 
-# Domains (6)
-handala-hack[.]to
-handala-redwanted[.]to
-justicehomeland[.]org
-karmabelow80[.]org
+# Payload delivery: Domains (2)
 micbucket[.]ams1[.]vultrobjects[.]com
 ppt1[.]sgp1[.]vultrobjects[.]com
 
-# URLs (9)
+# Payload delivery: URLs (9)
 hxxps://ams1[.]vultrobjects[.]com/micbucket/Temp/0412.mp4
 hxxps://micbucket[.]ams1[.]vultrobjects[.]com/Exclude/Telegram.exe
 hxxps://ppt1[.]sgp1[.]vultrobjects[.]com/RuntimeSSH_17.zip
@@ -23,6 +20,12 @@ hxxps://sgp1[.]vultrobjects[.]com/downloads/pictory/Pictory_premium_ver9.0.4.exe
 hxxps://sgp1[.]vultrobjects[.]com/jttrepijgdb/
 hxxps://sgp1[.]vultrobjects[.]com/jttrepijgdb/Artificial%20intelligence.pptx
 hxxps://sgp1[.]vultrobjects[.]com/jttrepijgdb/efg_d4.zip
+
+# Role not stated: Domains (4)
+handala-hack[.]to
+handala-redwanted[.]to
+justicehomeland[.]org
+karmabelow80[.]org
 
 # File hashes (107)
 0190940243f6535f51d43edafac943d493159e14

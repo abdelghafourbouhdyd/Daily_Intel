@@ -5,13 +5,17 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
 
-# Domains (4)
-c[.]doghodl[.]com
+# C2: Domains (2)
 pt[.]macbookboost[.]pro
 pt[.]macosboost[.]pro
+
+# Phishing: Domains (1)
 wln[.]ink
 
-# URLs (3)
+# Exfiltration: Domains (1)
+c[.]doghodl[.]com
+
+# Role not stated: URLs (3)
 hxxps://wln[.]ink/i
 hxxps://wln[.]ink/p
 hxxps://wln[.]ink/u?id=

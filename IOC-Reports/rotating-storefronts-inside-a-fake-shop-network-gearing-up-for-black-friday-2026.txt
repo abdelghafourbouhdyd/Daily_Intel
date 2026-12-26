@@ -5,8 +5,7 @@
 # Reference
 https://www.cloudsek.com/blog/black-friday-2026-fake-shopping-websites-scam-network
 
-# Domains (20)
-1ur[.]cc
+# Phishing: Domains (17)
 aldi[.]kindredmart[.]shop
 aldi[.]neldmart[.]shop
 aldi[.]noblehart[.]shop
@@ -14,23 +13,26 @@ asicssoutlet[.]pl
 coacsaleuk[.]com
 maisonsmargiela[.]at
 michaelskorsuk[.]com
-osj[.]cc
 pitbulldiscount[.]shop
 pitbullflex[.]shop
 pitbullforge[.]shop
 pitbullstreet[.]shop
 pitbullstyle[.]shop
 pitbullwave[.]shop
-pshpuls[.]com
 revolutionrace-bf[.]shop
 toppersaleclub[.]shop
 uggbuty[.]pl
 zhqparlids[.]shop
 
-# IPs (3)
+# Phishing: IPs (3)
 43[.]153[.]77[.]222
 43[.]173[.]73[.]135
 5[.]182[.]209[.]51
+
+# Role not stated: Domains (3)
+1ur[.]cc
+osj[.]cc
+pshpuls[.]com
 
 # File hashes (3)
 93b59898b5c5561f5a4458cc88efe269

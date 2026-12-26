@@ -5,7 +5,7 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/
 
-# Domains (10)
+# Phishing: Domains (10)
 em4493[.]moments-notice[.]com
 em[.]newbooker[.]com
 moments-notice[.]com
@@ -17,9 +17,9 @@ reallifeaccounting[.]com
 url7489[.]newbooker[.]com
 url[.]newbooker[.]com
 
-# IPs (1)
-162[.]120[.]17[.]69
-
-# URLs (2)
+# Phishing: URLs (2)
 hxxps://outagerestored[.]sbs/topics_pxyk/themelist0.html
 hxxps://reallifeaccounting[.]com/themelist0.html
+
+# Role not stated: IPs (1)
+162[.]120[.]17[.]69

@@ -6,26 +6,34 @@
 # Reference
 https://www.huntress.com/blog/screenconnect-power-bi
 
-# Domains (8)
-burnsworth[.]site
-check[.]vykyn[.]click
-dailylifeproject[.]site
-essaywritingservice[.]site
-hamham27[.]screenconnect[.]com
+# C2: Domains (2)
 instance-g01s1n-relay[.]screenconnect[.]com
 onthegotree[.]site
+
+# Phishing: Domains (4)
+burnsworth[.]site
+dailylifeproject[.]site
+essaywritingservice[.]site
 openpediatrics[.]site
 
-# URLs (9)
+# Phishing: URLs (5)
 hxxps://app[.]powerbi[.]com/view?r=eyJrIjoiNTk0NmViNDktYzM1Yy00MjEwLTkyZTctNGU5ZTJmYzMzYjEwIiwidCI6IjU1YTI4YmU2LTFiYzQtNDIzMS05MTA0LTdkMmFlYTVmMGZhNiJ9
 hxxps://burnsworth[.]site/S/main.html
 hxxps://dailylifeproject[.]site/S/
 hxxps://essaywritingservice[.]site/S/main.html
+hxxps://openpediatrics[.]site/S/main.html
+
+# Payload delivery: Domains (1)
+hamham27[.]screenconnect[.]com
+
+# Payload delivery: URLs (4)
 hxxps://hamham27[.]screenconnect[.]com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=ILEAYEASAN
 hxxps://hamham27[.]screenconnect[.]com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=PAPASUPE
 hxxps://hamham27[.]screenconnect[.]com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&t=PERFECTO
 hxxps://onthegotree[.]site/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
-hxxps://openpediatrics[.]site/S/main.html
+
+# Role not stated: Domains (1)
+check[.]vykyn[.]click
 
 # File hashes (2)
 5956f9afb3ba610c38b2cfda88dd15be98783963769a12020c93ce05e749b3c3

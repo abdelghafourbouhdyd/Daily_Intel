@@ -1,11 +1,18 @@
 # Campaign: Attackers Expose Ongoing AI Tool Use Targeting Organizations in Latin America
 # Source: Unit 42
 # Published: 2026-09-03
+# Malware / actor: CL-CRI-1131, CL-CRI-1163, SockTz
 
 # Reference
 https://unit42.paloaltonetworks.com/ai-tool-use-targeting-latam-orgs/
 
-# Domains (6)
+# Payload delivery: URLs (1)
+hxxp://167[.]148[.]195[.]53:8888/socktz_v9.exe
+
+# Exfiltration: IPs (1)
+62[.]171[.]185[.]97
+
+# Role not stated: Domains (6)
 m-doxa-apodo[.]duckdns[.]org
 m-doxa-geo[.]duckdns[.]org
 m-doxa-intel[.]duckdns[.]org
@@ -13,14 +20,10 @@ m-doxa-repuve[.]duckdns[.]org
 m-doxa-sre[.]duckdns[.]org
 m-doxa-vacunas[.]duckdns[.]org
 
-# IPs (4)
+# Role not stated: IPs (3)
 165[.]22[.]184[.]26
 167[.]148[.]195[.]53
 178[.]128[.]87[.]160
-62[.]171[.]185[.]97
-
-# URLs (1)
-hxxp://167[.]148[.]195[.]53:8888/socktz_v9.exe
 
 # File hashes (5)
 46ac289ce0c13666de616446f5d5a68da8bd150f4f065c3bec02f63776d3899c

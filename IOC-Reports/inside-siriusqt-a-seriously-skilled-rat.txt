@@ -1,11 +1,12 @@
 # Campaign: Inside SiriusQT: A Seriously Skilled RAT
 # Source: Group-IB
 # Published: 2026-10-22
+# Malware / actor: SiriusQT
 
 # Reference
 https://www.group-ib.com/blog/siriusqt-rat-hvnc-stealer/
 
-# Domains (25)
+# Role not stated: Domains (25)
 8xzlyusic3[.]localto[.]net
 afxwd[.]ddns[.]net
 afxxwd[.]ddns[.]net
@@ -32,7 +33,7 @@ vmobqlunsw[.]localto[.]net
 w122411-64886[.]portmap[.]host
 xweb[.]ddns[.]net
 
-# IPs (69)
+# Role not stated: IPs (69)
 103[.]27[.]157[.]18
 103[.]89[.]12[.]159
 104[.]239[.]66[.]128

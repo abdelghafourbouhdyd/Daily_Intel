@@ -1,20 +1,23 @@
 # Campaign: REVSTEALER ramps up: analysis of up-and-coming infostealer
 # Source: Elastic Security Labs
 # Published: 2026-09-02
+# Malware / actor: REVSTEALER
 
 # Reference
 https://www.elastic.co/security-labs/threat-command/revstealer-credential-harvesting-infostealer
 
-# Domains (9)
+# C2: Domains (7)
 config[.]hubdisplay[.]lol
-elitecheatsx[.]live
 health[.]journal-metric[.]lol
 metric[.]gardenpark[.]click
 monitor5[.]roast-core85[.]click
 polygon[.]iwmukj[.]xyz
 polygon[.]mnyhgxda[.]xyz
-resight-cheats[.]net
 static4[.]livelab[.]one
+
+# Phishing: Domains (2)
+elitecheatsx[.]live
+resight-cheats[.]net
 
 # File hashes (16)
 0cf1ec8b9551103de729c3b02d77221da9d81acc

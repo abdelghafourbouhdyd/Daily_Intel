@@ -1,6 +1,7 @@
 # Campaign: The Closed Quorum: Inside the first reported autonomous AI C2 implant
 # Source: Cisco Talos
 # Published: 2026-09-22
+# Malware / actor: CLOSEDQUORUM
 
 # Reference
 https://blog.talosintelligence.com/the-closed-quorum-inside-the-first-reported-autonomous-ai-c2-implant/

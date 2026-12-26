@@ -1,24 +1,31 @@
 # Campaign: Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT
 # Source: FortiGuard Labs
 # Published: 2026-12-10
+# Malware / actor: PureHVNC, Nvalt
 
 # Reference
 https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT
 
-# Domains (11)
+# C2: Domains (2)
 api[.]nvalt-manager[.]com
-drivewindows[.]com
+www[.]nvalt-manager[.]com
+
+# Phishing: Domains (2)
 mailgoogle[.]app
+www[.]mailgoogle[.]app
+
+# Payload delivery: Domains (2)
+drivewindows[.]com
+www[.]drivewindows[.]com
+
+# Role not stated: Domains (5)
 mailgoogle[.]net
 michaelstudiolab[.]com
 travelbuildmarketing[.]com
 viewinvoicepdf[.]com
-www[.]drivewindows[.]com
-www[.]mailgoogle[.]app
-www[.]nvalt-manager[.]com
 xmetaads-viewinvoicepdfcom[.]vercel[.]app
 
-# IPs (1)
+# Role not stated: IPs (1)
 103[.]183[.]115[.]177
 
 # File hashes (13)

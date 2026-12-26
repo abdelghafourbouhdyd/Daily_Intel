@@ -1,11 +1,12 @@
 # Campaign: ValleyRAT masquerading as adware
 # Source: Kaspersky Securelist
 # Published: 2026-08-31
+# Malware / actor: ValleyRAT
 
 # Reference
 https://securelist.com/valleyrat-backdoor-adware/121175/
 
-# IPs (2)
+# C2: IPs (2)
 103[.]45[.]66[.]18
 192[.]253[.]225[.]173
 

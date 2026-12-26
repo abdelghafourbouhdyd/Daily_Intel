@@ -5,7 +5,7 @@
 # Reference
 https://blogs.jpcert.or.jp/en/2026/12/ai_resource_hijacking.html
 
-# IPs (20)
+# Role not stated: IPs (20)
 103[.]213[.]248[.]201
 103[.]27[.]109[.]20
 104[.]143[.]218[.]54

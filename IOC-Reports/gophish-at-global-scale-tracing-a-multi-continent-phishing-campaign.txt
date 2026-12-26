@@ -5,29 +5,33 @@
 # Reference
 https://censys.com/blog/gophish-at-global-scale-tracing-a-multi-continent-phishing-campaign/
 
-# Domains (10)
-45-56-69-210[.]ip[.]linodeusercontent[.]com
-agroconcern[.]biz
-apsikkerhed[.]dk
-beehacker[.]es
-i[.]pelenq[.]by
-mail[.]vtb[.]news
-office365-soporte[.]es
-pelenq[.]by
-pt-monitoring[.]ru
-vtb[.]news
-
-# IPs (10)
+# C2: IPs (8)
 142[.]93[.]165[.]129
-177[.]253[.]94[.]237
 178[.]172[.]173[.]84
 193[.]23[.]137[.]40
 195[.]133[.]74[.]82
 2[.]28[.]107[.]84
 45[.]56[.]69[.]210
 64[.]23[.]182[.]12
-70[.]153[.]18[.]45
 92[.]4[.]65[.]88
+
+# Phishing: Domains (5)
+agroconcern[.]biz
+beehacker[.]es
+mail[.]vtb[.]news
+office365-soporte[.]es
+vtb[.]news
+
+# Role not stated: Domains (5)
+45-56-69-210[.]ip[.]linodeusercontent[.]com
+apsikkerhed[.]dk
+i[.]pelenq[.]by
+pelenq[.]by
+pt-monitoring[.]ru
+
+# Role not stated: IPs (2)
+177[.]253[.]94[.]237
+70[.]153[.]18[.]45
 
 # File hashes (3)
 31fa1963c1ce96b987713a353953c7d23dce3d9b3c06c1ae7bceb552471791c8

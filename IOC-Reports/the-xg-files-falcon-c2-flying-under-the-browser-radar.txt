@@ -1,18 +1,21 @@
 # Campaign: The XG Files: Falcon C2 Flying Under The (Browser) Radar
 # Source: Unit 42
 # Published: 2026-11-11
+# Malware / actor: Falcon, Antino
 
 # Reference
 https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/
 
-# Domains (5)
+# C2: Domains (3)
 fonts[.]chrorne[.]com
 fonts[.]tarotfree101[.]top
-microsoft-flash[.]com
 robot[.]avbliud[.]com
+
+# Payload delivery: Domains (2)
+microsoft-flash[.]com
 wps-cn[.]com
 
-# URLs (1)
+# Payload delivery: URLs (1)
 hxxps://microsoft-flash[.]com/download/Adobe_installer.exe
 
 # File hashes (21)

@@ -1,11 +1,12 @@
 # Campaign: The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
 # Source: Unit 42
 # Published: 2026-11-30
+# Malware / actor: CyberAv3ngers
 
 # Reference
 https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
 
-# IPs (23)
+# Role not stated: IPs (23)
 135[.]136[.]1[.]133
 141[.]11[.]164[.]153
 175[.]110[.]121[.]107

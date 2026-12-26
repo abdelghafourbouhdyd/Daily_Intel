@@ -6,20 +6,24 @@
 # Reference
 https://arcticwolf.com/resources/blog/php2shell-critical-php-vulnerabilities-enable-unauthenticated-remote-code-execution/
 
-# Domains (2)
-hackattackkaboom[.]botlesscucks[.]st
+# C2: Domains (1)
 thunder[.]godofthunder[.]st
 
-# IPs (4)
+# Payload delivery: Domains (1)
+hackattackkaboom[.]botlesscucks[.]st
+
+# Payload delivery: IPs (2)
 45[.]115[.]26[.]26
-45[.]198[.]224[.]169
-5[.]175[.]189[.]76
 92[.]118[.]112[.]100
 
-# URLs (3)
+# Payload delivery: URLs (3)
 hxxp://45[.]115[.]26[.]26:8000/cCmono
 hxxp://92[.]118[.]112[.]100/mountpoint
 hxxp://92[.]118[.]112[.]100/nfs-setup
+
+# Role not stated: IPs (2)
+45[.]198[.]224[.]169
+5[.]175[.]189[.]76
 
 # File hashes (2)
 0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486

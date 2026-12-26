@@ -1,11 +1,12 @@
 # Campaign: Patchwork Exposed: Revealing the Tradecraft and Operations
 # Source: Group-IB
 # Published: 2026-12-03
+# Malware / actor: Patchwork
 
 # Reference
 https://www.group-ib.com/blog/patchwork-exposed/
 
-# Domains (68)
+# Role not stated: Domains (68)
 arrayhouse[.]org
 asfpk[.]org
 asiannetmark[.]org
@@ -75,7 +76,7 @@ wtechnote[.]org
 zartmedia[.]org
 zonawood[.]org
 
-# IPs (18)
+# Role not stated: IPs (18)
 103[.]168[.]66[.]36
 103[.]215[.]74[.]70
 103[.]57[.]248[.]146
@@ -95,7 +96,7 @@ zonawood[.]org
 74[.]119[.]193[.]15
 82[.]29[.]132[.]122
 
-# URLs (18)
+# Role not stated: URLs (18)
 hxxps://cas-edu[.]org/download/fetch/list6/33915/view/82237588-a441-4bf9-8f54-17323cda9dbc
 hxxps://fysat[.]org/m4/29/51f8ff3c-ddd1-4dc5-babb-499ed9669329
 hxxps://graypark[.]org/sXwc0Gznwd3F/C3gwzSFOY0YX.php

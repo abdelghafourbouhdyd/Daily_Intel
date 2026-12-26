@@ -5,13 +5,13 @@
 # Reference
 https://asec.ahnlab.com/en/96827/
 
-# Domains (1)
-mail[.]c1a2[.]top
-
-# IPs (1)
+# C2: IPs (1)
 8[.]210[.]69[.]51
 
-# URLs (2)
+# Payload delivery: Domains (1)
+mail[.]c1a2[.]top
+
+# Payload delivery: URLs (2)
 hxxps://mail[.]c1a2[.]top/dl/7zr.exe
 hxxps://mail[.]c1a2[.]top/dl/dsv2_py39_agent.7z
 

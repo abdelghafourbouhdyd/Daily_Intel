@@ -1,11 +1,12 @@
 # Campaign: SkyW4lker Exposed: A Growing Microsoft 365 Phishing Threat to American Enterprises
 # Source: ANY.RUN
 # Published: 2026-10-27
+# Malware / actor: SkyW4lker
 
 # Reference
 https://any.run/cybersecurity-blog/skyw4lker-phishing-kit-analysis/
 
-# Domains (171)
+# Role not stated: Domains (171)
 0350pvas[.]acs-wcst[.]com
 0utlook0ffice365admin[.]twilightparadox[.]com
 1355bcra[.]ck29material[.]com
@@ -178,7 +179,7 @@ wsochares[.]authpayments[.]common[.]paid2026[.]bullochdirtwroks[.]com
 wwriwashingtonenergy[.]com
 zrs-wooding[.]com
 
-# IPs (3)
+# Role not stated: IPs (3)
 162[.]243[.]64[.]121
 172[.]86[.]85[.]51
 67[.]205[.]154[.]32

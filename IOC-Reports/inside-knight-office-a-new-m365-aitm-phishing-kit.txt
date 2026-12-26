@@ -1,11 +1,18 @@
 # Campaign: Inside Knight Office, a New M365 AiTM Phishing Kit
 # Source: Huntress
 # Published: 2026-09-02
+# Malware / actor: Knight Office
 
 # Reference
 https://www.huntress.com/blog/inside-knight-office-m365-aitm-attack
 
-# Domains (26)
+# C2: Domains (1)
+idoej[.]com
+
+# C2: IPs (1)
+104[.]37[.]188[.]94
+
+# Role not stated: Domains (25)
 advancedplacyncement[.]vu
 amstardmzsmc[.]vu
 arandasoftzfdware[.]vu
@@ -20,7 +27,6 @@ genamewwgdiamarketing[.]vu
 globaieflsoftinc[.]vu
 globalmixeucbdmodetechnologyinc[.]vu
 globalprojectspvtltd[.]vu
-idoej[.]com
 joinbusinessmanagementconsdjeulting[.]vu
 kentmanqhfufacturingcompany[.]vu
 kleepxrnlinecorporation[.]vu
@@ -33,6 +39,5 @@ summitcapitaltrapojininggroup[.]vu
 techcompositnkoes[.]vu
 techromixsolutionlonsinc[.]vu
 
-# IPs (2)
-104[.]37[.]188[.]94
+# Role not stated: IPs (1)
 154[.]127[.]53[.]78

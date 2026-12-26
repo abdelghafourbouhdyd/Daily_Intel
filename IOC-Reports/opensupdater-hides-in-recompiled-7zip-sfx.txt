@@ -1,15 +1,16 @@
 # Campaign: OpenSUpdater Hides in Recompiled 7zip SFX
 # Source: G DATA
 # Published: 2026-09-24
+# Malware / actor: OpenSUpdater
 
 # Reference
 https://blog.gdatasoftware.com/2026/09/38490-opensupdater-evades-with-recompiled-7zip-sfx
 
-# Domains (2)
+# Role not stated: Domains (2)
 codeonicinc[.]com
 setupsoftwarecenter[.]com
 
-# URLs (2)
+# Role not stated: URLs (2)
 hxxps://codeonicinc[.]com
 hxxps://setupsoftwarecenter[.]com
 

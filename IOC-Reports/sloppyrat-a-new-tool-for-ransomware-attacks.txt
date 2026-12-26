@@ -1,22 +1,25 @@
 # Campaign: SloppyRAT: A New Tool For Ransomware Attacks
 # Source: Zscaler ThreatLabz
 # Published: 2026-09-10
+# Malware / actor: SloppyRAT, CastleLoader, CastleRAT
 
 # Reference
 https://www.zscaler.com/blogs/security-research/sloppyrat-new-tool-ransomware-attacks
 
-# Domains (6)
+# C2: Domains (2)
 api[.]telephoneip[.]net
 api[.]truesmart[.]org
+
+# C2: IPs (1)
+62[.]106[.]66[.]148
+
+# Payload delivery: Domains (4)
 backup-ubt[.]s3[.]us-east-1[.]amazonaws[.]com
 finger[.]linked4x[.]com
 skipraid[.]com
 stro7121[.]blob[.]core[.]windows[.]net
 
-# IPs (1)
-62[.]106[.]66[.]148
-
-# URLs (4)
+# Payload delivery: URLs (4)
 hxxps://backup-ubt[.]s3[.]us-east-1[.]amazonaws[.]com/hostfxr.dll
 hxxps://skipraid[.]com/dsVGmQTrzX/default2
 hxxps://stro7121[.]blob[.]core[.]windows[.]net/dpp1/config.py

@@ -1,11 +1,12 @@
 # Campaign: MadApe: The Code That Opens the Door
 # Source: Group-IB
 # Published: 2026-11-25
+# Malware / actor: MadApe
 
 # Reference
 https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/
 
-# Domains (332)
+# Role not stated: Domains (332)
 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj[.]com
 a-map[.]co[.]za
 aandmgraphics[.]coserflwang[.]com
@@ -339,10 +340,10 @@ zakosta[.]info
 zbxyom[.]com
 zhifabiao[.]com
 
-# IPs (1)
+# Role not stated: IPs (1)
 5[.]230[.]194[.]87
 
-# URLs (184)
+# Role not stated: URLs (184)
 hxxp://neottdesign[.]com/4b47b643ac
 hxxp://nngresearch[.]net/c5c57a09b6
 hxxp://wbconnecticut[.]net/f3c77e9507

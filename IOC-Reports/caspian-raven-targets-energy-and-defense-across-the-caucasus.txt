@@ -1,20 +1,23 @@
 # Campaign: Caspian Raven Targets Energy and Defense Across the Caucasus
 # Source: Check Point Research
 # Published: 2026-12-09
+# Malware / actor: Caspian Raven
 
 # Reference
 https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/
 
-# Domains (1)
+# C2: Domains (1)
 regiontoday[.]com
 
-# IPs (6)
+# C2: IPs (2)
+46[.]30[.]188[.]124
+5[.]180[.]20[.]229
+
+# Role not stated: IPs (4)
 143[.]20[.]97[.]146
 185[.]120[.]78[.]88
 185[.]32[.]124[.]201
 45[.]11[.]181[.]125
-46[.]30[.]188[.]124
-5[.]180[.]20[.]229
 
 # File hashes (5)
 4cd50ab93b32ec271abf5d7248a31d8f

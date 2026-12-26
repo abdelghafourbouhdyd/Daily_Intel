@@ -1,11 +1,12 @@
 # Campaign: UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments
 # Source: Google Threat Intelligence (Mandiant)
 # Published: 2026-08-06
+# Malware / actor: UNC6671
 
 # Reference
 https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/
 
-# Domains (77)
+# Phishing: Domains (75)
 activatemypasskey[.]com
 activatepasskey[.]com
 activatepasskeyportal[.]com
@@ -70,7 +71,6 @@ passkeyset[.]com
 passkeystatus[.]com
 passkeysupport[.]com
 passkeyuser[.]com
-pipe[.]ma
 portalpasskey[.]com
 portalsetuphub[.]com
 registerpasskey[.]com
@@ -79,12 +79,15 @@ secureauthpasskey[.]com
 setpasskey[.]com
 setupsso[.]com
 setupssopasskey[.]com
-sqfepjvmrd[.]xyz
 ssopasskey[.]com
 startpasskey[.]com
 startpasskeysetup[.]com
 
-# IPs (11)
+# Role not stated: Domains (2)
+pipe[.]ma
+sqfepjvmrd[.]xyz
+
+# Role not stated: IPs (11)
 107[.]128[.]45[.]122
 185[.]178[.]208[.]153
 193[.]34[.]212[.]132

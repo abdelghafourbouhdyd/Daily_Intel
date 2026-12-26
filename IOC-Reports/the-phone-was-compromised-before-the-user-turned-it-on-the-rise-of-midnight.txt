@@ -1,31 +1,36 @@
 # Campaign: The phone was compromised before the user turned it on: the rise of Midnight Mimosa
 # Source: Bitdefender Labs
 # Published: 2026-10-08
+# Malware / actor: Midnight Mimosa
 
 # Reference
 https://www.bitdefender.com/en-us/blog/labs/midnight-mimosa-malware
 
-# Domains (12)
+# C2: Domains (6)
 0aa0cf0637d66c0d[.]com
 442fe7151fb1e9b5[.]com
-5[.]ahd187[.]com
 aa86a52a98162b7d[.]com
-cgb[.]jingongbuxiao[.]com
-fyapi[.]freeflightbird[.]com
-newsadapi[.]zhuifengzhe[.]top
 oeawmfedpcleaih9[.]apple[.]0aa0cf0637d66c0d[.]com
 oeawmfedpcleaih9[.]apple[.]442fe7151fb1e9b5[.]com
-oss[.]showtimetool[.]com
 v46wd6uramzkmeeo[.]in
-zhuifengzhe[.]top
 
-# IPs (3)
+# C2: IPs (3)
 120[.]78[.]215[.]151
 39[.]96[.]8[.]180
 85[.]17[.]70[.]38
 
-# URLs (1)
+# C2: URLs (1)
 hxxps://api[.]weatherlive[.]world/br_upgrade/upgradeV2/getConfigs
+
+# Payload delivery: Domains (1)
+oss[.]showtimetool[.]com
+
+# Role not stated: Domains (5)
+5[.]ahd187[.]com
+cgb[.]jingongbuxiao[.]com
+fyapi[.]freeflightbird[.]com
+newsadapi[.]zhuifengzhe[.]top
+zhuifengzhe[.]top
 
 # File hashes (127)
 0377ca97ac0ca35f9134052fede67a81

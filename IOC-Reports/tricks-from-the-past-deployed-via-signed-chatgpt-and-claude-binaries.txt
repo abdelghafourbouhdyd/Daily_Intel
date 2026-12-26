@@ -1,17 +1,20 @@
 # Campaign: Tricks from the Past deployed via signed ChatGPT and Claude binaries
 # Source: Check Point Research
 # Published: 2026-10-27
+# Malware / actor: Yoba
 
 # Reference
 https://research.checkpoint.com/2026/tricks-from-the-past-deployed-via-signed-chatgpt-and-claude-binaries/
 
-# Domains (4)
+# C2: Domains (1)
 calm-piano-floats-313[.]dedyn[.]io
+
+# Payload delivery: Domains (3)
 gpt-5-6[.]github[.]io
 gpt-6-astra[.]github[.]io
 opus-5-0[.]github[.]io
 
-# IPs (2)
+# Role not stated: IPs (2)
 51[.]89[.]228[.]250
 51[.]89[.]231[.]85
 

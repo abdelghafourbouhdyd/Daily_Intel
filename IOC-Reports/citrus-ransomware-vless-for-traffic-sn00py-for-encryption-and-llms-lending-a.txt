@@ -2,11 +2,12 @@
 # Source: Kaspersky Securelist
 # Published: 2026-11-11
 # CVEs mentioned: CVE-2026-54121, CVE-2020-1337
+# Malware / actor: Citrus, Toy Ghouls
 
 # Reference
 https://securelist.com/citrus-ransomware/121879/
 
-# IPs (2)
+# Role not stated: IPs (2)
 91[.]210[.]108[.]180
 91[.]210[.]109[.]118
 

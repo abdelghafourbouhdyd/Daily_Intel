@@ -6,7 +6,7 @@
 # Reference
 https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a
 
-# Domains (219)
+# Role not stated: Domains (219)
 1421[.]client[.]96html[.]com
 1421[.]cloud[.]96html[.]com
 1421[.]support[.]96html[.]com
@@ -227,7 +227,7 @@ xassxxdns[.]alitagotest[.]cf
 ximmd[.]sexytube0[.]com
 zerogravity1986[.]softether[.]net
 
-# IPs (515)
+# Role not stated: IPs (515)
 103[.]106[.]230[.]88
 103[.]107[.]198[.]117
 103[.]149[.]200[.]44
@@ -744,7 +744,7 @@ zerogravity1986[.]softether[.]net
 95[.]179[.]235[.]135
 98[.]159[.]37[.]4
 
-# URLs (2)
+# Role not stated: URLs (2)
 hxxps://natcloudservice[.]com/ews
 hxxps://upl[.]natcloudservice[.]com
 

@@ -1,74 +1,87 @@
 # Campaign: SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts
 # Source: Bitdefender Labs
 # Published: 2026-11-26
+# Malware / actor: SYS010
 
 # Reference
 https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts
 
-# Domains (30)
-4kwallpapers[.]top
+# C2: Domains (18)
 avela[.]top
-best-pc-softs[.]top
 bmap[.]top
-cdn[.]static-contents[.]com
-content[.]document-hub[.]top
 dnow[.]top
 esora[.]top
 geliang[.]top
-gover[.]top
 grosir[.]top
 keshen[.]top
 lelebag[.]com
 merio[.]top
 okara[.]top
-pcsofts[.]site
 pitanie[.]top
 porugo[.]com
 rarer[.]top
 schools-account[.]com
-scontent[.]storys[.]top
 shashen[.]top
-static[.]docs-helper[.]top
 svc[.]workplace-local[.]com
 sybase[.]top
-upfiles[.]top
 volosy[.]top
-wallpaper-engine[.]pro
-wallpapers[.]top
-wallpapersengine[.]com
 
-# URLs (31)
-hxxps://4kwallpapers[.]top
+# C2: URLs (18)
 hxxps://avela[.]top
-hxxps://best-pc-softs[.]top
 hxxps://bmap[.]top
-hxxps://cdn[.]httplivelywallpaper[.]app
-hxxps://cdn[.]static-contents[.]com
-hxxps://content[.]document-hub[.]top
 hxxps://dnow[.]top
 hxxps://esora[.]top
 hxxps://geliang[.]top
-hxxps://gover[.]top
 hxxps://grosir[.]top
 hxxps://keshen[.]top
 hxxps://lelebag[.]com
 hxxps://merio[.]top
 hxxps://okara[.]top
 hxxps://openmagic[.]net
-hxxps://pcsofts[.]site
 hxxps://pitanie[.]top
 hxxps://porugo[.]com
 hxxps://rarer[.]top
-hxxps://scontent[.]storys[.]top
 hxxps://shashen[.]top
-hxxps://static[.]docs-helper[.]top
 hxxps://svc[.]workplace-local[.]com
 hxxps://sybase[.]top
-hxxps://upfiles[.]top
 hxxps://volosy[.]top
-hxxps://wallpaper-engine[.]pro
+
+# Phishing: Domains (2)
+wallpapers[.]top
+wallpapersengine[.]com
+
+# Phishing: URLs (2)
 hxxps://wallpapers[.]top
 hxxps://wallpapersengine[.]com
+
+# Payload delivery: Domains (3)
+gover[.]top
+static[.]docs-helper[.]top
+upfiles[.]top
+
+# Payload delivery: URLs (3)
+hxxps://gover[.]top
+hxxps://static[.]docs-helper[.]top
+hxxps://upfiles[.]top
+
+# Role not stated: Domains (7)
+4kwallpapers[.]top
+best-pc-softs[.]top
+cdn[.]static-contents[.]com
+content[.]document-hub[.]top
+pcsofts[.]site
+scontent[.]storys[.]top
+wallpaper-engine[.]pro
+
+# Role not stated: URLs (8)
+hxxps://4kwallpapers[.]top
+hxxps://best-pc-softs[.]top
+hxxps://cdn[.]httplivelywallpaper[.]app
+hxxps://cdn[.]static-contents[.]com
+hxxps://content[.]document-hub[.]top
+hxxps://pcsofts[.]site
+hxxps://scontent[.]storys[.]top
+hxxps://wallpaper-engine[.]pro
 
 # File hashes (5)
 3d155fb874cbef9bf44cff125520a437e791e6faf33efb9f5937097a99f6d31e

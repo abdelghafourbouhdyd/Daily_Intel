@@ -1,11 +1,12 @@
 # Campaign: Dialing for Data: Inside the Com’s High-Profile Heists
 # Source: Unit 42
 # Published: 2026-11-20
+# Malware / actor: Bling Libra
 
 # Reference
 https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/
 
-# Domains (57)
+# Phishing: Domains (56)
 add-mfa[.]com
 apply-passkey[.]com
 auth-sso[.]com
@@ -50,7 +51,6 @@ new-passkey[.]com
 nowsso[.]com
 onboardpasskey[.]com
 oskeyregister[.]com
-oskeysetup[.]com
 oursso[.]com
 passkey-mfa[.]com
 passkeyconnect[.]com
@@ -64,13 +64,18 @@ ssokeyportal[.]com
 ssosettings[.]com
 startmypasskey[.]com
 
-# IPs (2)
-193[.]149[.]176[.]62
+# Payload delivery: Domains (1)
+oskeysetup[.]com
+
+# Payload delivery: IPs (1)
 31[.]42[.]184[.]213
 
-# URLs (2)
+# Payload delivery: URLs (2)
 hxxps://oskeysetup[.]com/files/folderextension.crx
 hxxps://oskeysetup[.]com/files/folderextension.zip
+
+# Role not stated: IPs (1)
+193[.]149[.]176[.]62
 
 # File hashes (2)
 930898e8b65e9cf4e2595ac4092042a707cca8922751e723ad8b86260655154a

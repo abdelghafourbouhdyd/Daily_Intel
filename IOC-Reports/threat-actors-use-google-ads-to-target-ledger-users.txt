@@ -5,7 +5,7 @@
 # Reference
 https://www.zscaler.com/blogs/security-research/threat-actors-use-google-ads-target-ledger-users
 
-# Domains (451)
+# Phishing: Domains (451)
 abcdme-36bk52gx[.]vercel[.]app
 adfeqb-tv4uqc3q[.]vercel[.]app
 adjucy-f4l58b4j[.]vercel[.]app

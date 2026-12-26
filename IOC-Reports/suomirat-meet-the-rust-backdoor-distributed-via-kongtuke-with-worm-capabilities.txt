@@ -2,11 +2,17 @@
 # Source: Elastic Security Labs
 # Published: 2026-12-18
 # CVEs mentioned: CVE-2023-36036
+# Malware / actor: SUOMIRAT, KongTuke
 
 # Reference
 https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke
 
-# Domains (459)
+# Payload delivery: URLs (3)
+hxxps://hire-household-squad-postcard[.]trycloudflare[.]com/MSTeamsSetup.exe
+hxxps://leadslaw[.]com/MSTeamsSetup.exe
+hxxps://microsoft-teams[.]icu/files/MSteamsV7.80.exe
+
+# Role not stated: Domains (459)
 aaa[.]load-edge-service[.]com
 albany-motels-visibility-bus[.]trycloudflare[.]com
 apibit4708[.]com
@@ -467,7 +473,7 @@ www[.]nomok-xore[.]com
 year[.]giver-tuyk[.]org
 yum[.]deyno-xom[.]com
 
-# IPs (67)
+# Role not stated: IPs (67)
 107[.]21[.]138[.]150
 128[.]140[.]55[.]152
 140[.]82[.]6[.]45
@@ -536,12 +542,9 @@ yum[.]deyno-xom[.]com
 95[.]169[.]180[.]113
 95[.]216[.]218[.]17
 
-# URLs (7)
+# Role not stated: URLs (4)
 hxxps://cdnbox7258[.]com/ue/c/Vp8d6FAo
-hxxps://hire-household-squad-postcard[.]trycloudflare[.]com/MSTeamsSetup.exe
-hxxps://leadslaw[.]com/MSTeamsSetup.exe
 hxxps://linktrust1611[.]com/ue/c/4AVJfod7
-hxxps://microsoft-teams[.]icu/files/MSteamsV7.80.exe
 hxxps://syncservice9638[.]com/ue/b/1NbFtKtI
 hxxps://syncservice9638[.]com/ue/x/1NbFtKtI
 

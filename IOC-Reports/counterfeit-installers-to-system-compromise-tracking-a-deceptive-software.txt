@@ -5,36 +5,40 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/
 
-# Domains (20)
-app-microsoft-edge[.]com[.]cn
-baidu-pan[.]com[.]cn
-calibre-ebook[.]com[.]cn
-cc8ttkv35b[.]com
-cn-drawio[.]com[.]cn
-gehie246[.]com
-gw-sogou[.]com[.]cn
+# C2: Domains (2)
 iualef[.]net
-kaspersky-lab[.]hl[.]cn
-mindmoster[.]com[.]cn
-n7b8t85zsg[.]com
-ocam-pc[.]com[.]cn
 oijfwe[.]net
-pc-razerzone[.]com[.]cn
-sejda[.]hl[.]cn
-steelseries-cn[.]com[.]cn
-translate-youdao[.]hl[.]cn
-www[.]gehie246[.]com
-yimxg25tiy[.]com
-zh-diskgenius[.]com[.]cn
 
-# IPs (5)
+# C2: IPs (5)
 103[.]156[.]25[.]35
 103[.]183[.]3[.]162
 202[.]95[.]14[.]237
 47[.]239[.]232[.]245
 47[.]243[.]218[.]255
 
-# URLs (2)
+# Phishing: Domains (13)
+app-microsoft-edge[.]com[.]cn
+baidu-pan[.]com[.]cn
+calibre-ebook[.]com[.]cn
+cn-drawio[.]com[.]cn
+gw-sogou[.]com[.]cn
+kaspersky-lab[.]hl[.]cn
+mindmoster[.]com[.]cn
+ocam-pc[.]com[.]cn
+pc-razerzone[.]com[.]cn
+sejda[.]hl[.]cn
+steelseries-cn[.]com[.]cn
+translate-youdao[.]hl[.]cn
+zh-diskgenius[.]com[.]cn
+
+# Payload delivery: Domains (5)
+cc8ttkv35b[.]com
+gehie246[.]com
+n7b8t85zsg[.]com
+www[.]gehie246[.]com
+yimxg25tiy[.]com
+
+# Payload delivery: URLs (2)
 hxxp://www[.]gehie246[.]com/712down
 hxxps://www[.]gehie246[.]com/712down
 

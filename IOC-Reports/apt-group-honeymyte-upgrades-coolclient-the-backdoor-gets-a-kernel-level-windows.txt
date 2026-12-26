@@ -1,11 +1,12 @@
 # Campaign: APT group HoneyMyte upgrades CoolClient: the backdoor gets a kernel-level Windows rootkit
 # Source: Kaspersky Securelist
 # Published: 2026-08-14
+# Malware / actor: HoneyMyte, CoolClient
 
 # Reference
 https://securelist.com/honeymyte-coolclient-driver-rootkit/121028/
 
-# Domains (10)
+# Role not stated: Domains (10)
 black-popular[.]com
 cloudtroe[.]giize[.]com
 employers[.]theworkpc[.]com

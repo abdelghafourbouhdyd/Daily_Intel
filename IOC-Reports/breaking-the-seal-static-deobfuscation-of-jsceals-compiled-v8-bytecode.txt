@@ -1,6 +1,7 @@
 # Campaign: Breaking the Seal: Static Deobfuscation of JSCeal’s Compiled V8 Bytecode
 # Source: Check Point Research
 # Published: 2026-08-31
+# Malware / actor: JSCeal
 
 # Reference
 https://research.checkpoint.com/2026/breaking-the-seal-static-deobfuscation-of-jsceals-compiled-v8-bytecode/

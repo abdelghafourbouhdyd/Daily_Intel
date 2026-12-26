@@ -5,7 +5,14 @@
 # Reference
 https://censys.com/blog/fake-mp4-file-carries-malicious-payload/
 
-# Domains (38)
+# C2: Domains (2)
+gojirotomiodid[.]com
+kolitersdones[.]com
+
+# C2: IPs (1)
+176[.]65[.]144[.]164
+
+# Payload delivery: Domains (35)
 1c[.]maxintora[.]com
 2oauth[.]com
 approvalrequest-api[.]com
@@ -14,11 +21,9 @@ brevantweuijdis[.]com
 brmconfig[.]com
 ceelorn[.]com
 fdn4apex[.]com
-gojirotomiodid[.]com
 google[.]2oauth[.]com
 hurmadll[.]com
 karlenagida[.]com
-kolitersdones[.]com
 leybers[.]com
 liviliy[.]com
 lozopro[.]com
@@ -27,7 +32,6 @@ lumirevion[.]world
 meeggs[.]com
 mimede[.]com
 miralunexerfty[.]com
-mmm-vps[.]online
 nexorivapgfk[.]com
 permanenttrajectories[.]world
 silvariona[.]world
@@ -45,9 +49,8 @@ web02message[.]com
 www[.]maxintora[.]com
 x2664[.]com
 
-# IPs (12)
+# Payload delivery: IPs (11)
 144[.]31[.]106[.]164
-176[.]65[.]144[.]164
 178[.]16[.]52[.]165
 2[.]26[.]252[.]75
 2[.]26[.]252[.]95
@@ -59,7 +62,7 @@ x2664[.]com
 91[.]92[.]240[.]175
 91[.]92[.]34[.]109
 
-# URLs (14)
+# Payload delivery: URLs (14)
 hxxp://89[.]34[.]90[.]111/tzast.mp4
 hxxp://approvalrequest-api[.]com/333.mp4
 hxxp://approvalrequest-api[.]com/55555555.mp4
@@ -74,6 +77,9 @@ hxxp://web02message[.]com/web02message.mp4
 hxxp://x2664[.]com/x2664.mp4
 hxxps://brmconfig[.]com/video.mp4
 hxxps://hurmadll[.]com/twenty.mp4
+
+# Role not stated: Domains (1)
+mmm-vps[.]online
 
 # File hashes (41)
 07887055939e238184514110da990226b02e804e2371cb309487f7159171a3e7

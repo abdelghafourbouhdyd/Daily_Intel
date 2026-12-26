@@ -5,14 +5,12 @@
 # Reference
 https://any.run/cybersecurity-blog/thanksgiving-black-friday-cyber-threats-2026/
 
-# Domains (15)
+# Phishing: Domains (13)
 addictionmiddletown[.]com
 awakeserver[.]com
 commercialbuygroup[.]com
 exploredomainpole[.]com
-forum[.]cryptopia[.]gdn
 naverio[.]boats
-nepaldentalhome1[.]screenconnect[.]com
 ni03hfph[.]com
 om[.]anthonnyfry[.]com
 pakagrico[.]com
@@ -22,11 +20,15 @@ trident-ww[.]com
 trustedaftermark[.]com
 xcxfi08q[.]com
 
-# IPs (1)
-135[.]148[.]5[.]91
+# Payload delivery: Domains (2)
+forum[.]cryptopia[.]gdn
+nepaldentalhome1[.]screenconnect[.]com
 
-# URLs (1)
+# Payload delivery: URLs (1)
 hxxps://forum[.]cryptopia[.]gdn/sys.exe
+
+# Role not stated: IPs (1)
+135[.]148[.]5[.]91
 
 # File hashes (9)
 08fee2a1e29a649f0f7c69aa701304c32e015b49ba39709b57ac21b5459e4f73

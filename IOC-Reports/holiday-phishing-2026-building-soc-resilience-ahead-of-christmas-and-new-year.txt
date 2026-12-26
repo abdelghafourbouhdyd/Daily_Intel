@@ -5,7 +5,10 @@
 # Reference
 https://any.run/cybersecurity-blog/holiday-phishing-2026/
 
-# Domains (12)
+# C2: IPs (1)
+2[.]26[.]172[.]181
+
+# Phishing: Domains (12)
 arcorglowhamper[.]com
 christmasdinnerparty[.]brainworks[.]digital
 dinnerivparty[.]brainworks[.]digital
@@ -18,9 +21,6 @@ solidladder[.]fearandthefarbank[.]surf
 uqwtrcf[.]com
 urospinxmas[.]com
 walmart-noelpack[.]com
-
-# IPs (1)
-2[.]26[.]172[.]181
 
 # File hashes (3)
 b0a888112eb34edbbe8e9e462ae4ab9d

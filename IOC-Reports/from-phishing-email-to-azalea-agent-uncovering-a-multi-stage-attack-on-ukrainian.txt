@@ -1,14 +1,15 @@
 # Campaign: From Phishing Email to Azalea Agent: Uncovering a Multi-Stage Attack on Ukrainian Government Bodies
 # Source: Seqrite Labs
 # Published: 2026-11-23
+# Malware / actor: Azalea RAT, HIODropper, StageLoader
 
 # Reference
 https://www.seqrite.com/blog/from-phishing-email-to-azalea-agent-uncovering-a-multi-stage-attack-on-ukrainian-government-bodies/
 
-# IPs (1)
+# Payload delivery: IPs (1)
 151[.]244[.]30[.]176
 
-# URLs (2)
+# Payload delivery: URLs (2)
 hxxp://151[.]244[.]30[.]176/194ff485-5d31-4a51-912e-b138e98ff750
 hxxp://151[.]244[.]30[.]176:80/505a3c0c-3cf2-4f5d-83b7-f6637ca3209f
 

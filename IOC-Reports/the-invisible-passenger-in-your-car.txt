@@ -1,11 +1,12 @@
 # Campaign: The invisible passenger in your car
 # Source: Kaspersky Securelist
 # Published: 2026-08-21
+# Malware / actor: JarService, TWCore
 
 # Reference
 https://securelist.com/android-head-unit-malware/121106/
 
-# Domains (15)
+# C2: Domains (10)
 a2[.]kshahnd[.]sbs
 a2[.]mdsjhd[.]sbs
 a2[.]nmnsny[.]sbs
@@ -13,35 +14,41 @@ admin[.]uipoxy[.]com
 kshahnd[.]sbs
 mdsjhd[.]sbs
 nmnsny[.]sbs
-ovcloudcontrol[.]cdn[.]cardoor[.]cn
 t2[.]kshahnd[.]sbs
 t2[.]mdsjhd[.]sbs
 t2[.]nmnsny[.]sbs
-ty4523[.]space
-ty54fgd435[.]my
-ue886578433[.]online
-xmsae[.]sbs
 
-# IPs (3)
+# C2: IPs (3)
 107[.]151[.]248[.]132
 128[.]14[.]210[.]58
 144[.]217[.]243[.]201
 
-# URLs (14)
-hxxp://144[.]217[.]243[.]201/vr34der34/dex3.68.png
-hxxp://144[.]217[.]243[.]201/vr34der34/sh65.io\
+# C2: URLs (9)
 hxxp://a2[.]kshahnd[.]sbs
 hxxp://a2[.]mdsjhd[.]sbs
 hxxp://a2[.]nmnsny[.]sbs
 hxxp://admin[.]uipoxy[.]com/proxy/u/login
-hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2024-11-07/fa831c3c23824b99871163387bcda7ad.apk
-hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2025-06-10/fe71af9ecf174de48d2b2ccc2c15fb04.apk
-hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2026-06-08/bd80bd3c3d0e4bf6b5b4a825650d01f5.apk
 hxxp://t2[.]kshahnd[.]sbs
 hxxp://t2[.]mdsjhd[.]sbs
 hxxp://t2[.]nmnsny[.]sbs
 hxxps://a2[.]nmnsny[.]sbs
 hxxps://t2[.]nmnsny[.]sbs
+
+# Payload delivery: Domains (1)
+ovcloudcontrol[.]cdn[.]cardoor[.]cn
+
+# Payload delivery: URLs (5)
+hxxp://144[.]217[.]243[.]201/vr34der34/dex3.68.png
+hxxp://144[.]217[.]243[.]201/vr34der34/sh65.io\
+hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2024-11-07/fa831c3c23824b99871163387bcda7ad.apk
+hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2025-06-10/fe71af9ecf174de48d2b2ccc2c15fb04.apk
+hxxp://ovcloudcontrol[.]cdn[.]cardoor[.]cn/upgrade/2026-06-08/bd80bd3c3d0e4bf6b5b4a825650d01f5.apk
+
+# Role not stated: Domains (4)
+ty4523[.]space
+ty54fgd435[.]my
+ue886578433[.]online
+xmsae[.]sbs
 
 # File hashes (22)
 0fbaa7092204f4b1494e0b840b014774

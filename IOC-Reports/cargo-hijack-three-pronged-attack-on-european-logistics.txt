@@ -1,44 +1,53 @@
 # Campaign: Cargo Hijack: Three-Pronged Attack on European Logistics
 # Source: Cyble
 # Published: 2026-12-23
+# Malware / actor: CorpMDM, GGOL
 
 # Reference
 https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/
 
-# Domains (25)
-app[.]gps-trucking[.]com
-cargo-linke-urope[.]com
-cargo-portal-europe[.]com
-cargolink-europe[.]com
+# C2: Domains (8)
 carriers-access[.]com
 ceva-access[.]com
-cevalogistics-transport[.]help
-claude-protect[.]help
 eurotransportportal[.]com
 form[.]ceva-access[.]com
+logistics-carriers[.]com
+registrations-logistic[.]com
+registrations-logistics[.]com
+web[.]ceva-access[.]com
+
+# C2: URLs (1)
+hxxp://69[.]55[.]61[.]82:3456/api/v1/
+
+# Phishing: Domains (8)
+cargo-portal-europe[.]com
 google[.]registrations-logistic[.]com
 google[.]registrations-logistics[.]com
-gps-express[.]help
-gps-route[.]com
-gps-trucking[.]com
-logistics-carriers[.]com
 outlook[.]registrations-logistics[.]com
 playgoogle[.]cargolink-europe[.]com
 playgoogle[.]ceva-app[.]help
 playgoogle[.]logisticstkwcargo[.]com
 playgoogle[.]tkw-logistics[.]com
-registrations-logistic[.]com
-registrations-logistics[.]com
-striebiggcatrans[.]com
-web[.]ceva-access[.]com
 
-# IPs (1)
+# Payload delivery: Domains (1)
+gps-trucking[.]com
+
+# Payload delivery: IPs (1)
 13[.]63[.]66[.]26
 
-# URLs (3)
-hxxp://69[.]55[.]61[.]82:3456/api/v1/
+# Payload delivery: URLs (2)
 hxxps://cargo-portal-europe[.]com/cargo-portal.apk
 hxxps://gps-trucking[.]com/downloads/GPS-Trucking.zip
+
+# Role not stated: Domains (8)
+app[.]gps-trucking[.]com
+cargo-linke-urope[.]com
+cargolink-europe[.]com
+cevalogistics-transport[.]help
+claude-protect[.]help
+gps-express[.]help
+gps-route[.]com
+striebiggcatrans[.]com
 
 # File hashes (7)
 1b9ca1627746a2530c25d02623c33e61892e9adb3639d1609a3b5dcea5da8a9f

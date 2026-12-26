@@ -2,20 +2,25 @@
 # Source: CloudSEK
 # Published: 2026-11-29
 # CVEs mentioned: CVE-2026-72898, CVE-2026-90436, CVE-2024-40711
+# Malware / actor: Rhysida
 
 # Reference
 https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks
 
-# Domains (1)
-licensering[.]com
-
-# IPs (7)
-194[.]213[.]18[.]54
-194[.]61[.]120[.]233
+# C2: IPs (3)
 45[.]83[.]182[.]68
-5[.]255[.]101[.]162
 62[.]106[.]66[.]187
 64[.]95[.]13[.]164
+
+# Payload delivery: Domains (1)
+licensering[.]com
+
+# Exfiltration: IPs (1)
+5[.]255[.]101[.]162
+
+# Role not stated: IPs (3)
+194[.]213[.]18[.]54
+194[.]61[.]120[.]233
 84[.]200[.]205[.]145
 
 # File hashes (2)

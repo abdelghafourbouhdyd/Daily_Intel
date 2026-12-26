@@ -5,11 +5,11 @@
 # Reference
 https://cofense.com/blog/fake-deals,-real-threats-black-friday-phishing-targets-microsoft-accounts
 
-# Domains (2)
+# Phishing: Domains (2)
 black-friday-angebote[.]s3[.]us-east-1[.]amazonaws[.]com
 black-friday-angebote[.]yann-docs-0112600[.]workers[.]dev
 
-# URLs (5)
+# Phishing: URLs (5)
 hxxps://black-friday-angebote[.]s3[.]us-east-1[.]amazonaws[.]com/2-pdf/Black-Friday-Angebote
 hxxps://black-friday-angebote[.]s3[.]us-east-1[.]amazonaws[.]com/2-pdf/Black-Friday-Angebote?https://black-friday-angebote.s3.us-east-1.amazonaws.com/2-pdf/Black-Friday-Angebote
 hxxps://black-friday-angebote[.]yann-docs-0112600[.]workers[.]dev

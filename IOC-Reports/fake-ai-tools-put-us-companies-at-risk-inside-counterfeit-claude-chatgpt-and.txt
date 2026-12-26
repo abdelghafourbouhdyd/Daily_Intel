@@ -1,11 +1,16 @@
 # Campaign: Fake AI Tools Put US Companies at Risk: Inside Counterfeit Claude, ChatGPT, and Copilot
 # Source: ANY.RUN
 # Published: 2026-10-14
+# Malware / actor: Aura Stealer, AsyncRAT
 
 # Reference
 https://any.run/cybersecurity-blog/fake-ai-tools-us-companies/
 
-# Domains (36)
+# C2: Domains (2)
+stat30ffooo[.]xyz
+sys-tools[.]cfd
+
+# Phishing: Domains (28)
 beta-manus[.]com
 budgetforge[.]ai
 cladesktop-apps[.]com
@@ -23,29 +28,33 @@ codex-console[.]com
 copilotcli[.]co[.]com
 gemini-beta-invitations[.]com
 gemini-beta-invites[.]com
-help[.]xenngypt[.]com
 install-copilot[.]com
-kafeprog7[.]com
-last-version[.]install-2026[.]com
 mbackend-mdye[.]onrender[.]com
 meta-claude[.]com
 monday-brief-claude[.]com
-nucleflowers[.]xyz
 openai-backup[.]one
 openclaw-setup[.]net
 openclow[.]co[.]com
-paripassuventures[.]com
 perplexity-beta-ads[.]com
-refract3[.]com
 setup-code[.]com
 setup-ollama[.]com
-stat30ffooo[.]xyz
-sys-tools[.]cfd
 use-code[.]com
 
-# URLs (2)
+# Phishing: URLs (1)
 hxxps://chatgpt[.]com/s/t_6a80bc61c434819190c3eae5932307e8
+
+# Payload delivery: Domains (5)
+help[.]xenngypt[.]com
+kafeprog7[.]com
+last-version[.]install-2026[.]com
+paripassuventures[.]com
+refract3[.]com
+
+# Payload delivery: URLs (1)
 hxxps://last-version[.]install-2026[.]com/app
+
+# Exfiltration: Domains (1)
+nucleflowers[.]xyz
 
 # File hashes (2)
 882b1aa5432509df9b1ac29b6f987a5dd70c8f46009237de956275a58536f470

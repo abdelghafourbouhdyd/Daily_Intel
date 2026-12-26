@@ -5,7 +5,7 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/
 
-# Domains (5)
+# Role not stated: Domains (5)
 beliefdesk[.]xyz
 companyharbor[.]xyz
 inkact[.]xyz

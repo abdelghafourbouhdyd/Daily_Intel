@@ -1,18 +1,19 @@
 # Campaign: Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2
 # Source: Kaspersky Securelist
 # Published: 2026-11-17
+# Malware / actor: GraphDoor
 
 # Reference
 https://securelist.com/operation-shadowcloud-graphdoor/122005/
 
-# Domains (5)
+# C2: Domains (5)
 buildersemp[.]sharepoint[.]com
 cskautogo[.]sharepoint[.]com
 ekmt[.]tw
 ms[.]twnic[.]top
 twnic[.]top
 
-# IPs (22)
+# C2: IPs (22)
 103[.]106[.]230[.]33
 103[.]137[.]63[.]39
 103[.]214[.]68[.]20

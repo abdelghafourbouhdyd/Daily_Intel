@@ -2,23 +2,30 @@
 # Source: Kaspersky Securelist
 # Published: 2026-11-05
 # CVEs mentioned: CVE-2025-53770, CVE-2025-53771, CVE-2025-6264
+# Malware / actor: Storm-2603
 
 # Reference
 https://securelist.com/storm-2603-fileless-toolshell-attack/121467/
 
-# Domains (2)
+# C2: Domains (1)
 auth[.]qgtxtebl[.]workers[.]dev
-vdfccjpnedujhrzscjtq[.]supabase[.]co
 
-# IPs (3)
+# C2: IPs (2)
 204[.]76[.]203[.]219
-45[.]91[.]94[.]204
 91[.]224[.]92[.]121
 
-# URLs (3)
+# C2: URLs (1)
 hxxps://auth[.]qgtxtebl[.]workers[.]dev/
+
+# Payload delivery: Domains (1)
+vdfccjpnedujhrzscjtq[.]supabase[.]co
+
+# Payload delivery: URLs (2)
 hxxps://files[.]catbox[.]moe/8f7vex.msi
 hxxps://vdfccjpnedujhrzscjtq[.]supabase[.]co/storage/v1/object/public/image/v4.msi
+
+# Role not stated: IPs (1)
+45[.]91[.]94[.]204
 
 # File hashes (9)
 054a32d6033b1744dca7f49b2e466ea2

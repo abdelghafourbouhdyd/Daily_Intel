@@ -2,36 +2,51 @@
 # Source: Sekoia TDR
 # Published: 2026-11-04
 # CVEs mentioned: CVE-2025-43529, CVE-2024-27834, CVE-2026-20700, CVE-2025-14174, CVE-2025-43510, CVE-2025-43520, CVE-2026-3910, CVE-2025-27038, CVE-2024-27808, CVE-2024-27833, CVE-2025-31277, CVE-2025-24201
+# Malware / actor: APT29
 
 # Reference
 https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits
 
-# Domains (10)
-ad[.]starx-net[.]com
-ads-it-assets[.]com
-adsprism-stat[.]com
+# Phishing: Domains (2)
 america250[.]holiday
+theowo[.]club
+
+# Phishing: IPs (2)
+188[.]190[.]17[.]232
+192[.]121[.]46[.]25
+
+# Payload delivery: Domains (6)
+ads-it-assets[.]com
 assets-int[.]com
 cdn[.]adv-static[.]com
 edge-ord[.]clouds-stacks[.]com
 static[.]flux-telemetry[.]com
-theowo[.]club
 wpvortex-mod[.]com
 
-# IPs (5)
+# Payload delivery: IPs (2)
 109[.]104[.]106[.]107
-188[.]190[.]17[.]232
-192[.]121[.]46[.]25
-195[.]58[.]140[.]105
 95[.]133[.]231[.]28
 
-# URLs (6)
+# Payload delivery: URLs (3)
 hxxps://a[.]plerdy[.]com/public/js/click/main.js
+hxxps://edge-ord[.]clouds-stacks[.]com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
+hxxps://static[.]flux-telemetry[.]com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
+
+# Exfiltration: Domains (1)
+ad[.]starx-net[.]com
+
+# Exfiltration: IPs (1)
+195[.]58[.]140[.]105
+
+# Exfiltration: URLs (2)
 hxxps://ad[.]starx-net[.]com/api/
 hxxps://ad[.]starx-net[.]com:8881/telemetry/v12
-hxxps://edge-ord[.]clouds-stacks[.]com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
+
+# Role not stated: Domains (1)
+adsprism-stat[.]com
+
+# Role not stated: URLs (1)
 hxxps://static[.]flux-telemetry[.]com/api/uGmlx2pmMHU1jq7wZU2QWgeC28vbXalf/v1
-hxxps://static[.]flux-telemetry[.]com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
 
 # File hashes (13)
 06c17b31d36838f3d29044784aa047d5c2d9174d3356c1211cf25f9df677445f

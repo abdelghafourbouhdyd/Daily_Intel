@@ -1,11 +1,12 @@
 # Campaign: Infostealer riding the AI Train
 # Source: Check Point Research
 # Published: 2026-10-23
+# Malware / actor: Aokigahara
 
 # Reference
 https://research.checkpoint.com/2026/infostealer-riding-the-ai-train/
 
-# Domains (7)
+# C2: Domains (7)
 dfwioeiofwr[.]info
 dobeqnesmot[.]cc
 gate[.]dfwioeiofwr[.]info
@@ -14,7 +15,7 @@ kkeyyou[.]cc
 neihite[.]cc
 somelitersofblood[.]pw
 
-# IPs (1)
+# C2: IPs (1)
 2[.]26[.]252[.]48
 
 # File hashes (153)

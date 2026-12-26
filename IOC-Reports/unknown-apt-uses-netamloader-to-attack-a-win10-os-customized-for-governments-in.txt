@@ -1,14 +1,15 @@
 # Campaign: Unknown APT uses NetamLoader to attack a Win10 OS customized for governments in Asia
 # Source: Kaspersky Securelist
 # Published: 2026-10-29
+# Malware / actor: NetamLoader
 
 # Reference
 https://securelist.com/netamloader/121676/
 
-# Domains (1)
+# C2: Domains (1)
 openaigpt4v[.]com
 
-# URLs (3)
+# C2: URLs (3)
 hxxps://openaigpt4v[.]com/model_v4/
 hxxps://openaigpt4v[.]com/model_v4/94aafd58-c00c-402a-aae6-858b4486a1a4
 hxxps://openaigpt4v[.]com/model_v4/94aafd58-c00c-402a-aae6-858b4486a1a4?b=lM4V3VwrWtXBy4oBGUkXOHfxyLUlrT2hIZGn4C37W1Z3%2FeW1WURJqzaNLQhGFHsWxA2lpJHZSpd8VDLMOQRD%2FfsDswnomIrBpoaNzug3dOtrh1J2KIqZRmKx1TtQsxq1RAGu1y45rSKaPHm9s2HF8A%3D%3D&c=41bd7f37-c3f6-4a9e-b2f3-5363e9a2c095

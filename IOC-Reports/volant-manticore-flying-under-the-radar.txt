@@ -1,41 +1,54 @@
 # Campaign: Volant Manticore: Flying Under the Radar
 # Source: Check Point Research
 # Published: 2026-11-24
+# Malware / actor: Volant Manticore
 
 # Reference
 https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/
 
-# Domains (23)
-aegeneair[.]com
-cabelenet[.]com
+# C2: Domains (6)
 cnpcyprus[.]net
-corenewsnetwork[.]com
-dpwords[.]com
-exchange[.]webmail-eac[.]com
-federation[.]aegeneair[.]com
-gapgroups[.]com
-gatewaynet[.]site
-liveupdatenews[.]net
-medochomie[.]com
 mesh[.]websitegate[.]net
 nl-backend[.]cabelenet[.]com
 nl-backend[.]cnpcyprus[.]net
 nl-backend[.]gatewaynet[.]site
-owa[.]webmail-eac[.]com
 portal-gateway[.]net
+
+# Phishing: Domains (4)
+exchange[.]webmail-eac[.]com
+federation[.]aegeneair[.]com
+owa[.]webmail-eac[.]com
+webmail[.]cabelenet[.]com
+
+# Payload delivery: Domains (1)
+remote[.]medochomie[.]com
+
+# Payload delivery: IPs (1)
+185[.]205[.]187[.]109
+
+# Payload delivery: URLs (2)
+hxxp://185[.]205[.]187[.]109:8000/X
+hxxps://remote[.]medochomie[.]com/api/ClientDownloads/WindowsInstaller/0f3db892-22d4-4479-a7ec-e54a375bd19c
+
+# Role not stated: Domains (12)
+aegeneair[.]com
+cabelenet[.]com
+corenewsnetwork[.]com
+dpwords[.]com
+gapgroups[.]com
+gatewaynet[.]site
+liveupdatenews[.]net
+medochomie[.]com
 primetel-tel[.]com
 primtel-tel[.]com
-remote[.]medochomie[.]com
 webmail-eac[.]com
-webmail[.]cabelenet[.]com
 websitegate[.]net
 
-# IPs (19)
+# Role not stated: IPs (18)
 159[.]198[.]36[.]115
 185[.]106[.]102[.]70
 185[.]205[.]187[.]107
 185[.]205[.]187[.]108
-185[.]205[.]187[.]109
 185[.]221[.]222[.]185
 185[.]253[.]118[.]221
 192[.]142[.]46[.]141
@@ -51,11 +64,9 @@ websitegate[.]net
 94[.]126[.]227[.]67
 95[.]182[.]88[.]89
 
-# URLs (5)
+# Role not stated: URLs (3)
 hxxp://185[.]106[.]102[.]70:8080/HK5PpjU6I9ug0zmNZqAFdIPa9wayXl2RZ
-hxxp://185[.]205[.]187[.]109:8000/X
 hxxps://files[.]catbox[.]moe/hnrhw9.zip
-hxxps://remote[.]medochomie[.]com/api/ClientDownloads/WindowsInstaller/0f3db892-22d4-4479-a7ec-e54a375bd19c
 hxxps://www[.]dropbox[.]com/scl/fi/yr21f2wlppfbxf4tvb59k/.zip?rlkey=p2dxe0c4eeahon6sogbpq54db&st=nt5t3k3n&dl=1
 
 # File hashes (69)

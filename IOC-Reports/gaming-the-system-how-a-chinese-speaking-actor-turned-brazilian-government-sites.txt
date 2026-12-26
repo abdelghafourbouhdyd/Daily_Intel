@@ -1,11 +1,15 @@
 # Campaign: Gaming the system: how a Chinese-speaking actor turned Brazilian government sites into an SEO weapon
 # Source: Check Point Research
 # Published: 2026-09-02
+# Malware / actor: Gambling Goblin, Earth Berberoka
 
 # Reference
 https://research.checkpoint.com/2026/gaming-the-system-how-a-chinese-speaking-actor-turned-brazilian-government-sites-into-an-seo-weapon/
 
-# Domains (25)
+# Phishing: Domains (1)
+playfootball[.]info
+
+# Role not stated: Domains (24)
 8yiu[.]kernel-lib[.]com
 api[.]gitlab[.]bet
 api[.]onlinevrgame[.]com
@@ -24,7 +28,6 @@ hwlocal[.]team-hw[.]com
 js[.]ai-jquery[.]com
 kerneltty[.]com
 microsoft-azure-loadbalance[.]com
-playfootball[.]info
 rb[.]aliyuntsl[.]com
 team-hw[.]com
 up[.]443[.]team
@@ -32,7 +35,7 @@ update[.]aliyun[.]la
 update[.]opentls2[.]com
 update[.]team-c2[.]com
 
-# IPs (30)
+# Role not stated: IPs (30)
 104[.]206[.]37[.]134
 108[.]187[.]28[.]158
 13[.]203[.]9[.]172

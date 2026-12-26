@@ -2,17 +2,18 @@
 # Source: Unit 42
 # Published: 2026-10-14
 # CVEs mentioned: CVE-2024-47575, CVE-2025-61624, CVE-2024-26009, CVE-2024-26008, CVE-2025-59718, CVE-2025-59719
+# Malware / actor: PEERSTITCH, CL-STA-0954
 
 # Reference
 https://unit42.paloaltonetworks.com/fortimanager-cve-2024-47575-peerstitch-malware/
 
-# IPs (4)
+# Role not stated: IPs (4)
 198[.]199[.]122[.]22
 23[.]240[.]77[.]233
 45[.]32[.]41[.]202
 47[.]18[.]167[.]159
 
-# URLs (8)
+# Role not stated: URLs (8)
 hxxp://23[.]240[.]77[.]233:8084/acme/authz/1
 hxxp://23[.]240[.]77[.]233:8084/acme/finalize/61924744/774083503
 hxxp://23[.]240[.]77[.]233:8084/acme/new-acct

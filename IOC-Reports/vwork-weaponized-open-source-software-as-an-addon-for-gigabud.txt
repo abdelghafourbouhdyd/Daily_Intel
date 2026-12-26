@@ -1,6 +1,7 @@
 # Campaign: Vwork: Weaponized Open-source Software as an Addon for Gigabud
 # Source: Group-IB
 # Published: 2026-09-09
+# Malware / actor: Gigabud, Vwork, GoldFactory
 
 # Reference
 https://www.group-ib.com/blog/vwork-app-cloning-gigabud-goldfactory/

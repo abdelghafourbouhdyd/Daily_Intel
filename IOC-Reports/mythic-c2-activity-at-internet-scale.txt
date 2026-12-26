@@ -5,10 +5,10 @@
 # Reference
 https://censys.com/blog/mythic-c2/
 
-# Domains (1)
+# C2: Domains (1)
 telemetry-update[.]services
 
-# IPs (7)
+# C2: IPs (7)
 142[.]93[.]52[.]11
 170[.]64[.]183[.]242
 192[.]169[.]176[.]54

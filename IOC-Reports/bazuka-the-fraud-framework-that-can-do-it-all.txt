@@ -1,19 +1,22 @@
 # Campaign: Bazuka: The Fraud Framework That Can Do It All
 # Source: ThreatFabric
 # Published: 2026-11-18
+# Malware / actor: Bazuka
 
 # Reference
 https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all
 
-# Domains (6)
+# C2: Domains (5)
 brokerok[.]org
 c2api[.]brokerok[.]org
 c2data[.]brokerok[.]org
 c2proxy[.]brokerok[.]org
 c2ws[.]brokerok[.]org
+
+# Role not stated: Domains (1)
 gargona[.]cash
 
-# IPs (2)
+# Role not stated: IPs (2)
 170[.]168[.]61[.]117
 95[.]181[.]213[.]21
 

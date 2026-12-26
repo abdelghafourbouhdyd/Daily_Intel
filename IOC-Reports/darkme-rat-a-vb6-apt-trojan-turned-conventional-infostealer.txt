@@ -2,26 +2,31 @@
 # Source: Huntress
 # Published: 2026-09-22
 # CVEs mentioned: CVE-2023-38831, CVE-2024-21412
+# Malware / actor: DarkMe
 
 # Reference
 https://www.huntress.com/blog/darkme-rat-abandons-exploits
 
-# Domains (8)
+# C2: Domains (1)
+thatawful[.]boutique
+
+# C2: IPs (1)
+67[.]43[.]50[.]11
+
+# Payload delivery: Domains (6)
 advancedfuturetechnology[.]com
-megchartedbk7[.]com
 onlineview365[.]com
 readonline365[.]com
 sharedfuturetech[.]com
 storageonline[.]me
-thatawful[.]boutique
 viewdocument[.]live
 
-# IPs (1)
-67[.]43[.]50[.]11
-
-# URLs (2)
+# Payload delivery: URLs (2)
 hxxps://onlineview365[.]com/propi.msi
 hxxps://readonline365[.]com/view/image.png
+
+# Role not stated: Domains (1)
+megchartedbk7[.]com
 
 # File hashes (8)
 1c923c685f97e556f241d0f1880283500a61dc7ecae8cafe75f34c720ff6b918

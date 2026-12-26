@@ -5,11 +5,13 @@
 # Reference
 https://blog.gdatasoftware.com/2026/12/38520-batch-to-python-malware-loader
 
-# IPs (1)
+# C2: IPs (1)
 195[.]177[.]94[.]28
 
-# URLs (2)
+# C2: URLs (1)
 hxxp://195[.]177[.]94[.]28:8771
+
+# Role not stated: URLs (1)
 hxxp://195[.]177[.]94[.]28:8771/b/ksrun
 
 # File hashes (2)

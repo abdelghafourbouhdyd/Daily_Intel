@@ -1,28 +1,37 @@
 # Campaign: BITTER Expands Its Arsenal with PapRAT
 # Source: FortiGuard Labs
 # Published: 2026-11-02
+# Malware / actor: BITTER, PapRAT, WmRAT
 
 # Reference
 https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT
 
-# Domains (9)
-felixfuturenext[.]com
+# C2: Domains (6)
 gomescareerplans[.]com
 goodnfortunes[.]com
 netmansrvdns[.]com
-rappellingaart[.]com
 rivingtonclarks[.]com
-techtalkhelp[.]com
 www[.]chestergreenfarming[.]com
 www[.]rivingtonclarks[.]com
 
-# URLs (6)
+# C2: URLs (4)
 hxxp://gomescareerplans[.]com/docs
 hxxp://gomescareerplans[.]com/docs/?vid=%computername%G^
 hxxp://www[.]rivingtonclarks[.]com/beautiQuewonders/banaNa.php
-hxxps://felixfuturenext[.]com/Epistemological/
 hxxps://goodnfortunes[.]com/ucl.php
+
+# Payload delivery: Domains (2)
+rappellingaart[.]com
+techtalkhelp[.]com
+
+# Payload delivery: URLs (1)
 hxxps://techtalkhelp[.]com/talk.log
+
+# Role not stated: Domains (1)
+felixfuturenext[.]com
+
+# Role not stated: URLs (1)
+hxxps://felixfuturenext[.]com/Epistemological/
 
 # File hashes (5)
 411c0b9a2f98b927d806a685faf0c1ab1005647b4816157008892347fb88546b

@@ -2,11 +2,12 @@
 # Source: FortiGuard Labs
 # Published: 2026-10-05
 # CVEs mentioned: CVE-2022-36553, CVE-2025-34035, CVE-2024-23625, CVE-2021-35394, CVE-2023-1389, CVE-2024-7029, CVE-2024-10915, CVE-2024-23624, CVE-2019-17621, CVE-2019-7256, CVE-2021-36380, CVE-2024-21887, CVE-2023-46805, CVE-2024-46048, CVE-2024-35340
+# Malware / actor: ClingSTUN
 
 # Reference
 https://feeds.fortinet.com/~/971007764/0/fortinet/blog/threat-research~ClingSTUN-Linux-Backdoor-Abuses-Public-STUN-Infrastructure
 
-# IPs (3)
+# Payload delivery: IPs (3)
 118[.]145[.]196[.]225
 124[.]163[.]212[.]119
 222[.]223[.]152[.]97

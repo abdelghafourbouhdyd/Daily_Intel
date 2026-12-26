@@ -5,7 +5,7 @@
 # Reference
 https://www.group-ib.com/blog/linux-kill-chain-phantom-dropper-rootkit/
 
-# Domains (1)
+# Role not stated: Domains (1)
 login[.]thegov[.]win
 
 # File hashes (9)

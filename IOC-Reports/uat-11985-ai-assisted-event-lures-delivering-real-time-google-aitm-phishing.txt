@@ -1,18 +1,19 @@
 # Campaign: UAT-11985: AI-assisted event lures delivering real-time Google AitM phishing
 # Source: Cisco Talos
 # Published: 2026-10-08
+# Malware / actor: UAT-11985
 
 # Reference
 https://blog.talosintelligence.com/uat-11985/
 
-# Domains (5)
+# Phishing: Domains (5)
 accounts[.]natrlyi[.]com
 google[.]centerhoti[.]com
 google[.]morelessty[.]com
 google[.]natrlyi[.]com
 jmlh[.]morelessty[.]com
 
-# URLs (5)
+# Phishing: URLs (5)
 hxxps://accounts[.]natrlyi[.]com/
 hxxps://google[.]centerhoti[.]com/
 hxxps://google[.]morelessty[.]com

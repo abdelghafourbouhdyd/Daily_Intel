@@ -2,11 +2,12 @@
 # Source: ANY.RUN
 # Published: 2026-12-17
 # CVEs mentioned: CVE-2026-142748
+# Malware / actor: EtherSnake
 
 # Reference
 https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/
 
-# Domains (42)
+# Role not stated: Domains (42)
 888317[.]xyz
 9a84bfeab8f425[.]app[.]lhr[.]life
 ab5fa5cf6b3037[.]app[.]lhr[.]life
@@ -50,7 +51,7 @@ www[.]intranetntplc[.]com
 www[.]ipabus[.]com
 www[.]xuanying[.]dpdns[.]org
 
-# IPs (157)
+# Role not stated: IPs (157)
 102[.]220[.]160[.]82
 103[.]121[.]91[.]75
 103[.]142[.]212[.]35
@@ -209,7 +210,7 @@ www[.]xuanying[.]dpdns[.]org
 95[.]179[.]136[.]140
 9[.]247[.]136[.]111
 
-# URLs (247)
+# Role not stated: URLs (247)
 ftp://149[.]248[.]17[.]88/files/m.exe
 hxxp://103[.]121[.]91[.]75/w
 hxxp://103[.]142[.]212[.]35/up.bin

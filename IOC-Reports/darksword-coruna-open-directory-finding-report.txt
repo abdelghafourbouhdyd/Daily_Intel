@@ -2,47 +2,58 @@
 # Source: Censys
 # Published: 2026-10-07
 # CVEs mentioned: CVE-2026-31001, CVE-2025-24201, CVE-2025-31200
+# Malware / actor: DarkSword, Coruna, GHOSTBLADE
 
 # Reference
 https://censys.com/blog/darksword-coruna-open-directory-finding-report/
 
-# Domains (12)
+# C2: Domains (3)
 66ds[.]lol
+hdios[.]cn
+st[.]onlinefc[.]top
+
+# C2: IPs (7)
+112[.]213[.]108[.]85
+14[.]128[.]47[.]81
+154[.]217[.]250[.]206
+156[.]239[.]230[.]120
+166[.]88[.]95[.]90
+202[.]146[.]222[.]253
+23[.]148[.]212[.]237
+
+# C2: URLs (1)
+hxxps://66ds[.]lol
+
+# Payload delivery: Domains (3)
 escofiringbijou[.]com
 fc[.]rsqqq[.]top
+siekeltd[.]com
+
+# Payload delivery: IPs (2)
+154[.]18[.]187[.]160
+47[.]102[.]192[.]23
+
+# Role not stated: Domains (6)
 g[.]northlab[.]cn
-hdios[.]cn
 i[.]131422[.]com
 iplcz[.]cn
 manager[.]g[.]northlab[.]cn
 northlab[.]cn
-siekeltd[.]com
-st[.]onlinefc[.]top
 wumian[.]cc[.]cd
 
-# IPs (18)
+# Role not stated: IPs (9)
 101[.]35[.]158[.]183
-112[.]213[.]108[.]85
-14[.]128[.]47[.]81
-154[.]18[.]187[.]160
-154[.]217[.]250[.]206
-156[.]239[.]230[.]120
-166[.]88[.]95[.]90
 185[.]189[.]45[.]40
 199[.]30[.]90[.]154
-202[.]146[.]222[.]253
 203[.]91[.]77[.]253
 218[.]25[.]85[.]177
 218[.]25[.]85[.]178
-23[.]148[.]212[.]237
 43[.]134[.]165[.]205
-47[.]102[.]192[.]23
 59[.]46[.]4[.]117
 59[.]46[.]4[.]119
 
-# URLs (2)
+# Role not stated: URLs (1)
 hxxp://199[.]30[.]90[.]154:18090
-hxxps://66ds[.]lol
 
 # File hashes (10)
 09d0b8d58a71653cd1c89c64c866f2e6

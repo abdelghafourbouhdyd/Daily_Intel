@@ -1,11 +1,12 @@
 # Campaign: Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering
 # Source: SentinelLabs
 # Published: 2026-11-30
+# Malware / actor: AVSync
 
 # Reference
 https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/
 
-# Domains (2)
+# Payload delivery: Domains (2)
 firano[.]site
 raxeni[.]site
 

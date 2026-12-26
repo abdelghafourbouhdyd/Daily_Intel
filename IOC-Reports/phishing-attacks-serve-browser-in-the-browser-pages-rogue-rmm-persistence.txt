@@ -5,23 +5,29 @@
 # Reference
 https://www.huntress.com/blog/phishing-bitb-rmm-attacks
 
-# Domains (9)
-adoube[.]vu
-hosthiifran[.]screenconnect[.]com
+# C2: Domains (3)
 instance-uxh86b-relay[.]screenconnect[.]com
 relay[.]goldenmelon[.]us
 relay[.]illuminantgroup[.]net
-scx[.]illuminantgroup[.]net
+
+# C2: IPs (1)
+144[.]172[.]115[.]59
+
+# Phishing: Domains (2)
+adoube[.]vu
 selectstructure[.]com[.]au
+
+# Phishing: URLs (2)
+hxxps://adoube[.]vu/2a8ed9baefcd
+hxxps://adoube[.]vu/filedocacess/file.html
+
+# Payload delivery: Domains (4)
+hosthiifran[.]screenconnect[.]com
+scx[.]illuminantgroup[.]net
 victory[.]mkc1[.]digitaloceanspaces[.]com
 wir[.]consultingics[.]com
 
-# IPs (1)
-144[.]172[.]115[.]59
-
-# URLs (3)
-hxxps://adoube[.]vu/2a8ed9baefcd
-hxxps://adoube[.]vu/filedocacess/file.html
+# Payload delivery: URLs (1)
 hxxps://wir[.]consultingics[.]com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=GOODVIBE&c=&c=&c=&c=&c=&c=&c=
 
 # File hashes (4)

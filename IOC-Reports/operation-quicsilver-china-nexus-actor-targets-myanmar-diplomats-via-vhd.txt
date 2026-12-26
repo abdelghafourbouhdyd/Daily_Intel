@@ -1,21 +1,22 @@
 # Campaign: Operation QUICSILVER: China-Nexus Actor Targets Myanmar Diplomats via VHD-Delivered Go Backdoor
 # Source: Seqrite Labs
 # Published: 2026-08-17
+# Malware / actor: QUICAgent
 
 # Reference
 https://www.seqrite.com/blog/operation-quicsilver-china-nexus-actor-targets-myanmar-diplomats-via-vhd-delivered-go-backdoor/
 
-# Domains (5)
+# C2: Domains (5)
 appupdate[.]0cmds20cj2cdf8[.]workers[.]dev
 maui-cocktailbar[.]com
 mediumser[.]com
 register[.]mediumser[.]com
 regupdate[.]eamakfu49dc28wa[.]workers[.]dev
 
-# IPs (1)
+# C2: IPs (1)
 38[.]60[.]244[.]141
 
-# URLs (2)
+# C2: URLs (2)
 hxxps://appupdate[.]0cmds20cj2cdf8[.]workers[.]dev/A3cmf0q9ASCion
 hxxps://regupdate[.]eamakfu49dc28wa[.]workers[.]dev/vere0zme82cadre
 

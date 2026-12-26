@@ -1,14 +1,15 @@
 # Campaign: MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations
 # Source: CloudSEK
 # Published: 2026-12-22
+# Malware / actor: MOTT.ADB
 
 # Reference
 https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks
 
-# IPs (1)
+# C2: IPs (1)
 136[.]0[.]57[.]36
 
-# URLs (1)
+# Role not stated: URLs (1)
 hxxp://136[.]0[.]57[.]36/android
 
 # File hashes (12)

@@ -1,14 +1,24 @@
 # Campaign: Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia
 # Source: Google Threat Intelligence (Mandiant)
 # Published: 2026-08-20
+# Malware / actor: UNC7005, UNC5976, UNC6293, VIDAR
 
 # Reference
 https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/
 
-# Domains (25)
+# C2: Domains (4)
+fewfwfwfwfwf[.]info
+mioisiskwowiwjowuwjwolab[.]club
+miov2iaiaoubqosiqoiajwowiwjso[.]online
+statistic-ms[.]live
+
+# C2: IPs (2)
+107[.]189[.]18[.]7
+196[.]251[.]107[.]171
+
+# Phishing: Domains (20)
 chamber-ua[.]org
 drive[.]google[.]verify-drive[.]com
-fewfwfwfwfwf[.]info
 finishoperations[.]com
 finishoperations[.]org
 foc-share[.]com
@@ -16,26 +26,23 @@ foc-share[.]org
 foreignrelations[.]us
 internal-share[.]com
 m365-owa[.]com
-mail[.]kiis[.]co[.]uk
-mioisiskwowiwjowuwjwolab[.]club
-miov2iaiaoubqosiqoiajwowiwjso[.]online
 ms365-device[.]com
 ms365-live[.]com
 my-invite[.]org
 owa-ms365[.]com
 share-foc[.]com
 shopinvite[.]org
-statistic-ms[.]live
 verify-drive[.]com
 wa-connect[.]eu
 wa-device[.]com
 wa-invite[.]com
 wa-meeting[.]com
 
-# IPs (5)
+# Payload delivery: Domains (1)
+mail[.]kiis[.]co[.]uk
+
+# Role not stated: IPs (3)
 104[.]194[.]159[.]150
-107[.]189[.]18[.]7
-196[.]251[.]107[.]171
 31[.]57[.]243[.]154
 38[.]146[.]28[.]75
 

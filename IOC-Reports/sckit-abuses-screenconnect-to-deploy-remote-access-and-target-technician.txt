@@ -2,18 +2,21 @@
 # Source: Microsoft Threat Intelligence
 # Published: 2026-11-13
 # CVEs mentioned: CVE-2026-84869
+# Malware / actor: SCKit
 
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/
 
-# Domains (5)
+# Payload delivery: Domains (3)
 cdn007-digitaldownloads[.]com
-newnewnew[.]gotdns[.]org
 ns[.]mo7sen[.]dev
 sc[.]payproofkit[.]com
+
+# Role not stated: Domains (2)
+newnewnew[.]gotdns[.]org
 soxnewwork[.]homedns[.]org
 
-# IPs (2)
+# Role not stated: IPs (2)
 155[.]94[.]150[.]39
 185[.]99[.]255[.]28
 

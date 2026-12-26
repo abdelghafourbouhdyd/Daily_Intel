@@ -5,7 +5,9 @@
 # Reference
 https://www.cloudsek.com/blog/ai-agent-driven-offensive-operation-crypto-wallet-credential-compromise
 
-# IPs (3)
+# Payload delivery: IPs (1)
+80[.]96[.]109[.]64
+
+# Role not stated: IPs (2)
 165[.]154[.]152[.]47
 165[.]154[.]157[.]40
-80[.]96[.]109[.]64

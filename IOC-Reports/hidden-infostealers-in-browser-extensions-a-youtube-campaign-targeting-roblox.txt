@@ -5,8 +5,14 @@
 # Reference
 https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
 
-# Domains (65)
+# C2: Domains (2)
 api[.]rorun[.]org
+rbxroblox[.]net
+
+# C2: URLs (1)
+hxxps://api[.]rorun[.]org/v1/session
+
+# Payload delivery: Domains (63)
 bloxshade[.]vip
 gamecopier[.]cc
 gamesec[.]live
@@ -52,7 +58,6 @@ rbxnexus[.]net
 rbxnity[.]com
 rbxnova[.]com
 rbxrash[.]cc
-rbxroblox[.]net
 rbxshader[.]com
 rbxss[.]cc
 rbxswitch[.]com
@@ -72,8 +77,7 @@ roshade[.]app
 roshade[.]co
 zenith[.]guide
 
-# URLs (3)
-hxxps://api[.]rorun[.]org/v1/session
+# Payload delivery: URLs (2)
 hxxps://multiroblox[.]cc/multiroblox.zip
 hxxps://multiroblox[.]cc/runtime
 

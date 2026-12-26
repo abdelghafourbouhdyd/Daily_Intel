@@ -5,7 +5,7 @@
 # Reference
 https://www.malwarebytes.com/blog/threat-intel/2026/10/fake-xstocks-pendle-and-other-sites-bait-crypto-users-with-rewards-votes
 
-# Domains (70)
+# Phishing: Domains (70)
 sitemufl06qs0r4o[.]xyz
 sitemui6m6bbj1bd[.]xyz
 sitemui8go6g99bb[.]xyz

@@ -1,11 +1,12 @@
 # Campaign: Casbaneiro: A Banking Trojan with Distributed Data-Receiving Servers
 # Source: FortiGuard Labs
 # Published: 2026-09-10
+# Malware / actor: Casbaneiro
 
 # Reference
 https://feeds.fortinet.com/~/968920310/0/fortinet/blog/threat-research~Casbaneiro-A-Banking-Trojan-with-Distributed-DataReceiving-Servers
 
-# Domains (13)
+# Role not stated: Domains (13)
 115[.]201[.]178[.]68[.]host[.]secureserver[.]net
 116[.]181[.]62[.]50[.]host[.]secureserver[.]net
 128[.]200[.]178[.]68[.]host[.]secureserver[.]net
@@ -20,7 +21,7 @@ https://feeds.fortinet.com/~/968920310/0/fortinet/blog/threat-research~Casbaneir
 gexwalltool[.]com
 x-wolverine[.]servebbs[.]com
 
-# IPs (2)
+# Role not stated: IPs (2)
 209[.]99[.]188[.]28
 72[.]167[.]48[.]63
 

@@ -5,7 +5,7 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
 
-# URLs (5)
+# Role not stated: URLs (5)
 hxxps://deutz-diagnose[.]de/zz9911b/b.php
 hxxps://deutz-diagnose[.]de/zz9911b/c.php
 hxxps://deutz-diagnose[.]de/zz9911b/g.php

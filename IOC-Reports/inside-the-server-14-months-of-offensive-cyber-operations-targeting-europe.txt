@@ -6,11 +6,11 @@
 # Reference
 https://www.group-ib.com/blog/offensive-cyber-operations-europe/
 
-# IPs (2)
+# Payload delivery: IPs (2)
 129[.]146[.]87[.]174
 46[.]8[.]236[.]121
 
-# URLs (4)
+# Payload delivery: URLs (4)
 hxxp://129[.]146[.]87[.]174:18080/OJGWIP/son2.tar.gz
 hxxp://129[.]146[.]87[.]174:18080/UzIwMH/forti-ca.txt
 hxxp://129[.]146[.]87[.]174:18080/aN2MLr/forti_GB.txt

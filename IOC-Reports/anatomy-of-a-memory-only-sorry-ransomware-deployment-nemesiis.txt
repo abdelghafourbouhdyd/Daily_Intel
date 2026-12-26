@@ -2,15 +2,18 @@
 # Source: Seqrite Labs
 # Published: 2026-12-21
 # CVEs mentioned: CVE-2026-142748
+# Malware / actor: Sorry
 
 # Reference
 https://www.seqrite.com/blog/anatomy-of-a-memory-only-sorry-ransomware-deployment-nemesiis/
 
-# IPs (6)
-141[.]98[.]11[.]215
+# C2: IPs (2)
 143[.]198[.]171[.]155
-168[.]144[.]137[.]247
 198[.]211[.]104[.]54
+
+# Role not stated: IPs (4)
+141[.]98[.]11[.]215
+168[.]144[.]137[.]247
 199[.]247[.]21[.]239
 64[.]225[.]113[.]131
 

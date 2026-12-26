@@ -6,16 +6,20 @@
 # Reference
 https://www.huntress.com/blog/rogue-screenconnect-installations
 
-# Domains (3)
+# C2: Domains (2)
 borertors92[.]anondns[.]net
 homehub[.]opik[.]net
-tele-sync[.]opik[.]net
 
-# IPs (5)
+# C2: IPs (3)
 131[.]123[.]40[.]98
-146[.]59[.]55[.]107
 15[.]204[.]185[.]204
 45[.]13[.]237[.]190
+
+# Role not stated: Domains (1)
+tele-sync[.]opik[.]net
+
+# Role not stated: IPs (2)
+146[.]59[.]55[.]107
 45[.]32[.]192[.]150
 
 # File hashes (6)

@@ -1,17 +1,20 @@
 # Campaign: Caught in 4K: The Aurora Files
 # Source: CloudSEK
 # Published: 2026-08-27
+# Malware / actor: Aurora
 
 # Reference
 https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments
 
-# IPs (8)
+# C2: IPs (1)
+23[.]234[.]108[.]48
+
+# Role not stated: IPs (7)
 104[.]194[.]134[.]167
 144[.]172[.]116[.]150
 167[.]88[.]167[.]37
 172[.]86[.]113[.]245
 172[.]86[.]90[.]75
-23[.]234[.]108[.]48
 45[.]61[.]148[.]166
 89[.]106[.]83[.]49
 

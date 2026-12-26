@@ -5,13 +5,17 @@
 # Reference
 https://www.bitdefender.com/en-us/blog/labs/fake-xeno-roblox-discord-executor
 
-# Domains (2)
+# C2: Domains (1)
 ce953a0eb08246617b7f849486c4b26a7af37e9d2e8f0e13b3ae1bf0da8a70a[.]xyz
+
+# Exfiltration: Domains (1)
 solthere[.]net
 
-# URLs (2)
-hxxps://solthere[.]net/api/v1/redeem
+# Exfiltration: URLs (1)
 hxxps://solthere[.]net/justacoolkat10
+
+# Role not stated: URLs (1)
+hxxps://solthere[.]net/api/v1/redeem
 
 # File hashes (11)
 0aadd62b535e683a5a2fe31fde546d07

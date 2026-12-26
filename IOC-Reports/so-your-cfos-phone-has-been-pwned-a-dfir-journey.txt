@@ -5,10 +5,10 @@
 # Reference
 https://censys.com/blog/so-your-cfos-phone-has-been-pwned-a-dfir-journey/
 
-# Domains (1)
+# C2: Domains (1)
 ng28jt[.]xyz
 
-# IPs (4)
+# Role not stated: IPs (4)
 103[.]106[.]190[.]217
 118[.]107[.]45[.]29
 156[.]234[.]84[.]242

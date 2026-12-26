@@ -1,30 +1,39 @@
 # Campaign: Reverse Engineering the Six Stages of MacSync Stealer and RAT
 # Source: Huntress
 # Published: 2026-07-29
+# Malware / actor: MacSync
 
 # Reference
 https://www.huntress.com/blog/macsync-stealer-rat-reverse-engineering
 
-# Domains (6)
-agenticsora[.]com
-main[.]sdhomeinspectors[.]com
-main[.]southcarolinacounselor[.]com
-malwareaudit[.]com
-sdhomeinspectors[.]com
-southcarolinacounselor[.]com
-
-# IPs (2)
-103[.]216[.]221[.]95
+# C2: IPs (1)
 85[.]206[.]161[.]241
 
-# URLs (7)
+# Payload delivery: Domains (2)
+agenticsora[.]com
+malwareaudit[.]com
+
+# Payload delivery: URLs (5)
 hxxp://agenticsora[.]com/curl/
 hxxp://agenticsora[.]com/dynamic?txd=
-hxxp://agenticsora[.]com/gate?buildtxd=
 hxxps://agenticsora[.]com/ledger/
 hxxps://agenticsora[.]com/loader/agent/
 hxxps://agenticsora[.]com/loader/capture-agent/
+
+# Exfiltration: Domains (4)
+main[.]sdhomeinspectors[.]com
+main[.]southcarolinacounselor[.]com
+sdhomeinspectors[.]com
+southcarolinacounselor[.]com
+
+# Exfiltration: URLs (1)
 hxxps://main[.]sdhomeinspectors[.]com/modules/wallets
+
+# Role not stated: IPs (1)
+103[.]216[.]221[.]95
+
+# Role not stated: URLs (1)
+hxxp://agenticsora[.]com/gate?buildtxd=
 
 # File hashes (8)
 071bd109208eb1080ef525b5be394244cec467c59ffef5b8782cfb5e4850401d

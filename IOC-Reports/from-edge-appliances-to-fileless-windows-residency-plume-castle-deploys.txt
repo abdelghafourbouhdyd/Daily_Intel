@@ -2,11 +2,12 @@
 # Source: Google Threat Intelligence (Mandiant)
 # Published: 2026-12-10
 # CVEs mentioned: CVE-2026-56164
+# Malware / actor: PLUME CASTLE, FLASHHILL, COLDSTART
 
 # Reference
 https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/
 
-# IPs (18)
+# Role not stated: IPs (18)
 104[.]175[.]8[.]179
 104[.]190[.]218[.]248
 104[.]195[.]140[.]74

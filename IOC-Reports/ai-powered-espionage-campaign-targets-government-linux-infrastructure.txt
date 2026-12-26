@@ -2,18 +2,21 @@
 # Source: Unit 42
 # Published: 2026-10-15
 # CVEs mentioned: CVE-2025-55182, CVE-2021-4034
+# Malware / actor: CL-UNK-1211, SysGoRAT
 
 # Reference
 https://unit42.paloaltonetworks.com/ai-campaign-targets-linux-infrastructure/
 
-# Domains (4)
+# C2: IPs (1)
+104[.]194[.]158[.]65
+
+# Role not stated: Domains (4)
 beraskencur[.]site
 magento[.]ink
 solidmonpe[.]com
 wibu-bau-bawang[.]online
 
-# IPs (17)
-104[.]194[.]158[.]65
+# Role not stated: IPs (16)
 104[.]248[.]131[.]53
 109[.]224[.]53[.]140
 138[.]68[.]244[.]146

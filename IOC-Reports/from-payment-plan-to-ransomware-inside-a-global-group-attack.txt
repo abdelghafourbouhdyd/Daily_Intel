@@ -1,20 +1,29 @@
 # Campaign: From Payment Plan to Ransomware - Inside a Global Group Attack
 # Source: Cofense
 # Published: 2026-09-22
+# Malware / actor: Global Group
 
 # Reference
 https://cofense.com/blog/from-payment-plan-to-ransomware-inside-a-global-group-attack
 
-# Domains (3)
+# Phishing: Domains (1)
 driverupdate[.]sbs
-globalsupportupdate[.]top
-playmounthdom[.]top
 
-# URLs (5)
+# Phishing: URLs (2)
 hxxps://driverupdate[.]sbs/access.php
 hxxps://driverupdate[.]sbs/access.php?t=notes-a408df
+
+# Payload delivery: Domains (1)
+globalsupportupdate[.]top
+
+# Payload delivery: URLs (2)
 hxxps://globalsupportupdate[.]top
 hxxps://globalsupportupdate[.]top/enc.exe
+
+# Role not stated: Domains (1)
+playmounthdom[.]top
+
+# Role not stated: URLs (1)
 hxxps://playmounthdom[.]top/
 
 # File hashes (5)

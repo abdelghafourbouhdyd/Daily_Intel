@@ -2,14 +2,15 @@
 # Source: ESET WeLiveSecurity
 # Published: 2026-11-04
 # CVEs mentioned: CVE-2026-120422
+# Malware / actor: SlippyNunchucks, DarkVigil, FDMTP
 
 # Reference
 https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/
 
-# Domains (1)
+# Payload delivery: Domains (1)
 sogou-cdn[.]com
 
-# IPs (2)
+# Payload delivery: IPs (2)
 47[.]237[.]122[.]175
 47[.]239[.]250[.]102
 

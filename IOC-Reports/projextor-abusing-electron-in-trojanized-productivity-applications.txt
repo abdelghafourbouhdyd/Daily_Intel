@@ -1,22 +1,27 @@
 # Campaign: Projextor: Abusing Electron in Trojanized Productivity Applications
 # Source: G DATA
 # Published: 2026-08-17
+# Malware / actor: Projextor
 
 # Reference
 https://blog.gdatasoftware.com/2026/08/38468-projextor-abusing-electron
 
-# Domains (6)
+# Payload delivery: Domains (2)
 conv[.]doceditorinc[.]com
 doceditorinc[.]com
+
+# Payload delivery: URLs (3)
+hxxps://conv[.]doceditorinc[.]com/latest/part
+hxxps://doceditorinc[.]com
+hxxps://doceditorinc[.]com/
+
+# Role not stated: Domains (4)
 flipformatpdf[.]com
 kitchen-canvas[.]com
 meal-formula[.]com
 pdfgrip[.]com
 
-# URLs (7)
-hxxps://conv[.]doceditorinc[.]com/latest/part
-hxxps://doceditorinc[.]com
-hxxps://doceditorinc[.]com/
+# Role not stated: URLs (4)
 hxxps://flipformatpdf[.]com/
 hxxps://kitchen-canvas[.]com/
 hxxps://meal-formula[.]com/

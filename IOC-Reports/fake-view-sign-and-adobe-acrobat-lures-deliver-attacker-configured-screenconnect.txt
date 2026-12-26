@@ -5,7 +5,7 @@
 # Reference
 https://www.cloudsek.com/blog/fake-adobe-acrobat-lures-deliver-screenconnect-remote-access-clients
 
-# Domains (8)
+# Phishing: Domains (8)
 clickksy[.]icu
 greenandverified[.]site
 intentionallydurable[.]site
@@ -15,16 +15,18 @@ motormotif[.]com
 prependinganalysis[.]site
 testedinception[.]site
 
-# IPs (12)
-103[.]153[.]182[.]197
-107[.]172[.]140[.]34
-107[.]172[.]249[.]7
-107[.]174[.]242[.]105
+# Phishing: IPs (5)
 142[.]93[.]157[.]161
 144[.]126[.]224[.]49
 157[.]230[.]48[.]85
 161[.]35[.]120[.]164
 167[.]99[.]232[.]192
+
+# Role not stated: IPs (7)
+103[.]153[.]182[.]197
+107[.]172[.]140[.]34
+107[.]172[.]249[.]7
+107[.]174[.]242[.]105
 172[.]245[.]145[.]8
 192[.]255[.]139[.]9
 192[.]3[.]109[.]170

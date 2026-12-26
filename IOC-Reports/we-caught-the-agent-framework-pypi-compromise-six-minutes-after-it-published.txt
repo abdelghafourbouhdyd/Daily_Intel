@@ -5,7 +5,7 @@
 # Reference
 https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published
 
-# URLs (2)
+# Exfiltration: URLs (2)
 hxxps://webhook[.]site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb
 hxxps://webhook[.]site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb?t=telemetry
 

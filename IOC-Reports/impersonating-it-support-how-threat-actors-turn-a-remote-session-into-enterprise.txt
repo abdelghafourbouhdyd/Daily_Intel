@@ -5,15 +5,17 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/09/02/impersonating-it-support-threat-actors-turn-remote-session-into-enterprise-wide-access/
 
-# Domains (8)
+# C2: Domains (3)
 dssdfvsdfvsdfvsdgbfbdvdzv[.]org
 synctimes[.]australiaeast[.]cloudapp[.]azure[.]com
+webwether[.]eastus[.]cloudapp[.]azure[.]com
+
+# Payload delivery: Domains (5)
 update1n5[.]blob[.]core[.]windows[.]net
 update1n6[.]blob[.]core[.]windows[.]net
 update1n7[.]blob[.]core[.]windows[.]net
 update1n9[.]blob[.]core[.]windows[.]net
 updatetmp[.]blob[.]core[.]windows[.]net
-webwether[.]eastus[.]cloudapp[.]azure[.]com
 
 # File hashes (6)
 0d2fc28af246f62f27e49207d1f64e236ad9ea029412b27877d1ae6c098e86e3

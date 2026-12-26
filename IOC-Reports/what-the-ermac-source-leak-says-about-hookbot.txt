@@ -1,11 +1,12 @@
 # Campaign: What the ERMAC Source Leak Says About HookBot
 # Source: Censys
 # Published: 2026-08-25
+# Malware / actor: ERMAC, HookBot, Hook
 
 # Reference
 https://censys.com/blog/ermac-source-leak-hookbot/
 
-# Domains (6)
+# C2: Domains (6)
 ces[.]yeyr[.]lol
 errr[.]onllee[.]com
 havijmail[.]com
@@ -13,7 +14,7 @@ orapopo[.]store
 vps-d798fb0f[.]vps[.]ovh[.]net
 www[.]racon[.]online
 
-# IPs (16)
+# C2: IPs (15)
 103[.]118[.]199[.]85
 118[.]107[.]45[.]29
 118[.]107[.]45[.]70
@@ -22,7 +23,6 @@ www[.]racon[.]online
 137[.]220[.]219[.]244
 185[.]99[.]255[.]17
 212[.]193[.]23[.]223
-45[.]207[.]206[.]169
 51[.]38[.]113[.]113
 62[.]169[.]31[.]177
 77[.]73[.]135[.]34
@@ -30,6 +30,9 @@ www[.]racon[.]online
 82[.]158[.]90[.]133
 82[.]158[.]90[.]134
 93[.]127[.]141[.]93
+
+# Role not stated: IPs (1)
+45[.]207[.]206[.]169
 
 # File hashes (11)
 10cdbf95c65e1ac64ba341551c7524f0153d4aa6e3df1cc66a629b5f65f6a56c

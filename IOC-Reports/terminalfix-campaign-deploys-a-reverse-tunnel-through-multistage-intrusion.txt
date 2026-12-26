@@ -1,17 +1,20 @@
 # Campaign: TerminalFix campaign deploys a reverse tunnel through multistage intrusion
 # Source: Microsoft Threat Intelligence
 # Published: 2026-08-29
+# Malware / actor: TerminalFix
 
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/08/28/terminalfix-campaign-deploys-reverse-tunnel-through-multistage-intrusion/
 
-# Domains (4)
+# C2: Domains (3)
 bestsocialmedianewspapper[.]com
 gitnow[.]dev
-linked-log[.]com
 offlineupdater[.]com
 
-# URLs (1)
+# Role not stated: Domains (1)
+linked-log[.]com
+
+# Role not stated: URLs (1)
 hxxps://linked-log[.]com/
 
 # File hashes (11)

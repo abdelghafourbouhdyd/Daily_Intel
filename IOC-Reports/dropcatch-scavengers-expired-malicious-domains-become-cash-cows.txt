@@ -1,19 +1,25 @@
 # Campaign: Dropcatch Scavengers: Expired Malicious Domains Become Cash Cows
 # Source: Infoblox Threat Intel
 # Published: 2026-08-13
+# Malware / actor: Shady Squirrel, Swiping Squirrel, Stuffy Squirrel, SocGholish
 
 # Reference
 https://www.infoblox.com/blog/threat-intelligence/dropcatch-scavengers-expired-malicious-domains-become-cash-cows/
 
-# Domains (30)
+# C2: Domains (2)
 ads-analytic[.]com
+cdnjslibraries[.]com
+
+# Payload delivery: Domains (1)
+sport2news[.]com
+
+# Role not stated: Domains (27)
 advanceslibrary[.]com
 blacksaltys[.]com
 blackshelter[.]org
 blocksovetnik[.]ru
 bluegaslamp[.]org
 brodirect3s[.]site
-cdnjslibraries[.]com
 checkoutbump[.]com
 draggedline[.]org
 getshopstar[.]com
@@ -30,7 +36,6 @@ renpaste[.]top
 renteres[.]ru
 simplejscdn[.]com
 slurpslimes[.]org
-sport2news[.]com
 tofuturepubs[.]com
 weatherplllatform[.]com
 webpixel[.]app

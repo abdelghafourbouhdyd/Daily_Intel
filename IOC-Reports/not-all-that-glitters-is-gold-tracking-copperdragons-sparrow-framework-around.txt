@@ -1,11 +1,12 @@
 # Campaign: Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe
 # Source: Check Point Research
 # Published: 2026-11-10
+# Malware / actor: CopperDragon, Sparrow
 
 # Reference
 https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/
 
-# Domains (14)
+# Role not stated: Domains (14)
 aauctioneer[.]com
 aistei[.]com
 amelicen[.]com
@@ -21,7 +22,7 @@ windefender[.]net
 windowsdefender[.]it[.]com
 windowsupdates[.]us
 
-# IPs (93)
+# Role not stated: IPs (93)
 103[.]141[.]235[.]123
 103[.]215[.]216[.]116
 103[.]215[.]216[.]117

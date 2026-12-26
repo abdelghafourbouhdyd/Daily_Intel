@@ -5,7 +5,7 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/09/29/phishing-abuses-rmm-tools-persistent-access/
 
-# Domains (7)
+# Role not stated: Domains (7)
 adsaw[.]cfd
 adswre[.]cfd
 bunstar[.]harej[.]si

@@ -5,16 +5,18 @@
 # Reference
 https://any.run/cybersecurity-blog/hvnc-backdoor-targets-latam/
 
-# Domains (3)
+# C2: IPs (1)
+5[.]230[.]249[.]49
+
+# Phishing: Domains (3)
 aapj[.]digital
 gerenciadorcaixa[.]digital
 receitafederal[.]digital
 
-# IPs (2)
-5[.]230[.]249[.]49
+# Payload delivery: IPs (1)
 5[.]230[.]54[.]41
 
-# URLs (3)
+# Payload delivery: URLs (3)
 hxxp://40[.]124[.]169[.]27/dl.php?f=NotaFiscal...&k=nfe_valid_access_key_2026_secure
 hxxp://5[.]230[.]249[.]49/dl.php?f=cresol.exe&k=chave_tecl_cresol
 hxxp://5[.]230[.]249[.]49/dl.php?f=payed.exe

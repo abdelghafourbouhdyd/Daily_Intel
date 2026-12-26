@@ -1,36 +1,52 @@
 # Campaign: The extension you never installed: KREMLIN forges Chrome's own integrity checks to steal banking sessions
 # Source: Elastic Security Labs
 # Published: 2026-09-14
+# Malware / actor: KREMLIN, REF9334, PULSAR, REMCOS
 
 # Reference
 https://www.elastic.co/security-labs/threat-command/malicious-browser-extension-kremlin-banking-malware
 
-# Domains (23)
+# C2: Domains (5)
+californicationdetroit[.]com
+graph[.]checkeligibitily[.]workers[.]dev
+luizestrelhashapr[.]online
+volmira[.]site
+zaviro[.]online
+
+# C2: URLs (3)
+hxxps://connection[.]upgradeonline[.]site
+hxxps://graph[.]checkeligibitily[.]workers[.]dev/x01aab878f25420380b3?op=98d8049e-804f-11f1-b79f-ae3a8bb85d01
+hxxps://zaviro[.]online//api/v1/fingerprint
+
+# Payload delivery: Domains (1)
+granderevolucao[.]store
+
+# Payload delivery: URLs (1)
+hxxps://codecaudiog[.]site/generate?domain=codecvideowin.online&payload=991589b0-4cc9-11f0-b9f4-1402ec3d56f0&prefix=NF&prefix_count=10&output=base64
+
+# Exfiltration: URLs (1)
+hxxps://volmira[.]site//api/savecreds
+
+# Role not stated: Domains (17)
 acrobat-updater[.]com
 affordableonline[.]online
-californicationdetroit[.]com
 cheapzone[.]space
 codecaudiog[.]site
 codecvideowin[.]online
 cremeb[.]com
 donalurdesconfeitos[.]site
 find-postman[.]ddesdokww[.]workers[.]dev
-granderevolucao[.]store
-graph[.]checkeligibitily[.]workers[.]dev
 harialurdes[.]site
 lojinhadaana[.]org
 lojinhadoluiz[.]online
-luizestrelhashapr[.]online
 marialurdes[.]site
 mysterylink[.]xyz
 orange-sun-195a[.]checkeligibitily[.]workers[.]dev
 quirkyclub[.]club
 seguranca[.]versionnova[.]site
 version[.]checkeligibitily[.]workers[.]dev
-volmira[.]site
-zaviro[.]online
 
-# IPs (15)
+# Role not stated: IPs (15)
 104[.]219[.]250[.]37
 144[.]172[.]112[.]239
 176[.]98[.]187[.]47
@@ -47,20 +63,15 @@ zaviro[.]online
 72[.]251[.]7[.]23
 88[.]99[.]149[.]241
 
-# URLs (13)
+# Role not stated: URLs (8)
 hxxps://acrobat-updater[.]com/api/v2/acrobat/latest
 hxxps://acrobat-updater[.]com/generate
 hxxps://codecaudiog[.]site/87b76a60ba7c474dbf8f689df2808e1a?payload=f1d7b074-b81f-11ef-a763-1402ec3d56f0
-hxxps://codecaudiog[.]site/generate?domain=codecvideowin.online&payload=991589b0-4cc9-11f0-b9f4-1402ec3d56f0&prefix=NF&prefix_count=10&output=base64
 hxxps://codecvideowin[.]online/af15d5f?p=991589b0-4cc9-11f0-b9f4-1402ec3d56f0
 hxxps://codecvideowin[.]online/f9e95a1e1fa3f3aebfc802c6c8e6a2eb
-hxxps://connection[.]upgradeonline[.]site
-hxxps://graph[.]checkeligibitily[.]workers[.]dev/x01aab878f25420380b3?op=98d8049e-804f-11f1-b79f-ae3a8bb85d01
 hxxps://orange-sun-195a[.]checkeligibitily[.]workers[.]dev
-hxxps://volmira[.]site//api/savecreds
 hxxps://volmira[.]site/api/ext/version
 hxxps://volmira[.]site/api/ext?p=98d8049e-804f-11f1-b79f-ae3a8bb85d01
-hxxps://zaviro[.]online//api/v1/fingerprint
 
 # File hashes (35)
 05ddd2131556d71352f5a10213fb1705b81dbd8d2f86fbe528a8a4be1de7d2e9

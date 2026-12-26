@@ -1,11 +1,12 @@
 # Campaign: Helpdesk Hijackers: Teams Vishing, Quick Assist, and GoGRPC Backdoor
 # Source: Zscaler ThreatLabz
 # Published: 2026-07-27
+# Malware / actor: GoGRPC, BlindDoor, RevSocket, PyGRPC
 
 # Reference
 https://www.zscaler.com/blogs/security-research/helpdesk-hijackers-teams-vishing-quick-assist-and-gogrpc-backdoor
 
-# Domains (1)
+# Payload delivery: Domains (1)
 re102[.]fastwinnow[.]com
 
 # File hashes (11)

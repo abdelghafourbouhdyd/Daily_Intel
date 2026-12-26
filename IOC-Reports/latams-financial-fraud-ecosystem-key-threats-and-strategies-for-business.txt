@@ -1,21 +1,26 @@
 # Campaign: LATAM’s Financial Fraud Ecosystem: Key Threats and Strategies for Business Protection
 # Source: ANY.RUN
 # Published: 2026-11-24
+# Malware / actor: Grandoreiro, Mispadu
 
 # Reference
 https://any.run/cybersecurity-blog/latams-financial-fraud/
 
-# Domains (8)
+# C2: Domains (1)
+reliablelifecure[.]com
+
+# Payload delivery: IPs (1)
+62[.]60[.]226[.]159
+
+# Role not stated: Domains (7)
 2026pdf[.]com
 bioanalisemaracaju[.]com[.]br
 charlie[.]stufftoread[.]com
 clinicadoutor10[.]com[.]br
 impdocw[.]com
 otxsmart[.]com
-reliablelifecure[.]com
 santacasabarbacena[.]com[.]br
 
-# IPs (3)
+# Role not stated: IPs (2)
 13[.]222[.]157[.]107
-62[.]60[.]226[.]159
 64[.]89[.]163[.]22

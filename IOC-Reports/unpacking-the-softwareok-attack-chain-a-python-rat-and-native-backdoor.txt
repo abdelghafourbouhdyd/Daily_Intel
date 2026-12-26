@@ -5,23 +5,27 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
 
-# Domains (3)
-c1a2[.]top
-cloudfronts[.]top
-mail[.]c1a2[.]top
-
-# IPs (7)
-47[.]238[.]130[.]37
-47[.]238[.]204[.]139
-47[.]238[.]75[.]255
+# C2: IPs (4)
 47[.]239[.]64[.]37
 8[.]210[.]203[.]136
 8[.]210[.]20[.]147
 8[.]210[.]69[.]51
 
-# URLs (2)
+# Payload delivery: Domains (2)
+c1a2[.]top
+mail[.]c1a2[.]top
+
+# Payload delivery: URLs (2)
 hxxps://mail[.]c1a2[.]top/dl/7zr.exe
 hxxps://mail[.]c1a2[.]top/dl/dsv2_py39_agent.7z
+
+# Role not stated: Domains (1)
+cloudfronts[.]top
+
+# Role not stated: IPs (3)
+47[.]238[.]130[.]37
+47[.]238[.]204[.]139
+47[.]238[.]75[.]255
 
 # File hashes (28)
 1b7b7947527a05f0fae268b16894440549c2dd512d421a06960e27b5fb1d5fa0

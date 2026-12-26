@@ -1,11 +1,12 @@
 # Campaign: Beyond Lazarus: How North Korea Organizes Its Cyber Operations
 # Source: Sekoia TDR
 # Published: 2026-08-31
+# Malware / actor: Lazarus, Contagious Interview
 
 # Reference
 https://www.sekoia.com/blog/beyond-lazarus-organization-of-dprk-cyber-capabilities
 
-# IPs (13)
+# Role not stated: IPs (13)
 103[.]214[.]44[.]138
 167[.]88[.]61[.]117
 185[.]135[.]76[.]89

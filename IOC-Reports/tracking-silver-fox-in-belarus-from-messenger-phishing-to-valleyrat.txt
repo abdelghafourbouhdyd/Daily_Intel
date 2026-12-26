@@ -1,17 +1,20 @@
 # Campaign: Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT
 # Source: Kaspersky Securelist
 # Published: 2026-12-15
+# Malware / actor: ValleyRAT, Silver Fox
 
 # Reference
 https://securelist.com/tr/valleyrat-targets-belarus/122281/
 
-# IPs (4)
-134[.]122[.]128[.]145
+# C2: IPs (2)
 134[.]122[.]130[.]202
 137[.]220[.]155[.]23
+
+# Payload delivery: IPs (2)
+134[.]122[.]128[.]145
 82[.]23[.]246[.]75
 
-# URLs (1)
+# Payload delivery: URLs (1)
 hxxps://gitee[.]com/standar/plug-in-2/raw/master/QQGame.exe
 
 # File hashes (16)

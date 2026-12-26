@@ -5,7 +5,7 @@
 # Reference
 https://www.cloudsek.com/blog/fake-card-service-android-apps-target-indian-bank-customers
 
-# URLs (2)
+# C2: URLs (2)
 hxxps://raw[.]githubusercontent[.]com/shivanisharma35745/mdevonabhikolmic/refs/heads/main/bopmsderwkomdg.json
 hxxps://raw[.]githubusercontent[.]com/shivanisharma35745/ondevmdponhdvfg/refs/heads/main/vgfderobnhgfr.json
 

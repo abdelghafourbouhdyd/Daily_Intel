@@ -1,12 +1,12 @@
 # Campaign: Bandwidth-Sharing App Can Turn Employee Devices Into Gateways to Internal Networks
 # Source: Silent Push
 # Published: 2026-09-22
+# Malware / actor: Peer2Profit
 
 # Reference
 https://cybersecuritynews.com/bandwidth-sharing-app/#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=bandwidth-sharing-app-can-turn-employee-devices-into-gateways-to-internal-networks
 
-# IPs (37)
-135[.]181[.]73[.]138
+# C2: IPs (34)
 137[.]74[.]6[.]101
 137[.]74[.]7[.]212
 139[.]99[.]64[.]101
@@ -18,7 +18,6 @@ https://cybersecuritynews.com/bandwidth-sharing-app/#new_tab?utm_source=rss&utm_
 147[.]135[.]199[.]160
 147[.]135[.]199[.]185
 147[.]135[.]199[.]186
-162[.]19[.]83[.]163
 172[.]241[.]25[.]105
 172[.]241[.]25[.]106
 172[.]241[.]25[.]107
@@ -42,6 +41,10 @@ https://cybersecuritynews.com/bandwidth-sharing-app/#new_tab?utm_source=rss&utm_
 54[.]38[.]210[.]140
 54[.]38[.]210[.]145
 54[.]38[.]210[.]150
+
+# Role not stated: IPs (3)
+135[.]181[.]73[.]138
+162[.]19[.]83[.]163
 94[.]130[.]135[.]167
 
 # File hashes (4)

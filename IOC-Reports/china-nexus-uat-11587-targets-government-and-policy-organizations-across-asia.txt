@@ -1,11 +1,32 @@
 # Campaign: China-nexus UAT-11587 targets government and policy organizations across Asia with Antino backdoor
 # Source: Cisco Talos
 # Published: 2026-09-30
+# Malware / actor: UAT-11587, Antino
 
 # Reference
 https://blog.talosintelligence.com/china-nexus-uat-11587-targets-government-and-policy-organizations-across-asia-with-antino-backdoor/
 
-# Domains (19)
+# Payload delivery: URLs (18)
+hxxps://microsoft-flash[.]com/download/flashcenter_pp_ax_install_en.exe
+hxxps://my-662ylt3w[.]pages[.]dev/Institutional_Disciplinary_Action_Report_May_2026.hta
+hxxps://my-662ylt3w[.]pages[.]dev/Institutional_Disciplinary_Action_Report_May_2026.wsf
+hxxps://my-6g16qsfe[.]pages[.]dev/the%20May%2027%20inauguration%20of%20the%20TPiE.hta
+hxxps://my-6g16qsfe[.]pages[.]dev/the%20May%2027%20inauguration%20of%20the%20TPiE.wsf
+hxxps://my-goq6xmbm[.]pages[.]dev/Tehran_Bilateral_Summit_Proceedings_May2026.hta
+hxxps://my-goq6xmbm[.]pages[.]dev/Tehran_Bilateral_Summit_Proceedings_May2026.wsf
+hxxps://my-h3qli6kq[.]pages[.]dev/CrossBorder_Repression_Seminar_Agenda.hta
+hxxps://my-h3qli6kq[.]pages[.]dev/CrossBorder_Repression_Seminar_Agenda.wsf
+hxxps://my-sv7c1fzs[.]pages[.]dev/Extravaganza%20Latin%20Carnival.hta
+hxxps://my-sv7c1fzs[.]pages[.]dev/Extravaganza%20Latin%20Carnival.wsf
+hxxps://my-u0up9qri[.]pages[.]dev/UO%20-C-DAC%20%281%29.hta
+hxxps://my-u0up9qri[.]pages[.]dev/UO%20-C-DAC%20%281%29.wsf
+hxxps://my-vtsdod2n[.]pages[.]dev/Extravaganza%20Latin%20Carnival%20post%20copy.hta
+hxxps://my-vtsdod2n[.]pages[.]dev/Extravaganza%20Latin%20Carnival%20post%20copy.wsf
+hxxps://my-wgoxp32b[.]pages[.]dev/Internal_Review_Dossier_0520.hta
+hxxps://my-wgoxp32b[.]pages[.]dev/Internal_Review_Dossier_0520.wsf
+hxxps://www[.]wps-cn[.]com/downloads/flashcenter_pp_ax_install_en.exe
+
+# Role not stated: Domains (19)
 d2nq35tel3ucuo[.]cloudfront[.]net
 d32tpl7xt7175h[.]cloudfront[.]net
 microsoft-flash[.]com
@@ -26,10 +47,10 @@ pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev
 wps-cn[.]com
 www[.]wps-cn[.]com
 
-# IPs (1)
+# Role not stated: IPs (1)
 103[.]27[.]110[.]220
 
-# URLs (68)
+# Role not stated: URLs (50)
 hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/4oyE4n4ozLQ0.log
 hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/LtVGUSsyUTDA.log
 hxxp://d2nq35tel3ucuo[.]cloudfront[.]net/TzzyYlYnJ40Z.log
@@ -55,23 +76,6 @@ hxxp://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/kVFPxm1uAjOY
 hxxps://d2nq35tel3ucuo[.]cloudfront[.]net/9q9OlLKCm0an2ct1.js
 hxxps://d2nq35tel3ucuo[.]cloudfront[.]net/HsOw0YU9s11dxyr1.txt
 hxxps://d2nq35tel3ucuo[.]cloudfront[.]net/LwqPW64Xl0ti3q7s.txt
-hxxps://microsoft-flash[.]com/download/flashcenter_pp_ax_install_en.exe
-hxxps://my-662ylt3w[.]pages[.]dev/Institutional_Disciplinary_Action_Report_May_2026.hta
-hxxps://my-662ylt3w[.]pages[.]dev/Institutional_Disciplinary_Action_Report_May_2026.wsf
-hxxps://my-6g16qsfe[.]pages[.]dev/the%20May%2027%20inauguration%20of%20the%20TPiE.hta
-hxxps://my-6g16qsfe[.]pages[.]dev/the%20May%2027%20inauguration%20of%20the%20TPiE.wsf
-hxxps://my-goq6xmbm[.]pages[.]dev/Tehran_Bilateral_Summit_Proceedings_May2026.hta
-hxxps://my-goq6xmbm[.]pages[.]dev/Tehran_Bilateral_Summit_Proceedings_May2026.wsf
-hxxps://my-h3qli6kq[.]pages[.]dev/CrossBorder_Repression_Seminar_Agenda.hta
-hxxps://my-h3qli6kq[.]pages[.]dev/CrossBorder_Repression_Seminar_Agenda.wsf
-hxxps://my-sv7c1fzs[.]pages[.]dev/Extravaganza%20Latin%20Carnival.hta
-hxxps://my-sv7c1fzs[.]pages[.]dev/Extravaganza%20Latin%20Carnival.wsf
-hxxps://my-u0up9qri[.]pages[.]dev/UO%20-C-DAC%20%281%29.hta
-hxxps://my-u0up9qri[.]pages[.]dev/UO%20-C-DAC%20%281%29.wsf
-hxxps://my-vtsdod2n[.]pages[.]dev/Extravaganza%20Latin%20Carnival%20post%20copy.hta
-hxxps://my-vtsdod2n[.]pages[.]dev/Extravaganza%20Latin%20Carnival%20post%20copy.wsf
-hxxps://my-wgoxp32b[.]pages[.]dev/Internal_Review_Dossier_0520.hta
-hxxps://my-wgoxp32b[.]pages[.]dev/Internal_Review_Dossier_0520.wsf
 hxxps://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/7ChyKauxbnuftp68.js
 hxxps://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/AcPP9fCvdjztmho8.txt
 hxxps://pub-0173d1566dcd4fd49fa25f11f14bfe4c[.]r2[.]dev/KOOOT4a76st012bx.txt
@@ -97,7 +101,6 @@ hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/hjgzBskgGatherOsState.ex
 hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/hjgzBskgOsGather.dat.ael
 hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/hjgzBskgslc.dll.iwq
 hxxps://pub-abfa7742e315485a98a5fafd6dbfb68e[.]r2[.]dev/wyLwwCu43j1wf2pg.js
-hxxps://www[.]wps-cn[.]com/downloads/flashcenter_pp_ax_install_en.exe
 
 # File hashes (65)
 0173d1566dcd4fd49fa25f11f14bfe4c

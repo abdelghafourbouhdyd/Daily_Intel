@@ -1,15 +1,18 @@
 # Campaign: Caught in 4K: The Gentlemen Files
 # Source: CloudSEK
 # Published: 2026-10-05
+# Malware / actor: The Gentlemen, Azazel
 
 # Reference
 https://www.cloudsek.com/blog/caught-in-4k-the-gentlemen-files
 
-# Domains (1)
+# C2: Domains (1)
 forgitlab[.]com
 
-# IPs (4)
+# C2: IPs (3)
 141[.]95[.]252[.]30
 162[.]220[.]163[.]26
 23[.]236[.]169[.]183
+
+# Exfiltration: IPs (1)
 66[.]179[.]30[.]155

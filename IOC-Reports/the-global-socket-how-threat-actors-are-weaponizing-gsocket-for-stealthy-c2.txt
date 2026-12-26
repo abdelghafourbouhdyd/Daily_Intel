@@ -6,7 +6,7 @@
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/
 
-# URLs (1)
+# Payload delivery: URLs (1)
 hxxps://gsgg[.]b-cdn[.]net/bin/gs-netcat_mini-linux-x86_64
 
 # File hashes (4)

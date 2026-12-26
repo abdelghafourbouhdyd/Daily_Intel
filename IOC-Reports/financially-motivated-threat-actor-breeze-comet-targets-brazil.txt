@@ -1,6 +1,7 @@
 # Campaign: Financially Motivated Threat Actor BREEZE COMET Targets Brazil
 # Source: Google Threat Intelligence (Mandiant)
 # Published: 2026-09-01
+# Malware / actor: BREEZE COMET
 
 # Reference
 https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/

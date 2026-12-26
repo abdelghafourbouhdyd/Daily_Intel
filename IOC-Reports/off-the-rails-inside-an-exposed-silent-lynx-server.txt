@@ -1,20 +1,23 @@
 # Campaign: Off the Rails: Inside an Exposed Silent Lynx Server
 # Source: CloudSEK
 # Published: 2026-11-11
+# Malware / actor: Silent Lynx
 
 # Reference
 https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server
 
-# Domains (1)
+# C2: Domains (1)
 foreverpeace[.]ru
 
-# IPs (2)
-134[.]17[.]14[.]24
+# Payload delivery: IPs (1)
 89[.]125[.]213[.]123
 
-# URLs (2)
+# Payload delivery: URLs (2)
 hxxp://89[.]125[.]213[.]123:8080/P.ps1
 hxxp://89[.]125[.]213[.]123:8080/decoy.pdf
+
+# Role not stated: IPs (1)
+134[.]17[.]14[.]24
 
 # File hashes (9)
 19b68e504e1512dc19feef6b1da0f67f876191a937fdcd64ffb965c12d1f0bf0

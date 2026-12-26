@@ -1,11 +1,12 @@
 # Campaign: Untracked Nightmares: The Threats Hiding Behind Commodity Infrastructure
 # Source: Unit 42
 # Published: 2026-09-09
+# Malware / actor: CL-CRI-1171, ARKTunnel, Docro Hijacker
 
 # Reference
 https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/
 
-# Domains (311)
+# Role not stated: Domains (311)
 aa[.]amazingshield[.]xyz
 achievershelf[.]space
 activitymeal[.]space
@@ -318,7 +319,7 @@ yardvalue[.]cfd
 zephyrhall[.]cfd
 zippyfiles[.]net
 
-# URLs (3)
+# Role not stated: URLs (3)
 hxxp://aa[.]amazingshield[.]xyz/33244556546.py
 hxxps://stryper[.]info/aa.js
 hxxps://stryper[.]info/t.ps1

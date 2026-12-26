@@ -1,13 +1,16 @@
 # Campaign: Analysis of Wpcdoor Attack Cases Spread via Korea-Based DVR Management Software
 # Source: AhnLab ASEC
 # Published: 2026-11-05
+# Malware / actor: Wpcdoor
 
 # Reference
 https://asec.ahnlab.com/en/96477/
 
-# IPs (3)
-144[.]172[.]116[.]37
+# C2: IPs (1)
 172[.]86[.]127[.]14
+
+# Role not stated: IPs (2)
+144[.]172[.]116[.]37
 172[.]86[.]127[.]89
 
 # File hashes (6)

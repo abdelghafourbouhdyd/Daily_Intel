@@ -5,36 +5,36 @@
 # Reference
 https://securelist.com/python-pickle-exploitation/122317/
 
-# Domains (2)
-tog[.]re
-xj39k2update[.]pythonanywhere[.]com
-
-# IPs (16)
-114[.]116[.]227[.]194
-125[.]34[.]198[.]147
+# C2: IPs (5)
 128[.]204[.]218[.]63
 136[.]243[.]156[.]104
 136[.]243[.]156[.]120
-155[.]94[.]155[.]111
 192[.]248[.]1[.]167
+91[.]185[.]189[.]19
+
+# Payload delivery: Domains (2)
+tog[.]re
+xj39k2update[.]pythonanywhere[.]com
+
+# Payload delivery: IPs (10)
+114[.]116[.]227[.]194
+125[.]34[.]198[.]147
+155[.]94[.]155[.]111
 20[.]239[.]69[.]211
 217[.]76[.]63[.]67
 42[.]193[.]97[.]228
-43[.]156[.]213[.]200
 47[.]105[.]186[.]146
 47[.]112[.]242[.]70
 49[.]234[.]67[.]167
 5[.]78[.]73[.]122
-91[.]185[.]189[.]19
 
-# URLs (15)
+# Payload delivery: URLs (14)
 hxxp://114[.]116[.]227[.]194:10000/1.txt
 hxxp://125[.]34[.]198[.]147/XYFf
 hxxp://155[.]94[.]155[.]111:81/private/manager
 hxxp://20[.]239[.]69[.]211:8001/test.html
 hxxp://217[.]76[.]63[.]67:81/private/manager
 hxxp://42[.]193[.]97[.]228/shellcode.txt
-hxxp://43[.]156[.]213[.]200:8899/u6rs/mr3045/cb?m=MARK&calc=42×101
 hxxp://47[.]105[.]186[.]146:8080/shell.txt
 hxxp://47[.]112[.]242[.]70/code.txt
 hxxp://49[.]234[.]67[.]167/d41d8cd98f00b204e9800998ecf8427e.html
@@ -43,6 +43,12 @@ hxxp://8[.]140[.]31[.]4/a.html
 hxxp://xj39k2update[.]pythonanywhere[.]com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai
 hxxps://eozlys11waso3oz[.]m[.]pipedream[.]net
 hxxps://tog[.]re/shuuush
+
+# Role not stated: IPs (1)
+43[.]156[.]213[.]200
+
+# Role not stated: URLs (1)
+hxxp://43[.]156[.]213[.]200:8899/u6rs/mr3045/cb?m=MARK&calc=42×101
 
 # File hashes (35)
 00d3e394a6772d1ce995cf144b253773

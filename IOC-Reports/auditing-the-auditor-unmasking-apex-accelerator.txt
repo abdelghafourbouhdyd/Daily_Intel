@@ -1,38 +1,47 @@
 # Campaign: Auditing the auditor: Unmasking Apex Accelerator
 # Source: Elastic Security Labs
 # Published: 2026-10-12
+# Malware / actor: REF8801
 
 # Reference
 https://www.elastic.co/security-labs/threat-command/apex-accelerator-malicious-npm-packages
 
-# Domains (14)
-0auth-chromium[.]com
+# C2: Domains (2)
+ccmihr[.]com
+vrf[.]apexaccs[.]org
+
+# C2: URLs (5)
+hxxps://arena[.]apexaccs[.]org/api/copilot/mcp
+hxxps://arena[.]apexaccs[.]org/api/llm/v1
+hxxps://arena[.]apexaccs[.]org/api/llm/v1/chat/completions
+hxxps://ccmihr[.]com/macos/jquery.js
+hxxps://vrf[.]apexaccs[.]org/api/v1/vrf
+
+# Phishing: Domains (4)
 apexaccs[.]org
 arena[.]apexaccs[.]org
 arena[.]apexfdn[.]xyz
+token[.]apexaccs[.]org
+
+# Phishing: URLs (1)
+hxxps://arena[.]apexaccs[.]org/dashboard/pilot
+
+# Payload delivery: Domains (8)
+0auth-chromium[.]com
 arenapex[.]cloud
-ccmihr[.]com
 cloudmain365duo[.]top
 ehegisnightmare[.]icu
 fdn4apex[.]com
 main[.]router-apex[.]com
-token[.]apexaccs[.]org
 update[.]apex-arena-router[.]com
 verify[.]apexfdn[.]xyz
-vrf[.]apexaccs[.]org
 
-# URLs (12)
-hxxps://arena[.]apexaccs[.]org/api/copilot/mcp
-hxxps://arena[.]apexaccs[.]org/api/llm/v1
-hxxps://arena[.]apexaccs[.]org/api/llm/v1/chat/completions
-hxxps://arena[.]apexaccs[.]org/dashboard/pilot
-hxxps://ccmihr[.]com/macos/jquery.js
+# Payload delivery: URLs (6)
 hxxps://ehegisnightmare[.]icu/build/J2BkQFArlBUXf4MF/install.exe
 hxxps://ehegisnightmare[.]icu/build/nTOugj-fWWMurYHg/bludness.exe
 hxxps://main[.]router-apex[.]com/updater.sh
 hxxps://update[.]apex-arena-router[.]com/loader.sh
 hxxps://verify[.]apexfdn[.]xyz/macos/installer/terminal/interactive/bash
-hxxps://vrf[.]apexaccs[.]org/api/v1/vrf
 hxxps://www[.]dropbox[.]com/scl/fi/tbxu5vgr9l1vuw3s7rw7v/VisualStudioSetup.exe?rlkey=o6dpwfynneuxeyok7g5trtv96&st=nj5jxsoe&dl=1
 
 # File hashes (13)

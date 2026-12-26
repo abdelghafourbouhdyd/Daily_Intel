@@ -1,11 +1,12 @@
 # Campaign: Prediction Markets Emerge as a New Vertical for Traffer Teams
 # Source: Recorded Future Insikt
 # Published: 2026-10-29
+# Malware / actor: AtlasCore, PolyFucked, Magnetic Team
 
 # Reference
 https://www.recordedfuture.com/research/prediction-markets-traffer-teams
 
-# Domains (111)
+# Role not stated: Domains (111)
 4pred[.]cc
 7poly[.]icu
 apexswap[.]top
@@ -118,7 +119,7 @@ x-predict[.]cc
 zarama[.]xyz
 zevrix[.]pro
 
-# IPs (9)
+# Role not stated: IPs (9)
 158[.]94[.]209[.]19
 192[.]162[.]199[.]243
 192[.]64[.]119[.]163

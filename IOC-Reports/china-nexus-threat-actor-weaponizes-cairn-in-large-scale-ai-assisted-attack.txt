@@ -1,14 +1,15 @@
 # Campaign: China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack
 # Source: Zscaler ThreatLabz
 # Published: 2026-12-09
+# Malware / actor: SNOWLIGHT, VSHELL
 
 # Reference
 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
 
-# Domains (1)
+# C2: Domains (1)
 asdqwe[.]faoiai68[.]xyz
 
-# IPs (1)
+# C2: IPs (1)
 170[.]205[.]30[.]211
 
 # File hashes (2)

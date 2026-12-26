@@ -5,7 +5,7 @@
 # Reference
 https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/
 
-# IPs (10)
+# Role not stated: IPs (10)
 101[.]53[.]80[.]20
 103[.]248[.]148[.]84
 124[.]155[.]252[.]63
@@ -17,5 +17,5 @@ https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target
 23[.]248[.]249[.]90
 38[.]244[.]50[.]120
 
-# URLs (1)
+# Role not stated: URLs (1)
 hxxp://38[.]244[.]50[.]120:18899/.claude/CLAUDE.md

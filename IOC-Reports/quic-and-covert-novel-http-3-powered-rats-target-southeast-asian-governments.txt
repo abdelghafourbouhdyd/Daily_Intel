@@ -1,22 +1,25 @@
 # Campaign: QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments
 # Source: Unit 42
 # Published: 2026-11-16
+# Malware / actor: PerfectPioneer, KUKURAT, TGR-STA-0049
 
 # Reference
 https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/
 
-# Domains (9)
+# C2: Domains (8)
 ads-edge[.]com
 www[.]cloudflacecdn[.]com
 www[.]investigationj6[.]com
 www[.]maui-cocktailbar[.]com
 www[.]police[.]gr[.]com
-www[.]sacofficegov[.]com
 www[.]thailisting[.]net
 www[.]wkuyda[.]com
 www[.]yangon[.]it[.]com
 
-# IPs (2)
+# Role not stated: Domains (1)
+www[.]sacofficegov[.]com
+
+# Role not stated: IPs (2)
 27[.]254[.]164[.]209
 27[.]254[.]164[.]212
 

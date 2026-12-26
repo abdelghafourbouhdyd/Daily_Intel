@@ -1,11 +1,12 @@
 # Campaign: Mirage2FA Hijacks Companies’ Microsoft 365 Sessions, with Over 4K Victims in the US
 # Source: ANY.RUN
 # Published: 2026-08-18
+# Malware / actor: Mirage2FA
 
 # Reference
 https://any.run/cybersecurity-blog/mirage2fa-phishing-targets-us-companies/
 
-# Domains (65)
+# Role not stated: Domains (65)
 adp[.]pslcertlive[.]site
 ans[.]rsxbenefits[.]com
 ari[.]vslbertlive[.]info
@@ -72,7 +73,7 @@ wectech[.]store
 wes[.]cadsta[.]online
 zectech[.]store
 
-# IPs (23)
+# Role not stated: IPs (23)
 139[.]28[.]36[.]38
 141[.]95[.]59[.]233
 146[.]70[.]195[.]104

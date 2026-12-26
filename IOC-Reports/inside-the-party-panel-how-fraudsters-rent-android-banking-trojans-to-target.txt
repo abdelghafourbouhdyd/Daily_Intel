@@ -1,19 +1,22 @@
 # Campaign: Inside the ‘Party’ Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers
 # Source: CloudSEK
 # Published: 2026-11-20
+# Malware / actor: Party
 
 # Reference
 https://www.cloudsek.com/blog/inside-party-panel-android-banking-trojan-targeting-indian-banks
 
-# Domains (2)
+# C2: Domains (2)
 node3[.]sanaminfotech[.]online
 sanaminfotech[.]online
 
-# IPs (2)
+# C2: IPs (1)
 103[.]129[.]96[.]11
+
+# Phishing: IPs (1)
 103[.]151[.]199[.]22
 
-# URLs (1)
+# Phishing: URLs (1)
 hxxp://103[.]151[.]199[.]22:8080
 
 # File hashes (3)

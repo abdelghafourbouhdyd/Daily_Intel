@@ -1,11 +1,12 @@
 # Campaign: Kimsuky Attacks Targeting Japanese Organizations in 2026
 # Source: JPCERT/CC
 # Published: 2026-12-08
+# Malware / actor: Kimsuky
 
 # Reference
 https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html
 
-# IPs (6)
+# Role not stated: IPs (6)
 103[.]65[.]234[.]235
 103[.]77[.]242[.]187
 124[.]46[.]130[.]180
@@ -13,7 +14,7 @@ https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html
 160[.]187[.]147[.]119
 85[.]155[.]224[.]121
 
-# URLs (1)
+# Role not stated: URLs (1)
 hxxps://gitlab[.]com/kickball12/bahubali/
 
 # File hashes (13)

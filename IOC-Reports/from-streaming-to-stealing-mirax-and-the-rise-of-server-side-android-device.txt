@@ -1,11 +1,12 @@
 # Campaign: From Streaming to Stealing: Mirax and the Rise of Server-side Android Device Takeover in META
 # Source: Group-IB
 # Published: 2026-11-05
+# Malware / actor: Mirax
 
 # Reference
 https://www.group-ib.com/blog/mirax-android-device-takeover-rat/
 
-# Domains (2)
+# Role not stated: Domains (2)
 kenobuias[.]com
 oscofneuid[.]com
 

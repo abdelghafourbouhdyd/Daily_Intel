@@ -2,25 +2,34 @@
 # Source: Microsoft Threat Intelligence
 # Published: 2026-09-30
 # CVEs mentioned: CVE-2026-73570
+# Malware / actor: zimclient2, zimdown2
 
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/09/30/unauthenticated-command-injection-on-internet-facing-mail-servers-tracking-cve-2026-73570/
 
-# Domains (7)
-bypass[.]eu[.]org
-mexico-cashpay-test[.]s3[.]dualstack[.]mx-central-1[.]amazonaws[.]com
+# C2: Domains (3)
 psk1zim[.]abrdns[.]com
 tls[.]psk1zim[.]abrdns[.]com
-transzimbra[.]linkpc[.]net
 wslogzimbra[.]linkpc[.]net
-wsweb03[.]blob[.]core[.]windows[.]net
 
-# IPs (5)
-117[.]107[.]25[.]243
+# C2: IPs (4)
 192[.]255[.]193[.]111
 193[.]42[.]40[.]135
 3[.]209[.]137[.]175
 45[.]32[.]30[.]235
+
+# Payload delivery: Domains (2)
+mexico-cashpay-test[.]s3[.]dualstack[.]mx-central-1[.]amazonaws[.]com
+transzimbra[.]linkpc[.]net
+
+# Payload delivery: IPs (1)
+117[.]107[.]25[.]243
+
+# Exfiltration: Domains (1)
+wsweb03[.]blob[.]core[.]windows[.]net
+
+# Role not stated: Domains (1)
+bypass[.]eu[.]org
 
 # File hashes (9)
 22ef852f6ebc39ee71235b90648b4b200b385c47d25c79545986493f8c70db69

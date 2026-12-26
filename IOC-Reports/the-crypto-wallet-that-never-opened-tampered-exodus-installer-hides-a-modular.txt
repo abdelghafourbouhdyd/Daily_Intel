@@ -5,7 +5,16 @@
 # Reference
 https://www.huntress.com/blog/exodus-crypto-wallet-installer-rat
 
-# Domains (46)
+# C2: URLs (1)
+hxxps://lgapistorage123[.]table[.]core[.]windows[.]net/Tables
+
+# Payload delivery: Domains (1)
+us05[.]org
+
+# Payload delivery: IPs (1)
+35[.]212[.]159[.]20
+
+# Role not stated: Domains (45)
 api[.]27inbarbadostours[.]com
 api[.]504guaratv[.]com
 api[.]b2compages[.]com
@@ -51,13 +60,6 @@ static[.]premios-king[.]com
 static[.]suplenation[.]com
 static[.]trythecrowdmakers[.]com
 static[.]turboleadslab[.]com
-us05[.]org
-
-# IPs (1)
-35[.]212[.]159[.]20
-
-# URLs (1)
-hxxps://lgapistorage123[.]table[.]core[.]windows[.]net/Tables
 
 # File hashes (8)
 2f47cfbb13f7a8a2d30d287f4ddd974fabea6762ad9781d438eb53da41b4582d

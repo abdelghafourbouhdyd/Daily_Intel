@@ -2,22 +2,29 @@
 # Source: ESET WeLiveSecurity
 # Published: 2026-12-17
 # CVEs mentioned: CVE-2026-43499, CVE-2026-43284, CVE-2025-43520
+# Malware / actor: GhostBroker, DarkSwordBroker
 
 # Reference
 https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/
 
-# Domains (6)
+# C2: Domains (3)
 a[.]168[.]bot
 admin[.]168[.]bot
-api[.]auroraex[.]top
-auroraex[.]info
-chat[.]auroraex[.]net
 relay[.]168[.]bot
 
-# IPs (2)
+# C2: IPs (2)
 82[.]21[.]80[.]108
 82[.]21[.]81[.]164
 
-# URLs (2)
-hxxps://auroraex[.]info/download.html
+# Phishing: Domains (2)
+api[.]auroraex[.]top
+chat[.]auroraex[.]net
+
+# Phishing: URLs (1)
 hxxps://chat[.]auroraex[.]net/chat.html
+
+# Payload delivery: Domains (1)
+auroraex[.]info
+
+# Payload delivery: URLs (1)
+hxxps://auroraex[.]info/download.html

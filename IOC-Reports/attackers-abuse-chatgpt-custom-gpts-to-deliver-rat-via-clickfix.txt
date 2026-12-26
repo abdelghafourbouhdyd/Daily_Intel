@@ -5,13 +5,13 @@
 # Reference
 https://www.huntress.com/blog/chatgpt-custom-gpts-clickfix-rat
 
-# IPs (2)
-45[.]140[.]205[.]28
-96[.]62[.]224[.]81
-
-# URLs (2)
+# Phishing: URLs (2)
 hxxps://chatgpt[.]com/g/g-6ab595ad6554819181b686d4876efb80-plus-5-6
 hxxps://chatgpt[.]com/g/g-6ab6ba039440819185ed491740b11cf8-plus-5-6
+
+# Payload delivery: IPs (2)
+45[.]140[.]205[.]28
+96[.]62[.]224[.]81
 
 # File hashes (18)
 0457414c4504b70115798eee9c8384a8bf9e793461ffb2e0661a6dcc6ed4809f

@@ -1,13 +1,12 @@
 # Campaign: Inside a multi stage toll fraud operation targeting Poland
 # Source: CERT Polska
 # Published: 2026-09-23
+# Malware / actor: AqMu
 
 # Reference
 https://cert.pl/en/posts/2026/09/tollfraud-analysis/
 
-# Domains (35)
-ablefee[.]wiki
-aff[.]odyss[.]club
+# C2: Domains (21)
 api[.]appbhwljk[.]com
 api[.]bcvsri[.]link
 api[.]dokersxxnv[.]click
@@ -29,20 +28,8 @@ api[.]trixbn[.]link
 api[.]uhsbxh[.]link
 api[.]vamko[.]click
 api[.]yandeb[.]link
-atemobi[.]com
-auezon[.]com
-banana66[.]fuse-cloud[.]com
-century-mobile[.]com
-l21smh2x[.]com
-lp[.]ooxxporn[.]net
-msg[.]fastcleaa[.]link
-nfaoh[.]com
-nmx4e6qj[.]com
-pl[.]mygold[.]click
-ua[.]forward-tv[.]net
-x[.]euono[.]com
 
-# IPs (30)
+# C2: IPs (28)
 129[.]226[.]172[.]250
 43[.]106[.]56[.]154
 43[.]106[.]58[.]250
@@ -50,13 +37,11 @@ x[.]euono[.]com
 43[.]111[.]41[.]104
 43[.]111[.]55[.]59
 43[.]111[.]60[.]66
-43[.]98[.]201[.]44
 47[.]245[.]84[.]227
 47[.]252[.]11[.]251
 47[.]253[.]180[.]31
 47[.]253[.]204[.]73
 47[.]253[.]250[.]144
-47[.]84[.]188[.]213
 47[.]84[.]193[.]174
 47[.]84[.]194[.]202
 47[.]84[.]57[.]5
@@ -74,16 +59,42 @@ x[.]euono[.]com
 47[.]90[.]139[.]92
 8[.]219[.]222[.]81
 
-# URLs (11)
+# C2: URLs (5)
 hxxp://47[.]84[.]194[.]202/asnvoycs
 hxxp://47[.]84[.]77[.]127/A2W80jUc
 hxxp://47[.]84[.]77[.]127/E8m72HOs
 hxxp://47[.]84[.]77[.]127/a3b1c2de
 hxxps://api[.]tehsnb[.]link/sabd/mckd
-hxxps://auezon[.]com/QgybEYAV?aff_sub2=10447&aff_sub3=3501-245651-0
+
+# Phishing: Domains (1)
+pl[.]mygold[.]click
+
+# Payload delivery: URLs (2)
 hxxps://boitim[.]oss-eu-west-2[.]aliyuncs[.]com/taoxe
-hxxps://nmx4e6qj[.]com/bV1p5aXg?campaign=10375&sub_aff=5063176325&sub_aff3=EZ
 hxxps://tuonew[.]oss-me-east-1[.]aliyuncs[.]com/aqmu2155
+
+# Role not stated: Domains (13)
+ablefee[.]wiki
+aff[.]odyss[.]club
+atemobi[.]com
+auezon[.]com
+banana66[.]fuse-cloud[.]com
+century-mobile[.]com
+l21smh2x[.]com
+lp[.]ooxxporn[.]net
+msg[.]fastcleaa[.]link
+nfaoh[.]com
+nmx4e6qj[.]com
+ua[.]forward-tv[.]net
+x[.]euono[.]com
+
+# Role not stated: IPs (2)
+43[.]98[.]201[.]44
+47[.]84[.]188[.]213
+
+# Role not stated: URLs (4)
+hxxps://auezon[.]com/QgybEYAV?aff_sub2=10447&aff_sub3=3501-245651-0
+hxxps://nmx4e6qj[.]com/bV1p5aXg?campaign=10375&sub_aff=5063176325&sub_aff3=EZ
 hxxps://x[.]euono[.]com/fokr/main.v2.js
 hxxps://x[.]euono[.]com/r.html?c=FR
 

@@ -1,18 +1,19 @@
 # Campaign: Disruption Targets Major Chinese-Language Phishing Kits with Japanese Focus
 # Source: Proofpoint
 # Published: 2026-10-14
+# Malware / actor: CoGUI, CoAceV, CoFish_Ws
 
 # Reference
 https://www.proofpoint.com/us/blog/threat-insight/disruption-targets-major-chinese-language-phishing-kits-japanese-focus
 
-# Domains (5)
+# Phishing: Domains (5)
 kenandy[.]shop
 lygyaou[.]com
 new-app-haixing[.]com
 paidy[.]farradae[.]com
 ylhgkj[.]com
 
-# URLs (5)
+# Phishing: URLs (5)
 hxxps://kenandy[.]shop/paidy/ubmisionsjp/
 hxxps://lygyaou[.]com/9AioLNhtdi.kumamoto-city.jp
 hxxps://new-app-haixing[.]com/1DWSd1DeDf.kumamoto-city.jp

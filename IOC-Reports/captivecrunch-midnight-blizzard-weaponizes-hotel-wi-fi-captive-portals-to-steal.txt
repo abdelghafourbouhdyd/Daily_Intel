@@ -2,22 +2,27 @@
 # Source: Zscaler ThreatLabz
 # Published: 2026-08-11
 # CVEs mentioned: CVE-2026-21509
+# Malware / actor: Midnight Blizzard, Storm-2945, ChocoShell, CornFlake
 
 # Reference
 https://www.zscaler.com/blogs/security-research/captivecrunch-midnight-blizzard-weaponizes-hotel-wi-fi-captive-portals
 
-# Domains (4)
+# C2: IPs (2)
+107[.]189[.]26[.]194
+213[.]145[.]86[.]112
+
+# Phishing: Domains (4)
 m365-owa[.]com
 ms365-device[.]com
 ms365-live[.]com
 owa-ms365[.]com
 
-# IPs (5)
-107[.]189[.]26[.]194
-213[.]145[.]86[.]112
+# Phishing: IPs (2)
 31[.]57[.]243[.]154
-38[.]146[.]28[.]132
 38[.]146[.]28[.]75
+
+# Role not stated: IPs (1)
+38[.]146[.]28[.]132
 
 # File hashes (2)
 918fa52ae45ed60ba7cc8bdc99c3cbe9ab92e0375ec31fc05d0d4513be11c593

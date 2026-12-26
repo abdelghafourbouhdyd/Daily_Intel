@@ -2,34 +2,39 @@
 # Source: CloudSEK
 # Published: 2026-10-28
 # CVEs mentioned: CVE-2023-30799
+# Malware / actor: Doorway
 
 # Reference
 https://www.cloudsek.com/blog/doorway-botnet-global-iot-router-camera-enterprise-server-attacks
 
-# Domains (2)
+# C2: IPs (3)
+176[.]98[.]182[.]21
+45[.]205[.]1[.]9
+66[.]151[.]33[.]14
+
+# Payload delivery: Domains (2)
 19z[.]in
 fd6[.]eu
 
-# IPs (15)
+# Payload delivery: IPs (6)
 151[.]243[.]11[.]210
-151[.]243[.]11[.]240
-151[.]243[.]11[.]242
-16[.]5[.]0[.]224
 16[.]5[.]0[.]225
 16[.]5[.]0[.]226
-16[.]5[.]0[.]228
-16[.]5[.]0[.]241
-176[.]98[.]182[.]21
-184[.]174[.]96[.]216
-45[.]205[.]1[.]9
 45[.]90[.]13[.]11
 45[.]90[.]13[.]169
 46[.]246[.]97[.]179
-66[.]151[.]33[.]14
 
-# URLs (2)
+# Payload delivery: URLs (2)
 hxxp://151[.]243[.]11[.]210/wtg83.ps1
 hxxp://45[.]90[.]13[.]169:8080/2mqz7
+
+# Role not stated: IPs (6)
+151[.]243[.]11[.]240
+151[.]243[.]11[.]242
+16[.]5[.]0[.]224
+16[.]5[.]0[.]228
+16[.]5[.]0[.]241
+184[.]174[.]96[.]216
 
 # File hashes (6)
 1fc4d07f44b576cfa77092c143d432cb089ce10ed38ac7559e77ae6b4c85b509

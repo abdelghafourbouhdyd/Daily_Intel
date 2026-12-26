@@ -1,11 +1,12 @@
 # Campaign: MATCHBOIL: New tricks, same old evil intentions
 # Source: ESET WeLiveSecurity
 # Published: 2026-10-08
+# Malware / actor: MATCHBOIL, UAC-0099
 
 # Reference
 https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/
 
-# IPs (2)
+# C2: IPs (2)
 64[.]95[.]10[.]223
 64[.]95[.]13[.]210
 

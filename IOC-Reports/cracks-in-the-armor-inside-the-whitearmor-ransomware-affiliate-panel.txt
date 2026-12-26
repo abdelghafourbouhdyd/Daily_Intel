@@ -2,14 +2,19 @@
 # Source: CloudSEK
 # Published: 2026-12-17
 # CVEs mentioned: CVE-2025-60349
+# Malware / actor: WhiteArmor
 
 # Reference
 https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations
 
-# Domains (1)
+# Payload delivery: IPs (2)
+91[.]210[.]146[.]185
+94[.]183[.]156[.]10
+
+# Role not stated: Domains (1)
 whitearmor[.]cc
 
-# IPs (21)
+# Role not stated: IPs (19)
 108[.]176[.]195[.]237
 108[.]1[.]101[.]51
 134[.]22[.]49[.]238
@@ -26,8 +31,6 @@ whitearmor[.]cc
 71[.]52[.]24[.]90
 73[.]103[.]231[.]114
 73[.]114[.]143[.]218
-91[.]210[.]146[.]185
-94[.]183[.]156[.]10
 96[.]32[.]140[.]121
 98[.]97[.]114[.]214
 9[.]246[.]201[.]235

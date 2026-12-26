@@ -1,11 +1,12 @@
 # Campaign: Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1
 # Source: Kaspersky Securelist
 # Published: 2026-11-17
+# Malware / actor: GitDoor
 
 # Reference
 https://securelist.com/operation-shadowcloud-gitdoor/122004/
 
-# IPs (1)
+# C2: IPs (1)
 27[.]102[.]66[.]162
 
 # File hashes (14)

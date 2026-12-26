@@ -1,11 +1,12 @@
 # Campaign: AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise
 # Source: Microsoft Threat Intelligence
 # Published: 2026-10-21
+# Malware / actor: Storm-0940
 
 # Reference
 https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
 
-# IPs (6)
+# Role not stated: IPs (6)
 144[.]172[.]64[.]128
 144[.]172[.]64[.]60
 144[.]172[.]64[.]99

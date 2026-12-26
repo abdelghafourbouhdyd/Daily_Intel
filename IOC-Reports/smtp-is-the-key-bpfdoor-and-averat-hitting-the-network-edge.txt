@@ -2,16 +2,17 @@
 # Source: Rapid7 Labs
 # Published: 2026-10-02
 # CVEs mentioned: CVE-2026-63520
+# Malware / actor: BPFDoor, AVERAT, Rekoobe
 
 # Reference
 https://www.rapid7.com/blog/post/tr-smtp-is-the-key-bpfdoor-averat-hitting-the-network-edge
 
-# Domains (3)
+# C2: Domains (3)
 mx1[.]wwstifsteel[.]com
 mx[.]zxopfds[.]com
 spam[.]suwaccqi[.]com
 
-# IPs (3)
+# C2: IPs (3)
 122[.]116[.]138[.]33
 1[.]34[.]200[.]85
 59[.]125[.]211[.]65

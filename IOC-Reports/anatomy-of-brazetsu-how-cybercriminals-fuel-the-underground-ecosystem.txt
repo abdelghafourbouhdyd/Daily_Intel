@@ -1,22 +1,27 @@
 # Campaign: Anatomy of BraZetsu: How Cybercriminals Fuel the Underground Ecosystem
 # Source: Group-IB
 # Published: 2026-08-31
+# Malware / actor: BraZetsu, Exilware
 
 # Reference
 https://www.group-ib.com/blog/brazetsu-ai-enhanced-iab-marketplace/
 
-# Domains (6)
+# C2: Domains (2)
 c2[.]installscenter[.]com
-caixaentradas1boxshop[.]site
-caixaentradas1inboxshop[.]site
-infect[.]online
-infectonline[.]store
 installscenter[.]com
 
-# IPs (1)
+# Payload delivery: Domains (1)
+caixaentradas1inboxshop[.]site
+
+# Role not stated: Domains (3)
+caixaentradas1boxshop[.]site
+infect[.]online
+infectonline[.]store
+
+# Role not stated: IPs (1)
 38[.]242[.]246[.]176
 
-# URLs (3)
+# Role not stated: URLs (3)
 hxxps://pastebin[.]com/raw/9ChwVzzw
 hxxps://pastebin[.]com/raw/aF0WCxia
 hxxps://pastebin[.]com/raw/hM0nXNBP

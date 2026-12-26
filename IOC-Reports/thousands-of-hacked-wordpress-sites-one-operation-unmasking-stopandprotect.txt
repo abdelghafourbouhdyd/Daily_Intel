@@ -1,11 +1,12 @@
 # Campaign: Thousands of Hacked WordPress Sites, One Operation: Unmasking StopAndProtect
 # Source: Check Point Research
 # Published: 2026-08-18
+# Malware / actor: StopAndProtect
 
 # Reference
 https://research.checkpoint.com/2026/thousands-of-hacked-wordpress-sites-one-operation-unmasking-stopandprotect/
 
-# Domains (5)
+# C2: Domains (5)
 discherniation[.]com
 mectcalcutta[.]com
 v-k[.]com[.]ua

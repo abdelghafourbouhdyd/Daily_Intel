@@ -1,11 +1,33 @@
 # Campaign: Don’t Call Us, We’ll Call Your APIs | TraderTraitor Backdoors Resurface on Victim With No Crypto Ties
 # Source: SentinelLabs
 # Published: 2026-09-18
+# Malware / actor: TraderTraitor, FLATROOF, ROOFDECK
 
 # Reference
 https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/
 
-# Domains (29)
+# C2: Domains (3)
+grenight[.]com
+storage[.]hubpage[.]cloud
+technicais[.]sytes[.]net
+
+# C2: IPs (3)
+176[.]97[.]114[.]232
+45[.]11[.]59[.]140
+85[.]137[.]56[.]245
+
+# Payload delivery: Domains (6)
+hashicorp-aws[.]com
+hashicorp-aws[.]io
+hashicorp-terraform[.]io
+registry[.]hashicorp-aws[.]com
+registry[.]hashicorp-aws[.]io
+registry[.]hashicorp-terraform[.]io
+
+# Payload delivery: IPs (1)
+85[.]137[.]56[.]10
+
+# Role not stated: Domains (20)
 185-66-91-112[.]cprapid[.]com
 213-111-146-132[.]cprapid[.]com
 anesthesiaschool[.]com
@@ -13,19 +35,10 @@ app[.]heyhay[.]online
 dela[.]servehttp[.]com
 galaxy-royal[.]online
 game[.]galaxy-royal[.]online
-grenight[.]com
-hashicorp-aws[.]com
-hashicorp-aws[.]io
-hashicorp-terraform[.]io
 heyhay[.]online
 mactroubleshoots[.]pro
 mx01[.]galaxy-royal[.]online
 ns4[.]galaxy-royal[.]online
-registry[.]hashicorp-aws[.]com
-registry[.]hashicorp-aws[.]io
-registry[.]hashicorp-terraform[.]io
-storage[.]hubpage[.]cloud
-technicais[.]sytes[.]net
 tinklify[.]com
 update[.]heyhay[.]online
 vaimage[.]com
@@ -35,12 +48,6 @@ www[.]freehealth[.]lat
 www[.]heyhay[.]online
 www[.]mactroubleshoots[.]pro
 www[.]tinklify[.]com
-
-# IPs (4)
-176[.]97[.]114[.]232
-45[.]11[.]59[.]140
-85[.]137[.]56[.]10
-85[.]137[.]56[.]245
 
 # File hashes (5)
 02df07a173ab03b82a4fb6a08973fff8b1467f28

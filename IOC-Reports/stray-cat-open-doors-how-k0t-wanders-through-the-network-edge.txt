@@ -2,37 +2,48 @@
 # Source: Group-IB
 # Published: 2026-10-21
 # CVEs mentioned: CVE-2025-64446, CVE-2019-6693, CVE-2026-0257, CVE-2021-42278, CVE-2021-42287
+# Malware / actor: k0t
 
 # Reference
 https://www.group-ib.com/blog/stray-cat-network-edge/
 
-# Domains (6)
-agent[.]afahimsa[.]top
-alknene[.]shop
+# C2: Domains (3)
 mesh[.]buttruyen[.]com
 meshcentral[.]girydsfsggvb[.]com
 radesashar[.]com
-sthyjk[.]com
 
-# IPs (9)
-162[.]33[.]178[.]213
+# C2: IPs (4)
 168[.]100[.]11[.]99
-193[.]149[.]176[.]50
-193[.]149[.]187[.]81
-193[.]169[.]194[.]21
-193[.]24[.]123[.]162
 62[.]60[.]131[.]43
 62[.]60[.]135[.]64
 64[.]94[.]85[.]14
 
-# URLs (7)
+# C2: URLs (1)
+hxxps://64[.]94[.]85[.]14:4321/endpoint
+
+# Payload delivery: Domains (2)
+agent[.]afahimsa[.]top
+sthyjk[.]com
+
+# Payload delivery: IPs (4)
+162[.]33[.]178[.]213
+193[.]149[.]176[.]50
+193[.]149[.]187[.]81
+193[.]24[.]123[.]162
+
+# Payload delivery: URLs (6)
 hxxp://162[.]33[.]178[.]213:8888/
 hxxp://162[.]33[.]178[.]213:8888/clear-thinking_61.92.4_INSTALL.exe
 hxxp://193[.]149[.]187[.]81:1287/1.exe
-hxxps://64[.]94[.]85[.]14:4321/endpoint
 hxxps://agent[.]afahimsa[.]top/meshagents?id=4&meshid=DSZSDHzU1YSP83eNnHzSUfPPt5MFUC3UadztK7UJWbWttVfTo$auq8StiVu0p6ND&installflags=0
 hxxps://sthyjk[.]com:8443/
 hxxps://sthyjk[.]com:8443/clear-thinking_61.92.4_INSTALL.exe
+
+# Role not stated: Domains (1)
+alknene[.]shop
+
+# Role not stated: IPs (1)
+193[.]169[.]194[.]21
 
 # File hashes (21)
 032473db4d66748eab524effe57a661d

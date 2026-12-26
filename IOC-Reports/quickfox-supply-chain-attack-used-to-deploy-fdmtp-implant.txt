@@ -2,22 +2,30 @@
 # Source: FortiGuard Labs
 # Published: 2026-08-04
 # CVEs mentioned: CVE-2023-29059
+# Malware / actor: FDMTP
 
 # Reference
 https://feeds.fortinet.com/~/966214247/0/fortinet/blog/threat-research~QuickFox-Supply-Chain-Attack-Used-to-Deploy-FDMTP-Implant
 
-# Domains (9)
-51quickfox[.]cn
-cdns3[.]51quickfox[.]cn
-www[.]google-apis[.]net
+# C2: Domains (4)
 www[.]icloud-cdn[.]net
-www[.]techcheck1[.]com
 www[.]wangmeng66[.]top
 www[.]wangmeng[.]xyz
 www[.]wangmengsb[.]com
+
+# Payload delivery: Domains (4)
+cdns3[.]51quickfox[.]cn
+www[.]google-apis[.]net
+www[.]techcheck1[.]com
 www[.]yahoo-cdn[.]it[.]com
 
-# IPs (43)
+# Payload delivery: URLs (1)
+hxxp://cdns3[.]51quickfox[.]cn/2025090411/update.zip
+
+# Role not stated: Domains (1)
+51quickfox[.]cn
+
+# Role not stated: IPs (43)
 103[.]231[.]15[.]135
 103[.]231[.]15[.]219
 103[.]231[.]15[.]248
@@ -61,9 +69,6 @@ www[.]yahoo-cdn[.]it[.]com
 47[.]83[.]122[.]51
 47[.]86[.]14[.]22
 47[.]88[.]21[.]252
-
-# URLs (1)
-hxxp://cdns3[.]51quickfox[.]cn/2025090411/update.zip
 
 # File hashes (30)
 03fd832b81dd54d2bf5f610a8ff27856

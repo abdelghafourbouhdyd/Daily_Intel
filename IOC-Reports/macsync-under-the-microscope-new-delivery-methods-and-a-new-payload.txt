@@ -1,20 +1,26 @@
 # Campaign: MacSync under the microscope: new delivery methods and a new payload
 # Source: Kaspersky Securelist
 # Published: 2026-09-24
+# Malware / actor: MacSync
 
 # Reference
 https://securelist.com/macsync-new-version/121383/
 
-# Domains (7)
+# Phishing: Domains (1)
+toria[.]app
+
+# Phishing: URLs (1)
+hxxps://toria[.]app/
+
+# Payload delivery: Domains (6)
 docsend[.]appstore[.]com[.]mx
 slack[.]apple03cloudstore[.]com
 streamyard[.]appstore[.]com[.]mx
-toria[.]app
 toria[.]apple03cloudstore[.]com
 waaako[.]appstore[.]com[.]mx
 warpcast[.]asia
 
-# URLs (15)
+# Payload delivery: URLs (14)
 hxxp://caldav[.]icloud[.]com/published/2/MTk1NDMwMDMzNTUxOTU0M1aHCZ-nMxiyGzBTzPiodOf44DtKJ6PpjftAG28_ui2NCYMpL_vu4pF4ddsJ8ysg0QI7pR0VEIEbZYdilVZRw08
 hxxps://caldav[.]icloud[.]com/published/2/MTk1NDMwMDMzNTUxOTU0M1aHCZ-nMxiyGzBTzPiodOf44DtKJ6PpjftAG28_ui2NCYMpL_vu4pF4ddsJ8ysg0QI7pR0VEIEbZYdilVZRw08
 hxxps://docsend[.]appstore[.]com[.]mx
@@ -24,7 +30,6 @@ hxxps://docsend[.]appstore[.]com[.]mx/dcc737d157ef4271/stage2.enc
 hxxps://gateway[.]icloud[.]com/caldav/1_MTk1NDMwMDMzNTUxOTU0M0pybtJB186GzhogprwCQUjY3oZNiDFHH8WVo6bmgUtI/attach/4GE4TKNBTGAYDGMZVGUYTSNJUGOAALDAFMDOJBGWNUCYJLZRNDCLCO2YMQ3I64RLGMNXVG3KYBPWQOGYIEI7MPBDDYHECFDYVENTXIYFNDCPOVRMCTYI236RCYZAE63V5U3RTUYGUMO2CO7PKCLWMCXE73M7OPTHSGRWH5DXQ4PCUQU4ELZTLW54JSTK2H7VQ6PD26WOA2R7PPIQ6RTJWDEWP34U3HB4YWMXXC6EJ6PKWILSPYRSDEVY6QGMWSIUN6PR5W35KO3D4QZE7CFPUVBAEKI/Loader.app.tar.gz/YXR0YWNoYXR0YWNoYXR0YRhrE8mQ0E-b_dTUSGStQgTQ0ULFxCanei3Ke-EuEyQL
 hxxps://slack[.]apple03cloudstore[.]com/installer.sh
 hxxps://streamyard[.]appstore[.]com[.]mx/installer.sh
-hxxps://toria[.]app/
 hxxps://toria[.]apple03cloudstore[.]com
 hxxps://toria[.]apple03cloudstore[.]com/
 hxxps://toria[.]apple03cloudstore[.]com/e3c1a6b00bc31e14/stage2.enc

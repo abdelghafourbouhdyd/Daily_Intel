@@ -1,15 +1,16 @@
 # Campaign: PurpleDelta's Fraudulent Employment Operations
 # Source: Recorded Future Insikt
 # Published: 2026-08-18
+# Malware / actor: PurpleDelta
 
 # Reference
 https://www.recordedfuture.com/research/purpledelta-fraudulent-employment-operations
 
-# Domains (2)
+# Role not stated: Domains (2)
 minicursor[.]com
 trustidcard[.]com
 
-# IPs (55)
+# Role not stated: IPs (55)
 104[.]129[.]55[.]3
 104[.]253[.]102[.]119
 104[.]253[.]103[.]238

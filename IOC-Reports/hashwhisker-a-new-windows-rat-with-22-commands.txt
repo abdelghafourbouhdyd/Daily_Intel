@@ -1,13 +1,16 @@
 # Campaign: HashWhisker: A New Windows RAT with 22 Commands
 # Source: Recorded Future Insikt
 # Published: 2026-12-16
+# Malware / actor: HashWhisker
 
 # Reference
 https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis
 
-# IPs (2)
-207[.]148[.]122[.]97
+# C2: IPs (1)
 38[.]60[.]203[.]112
+
+# Payload delivery: IPs (1)
+207[.]148[.]122[.]97
 
 # File hashes (3)
 1fbd0baa66294628952c238dbe029e2a71817a9b

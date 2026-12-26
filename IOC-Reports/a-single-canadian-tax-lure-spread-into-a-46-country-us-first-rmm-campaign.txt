@@ -5,12 +5,10 @@
 # Reference
 https://any.run/cybersecurity-blog/us-campaign-malware-analysis/
 
-# Domains (35)
+# Phishing: Domains (23)
 2026t4form17718[.]vercel[.]app
 54511[.]ddnsking[.]com
 67pon[.]swoop2[.]me
-cevora[.]vu
-commonerdays[.]vercel[.]app
 crataxsummary1007341[.]vercel[.]app
 dashboarduat[.]paynnow[.]com
 dcsi23[.]swoop2[.]me
@@ -20,33 +18,39 @@ dxy43[.]ddnsking[.]com
 dyb32[.]ddnsking[.]com
 electrical-sei[.]com
 fillingconfirmation[.]vercel[.]app
-getdl[.]jorix[.]cyou
 gonzalezjaramilloabogados[.]com
 herculescalgarymovers[.]ca
 hiltonheadislanddeals[.]com
-mayteslaadvisorhq[.]s3[.]us-east-2[.]amazonaws[.]com
-mornixa[.]cfd
 mybcdc[.]ca
 officialsummarybycra[.]vercel[.]app
-openfodervbs4view[.]ams3[.]cdn[.]digitaloceanspaces[.]com
-pdfmarchlitestatementsscannedforyou[.]gixar[.]sbs
 quantechitsolutions[.]com
-quavix[.]vu
-reportstastementformarchreviewyourssaast[.]harnivo[.]cfd
 sharedconfirmationslip[.]vercel[.]app
 ssi11[.]letsgo2[.]me
 statemendetailsfilessenderderf[.]netlify[.]app
 taurusburgerco[.]com[.]au
+ypatellawoffice[.]ca
+
+# Payload delivery: Domains (3)
+commonerdays[.]vercel[.]app
+mayteslaadvisorhq[.]s3[.]us-east-2[.]amazonaws[.]com
+openfodervbs4view[.]ams3[.]cdn[.]digitaloceanspaces[.]com
+
+# Payload delivery: URLs (1)
+hxxps://commonerdays[.]vercel[.]app/LogMeInResolve_Unattended.msi
+
+# Role not stated: Domains (9)
+cevora[.]vu
+getdl[.]jorix[.]cyou
+mornixa[.]cfd
+pdfmarchlitestatementsscannedforyou[.]gixar[.]sbs
+quavix[.]vu
+reportstastementformarchreviewyourssaast[.]harnivo[.]cfd
 voretix[.]icu
 wurel[.]sbs
 xorlira[.]vu
-ypatellawoffice[.]ca
 
-# IPs (1)
+# Role not stated: IPs (1)
 46[.]62[.]197[.]232
-
-# URLs (1)
-hxxps://commonerdays[.]vercel[.]app/LogMeInResolve_Unattended.msi
 
 # File hashes (3)
 132d864bb199105d639edb115249302243eafdb0fc21efb86cc6b6c0d49866f0

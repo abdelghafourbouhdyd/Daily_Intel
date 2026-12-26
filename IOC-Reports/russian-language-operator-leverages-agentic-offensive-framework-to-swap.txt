@@ -6,31 +6,39 @@
 # Reference
 https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/
 
-# Domains (7)
-intelij[.]cv
+# C2: Domains (1)
 moooooooooooops[.]cv
-mops[.]to
-msicenterservice[.]com
-myrealgames[.]com
-pentest2[.]play2go[.]cloud
-www[.]myrealgames[.]com
 
-# IPs (6)
+# C2: IPs (2)
 188[.]137[.]246[.]156
 192[.]162[.]199[.]167
-196[.]251[.]122[.]57
-45[.]91[.]202[.]47
-48[.]102[.]161[.]144
-89[.]105[.]213[.]118
 
-# URLs (7)
-hxxp://48[.]102[.]161[.]144:8901/
+# Payload delivery: Domains (2)
+myrealgames[.]com
+www[.]myrealgames[.]com
+
+# Payload delivery: URLs (6)
 hxxp://48[.]102[.]161[.]144:8901/setup-instaler.exe
 hxxps://www[.]myrealgames[.]com/files/Installer-setup.exe
 hxxps://www[.]myrealgames[.]com/files/dl.php
 hxxps://www[.]myrealgames[.]com/files/setup-file.exe
 hxxps://www[.]myrealgames[.]com/files/setup-instaler.exe
 hxxps://www[.]myrealgames[.]com/files/setup-installer.exe
+
+# Role not stated: Domains (4)
+intelij[.]cv
+mops[.]to
+msicenterservice[.]com
+pentest2[.]play2go[.]cloud
+
+# Role not stated: IPs (4)
+196[.]251[.]122[.]57
+45[.]91[.]202[.]47
+48[.]102[.]161[.]144
+89[.]105[.]213[.]118
+
+# Role not stated: URLs (1)
+hxxp://48[.]102[.]161[.]144:8901/
 
 # File hashes (3)
 00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed

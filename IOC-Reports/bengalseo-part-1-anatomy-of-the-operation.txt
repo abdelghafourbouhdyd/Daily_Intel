@@ -1,11 +1,12 @@
 # Campaign: BengalSEO Part 1: Anatomy of the Operation
 # Source: The DFIR Report
 # Published: 2026-08-24
+# Malware / actor: BengalSEO
 
 # Reference
 https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/
 
-# Domains (1069)
+# Role not stated: Domains (1069)
 0xc004f050[.]com
 1200lowincomeforseniors[.]readthedocs[.]io
 123-hp-setup[.]readthedocs[.]io
@@ -1076,9 +1077,9 @@ yttomp3[.]io
 zellecustomerservicenumber[.]github[.]io
 zsolution[.]com[.]au
 
-# IPs (1)
+# Role not stated: IPs (1)
 5[.]101[.]140[.]80
 
-# URLs (2)
+# Role not stated: URLs (2)
 hxxps://oculus-app[.]com/
 hxxps://stats[.]us3[.]org/matomo.php
