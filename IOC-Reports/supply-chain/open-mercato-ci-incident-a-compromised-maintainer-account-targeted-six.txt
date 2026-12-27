@@ -1,0 +1,16 @@
+# Campaign: Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys
+# Source: StepSecurity
+# Published: 2026-12-27
+
+# Reference
+https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
+
+# File hashes (8)
+34897e40951f4de47146ee79b9ef5193b34258ba
+61cfed02a2b01847350234345cc44aee75904f75
+6ef1c916d4638e1b534b5bf7b2010e8f1fbf6663
+7def3dd496fbd2e04d16993d455e416979cff56c
+b7ae1515edcbbc509781a1c5426466155665f29a
+de196e6108e187f6551861840a32bef6ab9b4fed
+ee238a749279082f750e27804a2e7a2df4335e9e
+fa3daa19c83d5359c19223accbb87f86b59ed761
