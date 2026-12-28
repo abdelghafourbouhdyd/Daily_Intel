@@ -1,0 +1,18 @@
+# Campaign: Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates
+# Source: AhnLab ASEC
+# Published: 2026-12-17
+# Malware / actor: AgentTesla
+
+# Reference
+https://asec.ahnlab.com/en/97358/
+
+# Exfiltration: Domains (1)
+ftp[.]foodchopson[.]com
+
+# Exfiltration: URLs (1)
+ftp://ftp[.]foodchopson[.]Com
+
+# File hashes (3)
+3664caec0585ca3ea0936a2bc93f01b3
+6b7a90db0a98c47fb49d45b80e863b19
+fb03008fc744e40d9c829387e7eca099
