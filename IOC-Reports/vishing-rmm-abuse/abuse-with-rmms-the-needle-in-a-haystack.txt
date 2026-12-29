@@ -1,0 +1,76 @@
+# Campaign: Abuse With RMMs: The Needle in a Haystack
+# Source: Unit 42
+# Published: 2026-12-28
+# Malware / actor: Digger, CL-CRI-1313
+
+# Reference
+https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
+
+# C2: Domains (11)
+3-shared-ai[.]theworkpc[.]com
+442[.]bot-ports[.]com
+442[.]fast-ports[.]com
+442[.]open-fast-ports[.]com
+enter[.]fast-ports[.]com
+open2[.]trusts-vpns[.]top
+open[.]open-port-online[.]xyz
+safe[.]trusts-vpns[.]top
+support[.]open-port-online[.]xyz
+support[.]open-port-vpn[.]top
+update[.]tap-vpns[.]top
+
+# C2: IPs (4)
+145[.]79[.]140[.]47
+192[.]142[.]52[.]64
+51[.]146[.]240[.]110
+62[.]171[.]140[.]208
+
+# C2: URLs (1)
+hxxps://3-shared-ai[.]theworkpc[.]com/api/boot/event
+
+# Phishing: Domains (12)
+cpuz[.]online
+crystal-diskinfo[.]net
+download-putty[.]org
+downloadputty[.]io
+downloadputty[.]net
+forticlient[.]io
+hibit-uninstaller[.]com
+occt[.]dev
+updateblocker[.]io
+updateblocker[.]org
+ventoy[.]io
+winmerge[.]io
+
+# Payload delivery: Domains (5)
+dl[.]ddu[.]software
+dl[.]services-manager[.]org
+enter[.]open-fast-ports[.]com
+pub-6a90252f6d70443d960d6ac029dbd446[.]r2[.]dev
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1[.]r2[.]dev
+
+# Payload delivery: URLs (5)
+hxxps://3-shared-ai[.]theworkpc[.]com/RuntimeHost.exe
+hxxps://enter[.]open-fast-ports[.]com/App_Extensions/d7103bd7-ca5d-4f74-8359-04cb04d6f829/Payload.ashx
+hxxps://files[.]catbox[.]moe/b2wfms.bin
+hxxps://pub-6a90252f6d70443d960d6ac029dbd446[.]r2[.]dev/Wub_setup.zip
+hxxps://pub-a8a710bcd7404550a1c98e9e9ee6c0c1[.]r2[.]dev/update.bin
+
+# Role not stated: IPs (1)
+58[.]187[.]49[.]229
+
+# File hashes (14)
+174c1065b52e870ae00bfcde4b30ccdd475da0800d54b1662e3b1dfa06b18230
+187eeee9e518011de1b87cfb0ed03e12ea551e9011f0c8defdd0e4535e672da2
+1a287a7f08f184429e4b34834da50e8b8c6e21b680f417af520c9ffe19f71eac
+26955ef5b97d2c3d5387dc692bf07a5e10117e85b96159b5ef102ab16f6e14d2
+415955f5243168e87dd6c8b370b68b1ad874e506867a7f613fb080b4325b00c4
+4491af3af73e33d98da93c26c438ed8f28cc4635a8b41d5ede5e415a8be43c7f
+530a49321712c3d94ebec914c077f52815c81a5f2aaa127d2d0b5b213db3f927
+6d962885ba35313dc82a428cfe8f4a4bd704795b7c0864334a37c098f22f66f0
+8eecfde0514d6750e74c4866d9defd648d5c68d878f2b9ebe004ce78792eeaa3
+a6719d57611e189cc0f74a08337923534b0bda0f5be8694ab8bfbc58430b2958
+c59e673c2960bdaa3f48d9ed4c9111503bfd53906e0883cf026596fce75832c7
+c5a23de2786d9984976938a9c73876c6642838b3f95ab62d866d4c6fe540d91c
+c934cc868a7e985753ccaaef66d3e0714819be1d5549d600e113e09c93142cb9
+f0b332ed4ff4f4dde04cf7463b6aba23d8cd3198bd763a627c5c196c2d775760
