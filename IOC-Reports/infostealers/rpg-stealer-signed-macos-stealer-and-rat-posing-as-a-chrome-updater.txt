@@ -1,0 +1,17 @@
+# Campaign: RPG Stealer: signed macOS stealer and RAT posing as a Chrome updater
+# Source: Jamf Threat Labs
+# Published: 2026-12-23
+# Malware / actor: RPG Stealer
+
+# Reference
+https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/
+
+# Payload delivery: IPs (1)
+196[.]251[.]107[.]17
+
+# Payload delivery: URLs (2)
+hxxps://196[.]251[.]107[.]17:8443
+hxxps://196[.]251[.]107[.]17:8443/d/KvMoFMtZ
+
+# File hashes (1)
+0b24eff0b09dee087fbd1a2e8f1439a33eafa41e0a71afb7cd5cca1feedb571e

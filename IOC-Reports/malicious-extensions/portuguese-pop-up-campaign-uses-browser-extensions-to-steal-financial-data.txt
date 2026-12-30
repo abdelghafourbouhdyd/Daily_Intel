@@ -1,0 +1,29 @@
+# Campaign: Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data
+# Source: FortiGuard Labs
+# Published: 2026-12-29
+
+# Reference
+https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data
+
+# C2: Domains (1)
+estoque[.]lojalumaia[.]store
+
+# C2: URLs (1)
+hxxps://estoque[.]lojalumaia[.]store
+
+# Role not stated: Domains (7)
+edata[.]psmassessoria[.]com
+fl[.]mvfiscal[.]com
+infra[.]grupoatpv[.]com
+intra[.]lpcontabil[.]com
+intranet[.]bupcartorios[.]com
+rect[.]edgefiscal[.]com
+usuario[.]mdfiscal[.]com
+
+# File hashes (6)
+00b0be8deed075f09f85b8e332a87f6a0198bef22f1befea8a2ed97330fe0481
+151f1dc713682fe3c3f6afdee1b53443d3f09e47181a01be972a940e79369186
+4715fa7403f4a51241e13b356ee014b22621bf734aed98a6d0412f664095ed9f
+5ae40ee70bee501a46bcf0f5ed89f483e86caa9fe501182290360f44b0a0d2e1
+74116835c2b69ba598f6008c968724950a5bb79e83293432ddc9176b2269f120
+8579c60643bcd73be3eaab3ae8413f013b234cdd5b641f7a03a0b406d78e8e96
