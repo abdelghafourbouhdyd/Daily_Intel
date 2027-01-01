@@ -1,0 +1,21 @@
+# Campaign: ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates
+# Source: StepSecurity
+# Published: 2027-01-01
+# CVEs mentioned: CVE-2026-81735
+
+# Reference
+https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing
+
+# C2: Domains (2)
+d2db8ccvzt3wqkv8rdu7t9wcmiq5sfy3u[.]oast[.]pro
+dcrimbh62edsk9d8b9e0os7fbosxgc3nn[.]oast[.]pro
+
+# File hashes (8)
+3fe37db88077767d3b80642343c947410e903ccd
+51a9aa9ebd4ec21ccc43d8618d2b747926cd63dd
+79910b9a8f48bc362d150ea9df7ea30d2ffacf67
+b5cad2ce0285c9d0c60402ee5972e40c08b3a47c
+cc153d0541e1adf8a42bbe31c0a4fb2376147538
+d1bc0b92f7dac97ebcd5761fbd0e85586cd4fd5e
+e0c110232acdbb8865e263cae17de2517a72bbd3237f6d618c25ee2625305d6f
+e3bdab867cae5e81b7e878331f3e618045e4bee8

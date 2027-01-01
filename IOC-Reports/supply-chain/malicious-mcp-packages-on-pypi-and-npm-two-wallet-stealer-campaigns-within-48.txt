@@ -1,0 +1,26 @@
+# Campaign: Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours
+# Source: StepSecurity
+# Published: 2027-01-01
+# CVEs mentioned: CVE-2026-81735
+
+# Reference
+https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns
+
+# Role not stated: Domains (1)
+system-utility[.]blackpearlevents[.]com[.]ng
+
+# File hashes (14)
+09c8f8149f3bc51fba3e5288ccad82942b1851400fe191f31f2e3ae6dee01907
+11205c2b35b40e2f0f6618b7964cf260038816ce61e54222f470dcdf742c13b6
+258ce3ce45faa81262d6b0b66023b46d20165054aa475af3aae86d66f098f6d6
+32fa24585a7e0a35e0cf075ae48069b31c8024ac708753917fd8940c6e45007f
+36407bfe93f7a8eb83a5e07dd7edc6b305430609acb1988e228fbe13a7d10243
+4ec3eb9d7510c16c7e243caceec2ab48a66e7c0b2b2f4af5b8657c2de863420a
+55f2fcfd308142431ce9d281ec7d103eb6778547515396ada2cf0a4780c5548f
+9746983d9587c408170a5c7ba8ae5e921fc0f0ea0c6f0e4f3a3976684af4bffd
+a3c5781ad68970c30e83af3a5bfdafa0b93097f4
+adf6463b3bcac82fca1cca2d05b2469a8183fab1e3310ba3520eed3493b44ae0
+c3fb17ffbc964c4522ddc7e0af92e55dc9116acdc994cdaef8fd340a0e995c17
+c7f6ad10613d91c0a673772dc59c3b222b18b1a3cbb386fc917819786ac295ac
+eace1e5afd2302bb1e74c515c6a23051ed2b92cd31ff369bc665ef622fc92bb0
+fea62ef3cf518ffd098654d00e805d19b53d63df2bdbf5c21a4112820171c38a
